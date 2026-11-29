@@ -1,0 +1,49 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+Senate Bill 4
+Sponsored by Senator BROADMAN
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: Makes an Internet service provider give a bill credit for any service outage that is more
+than one hour. (Flesch Readability Score: 62.8).
+Requires an Internet service provider to issue a prorated bill credit to a consumer for any ser-
+vice outage that lasts longer than one hour. Requires a provider to maintain records of all outages
+and bill credits for at least three years.
+1 A BILL FOR AN ACT
+2 Relating to Internet service providers.
+3 Be It Enacted by the People of the State of Oregon:
+4 SECTION 1. Section 2 of this 2025 Act is added to and made a part of ORS chapter 759.
+5 SECTION 2. (1) As used in this section:
+6 (a) “Consumer” means a person who purchases Internet access service for personal,
+7 family, household, business or commercial purposes.
+8 (b) “Internet service provider” means a person or public body that provides Internet ac-
+9 cess services.
+10 (c) “Outage” means a period of time during which a consumer’s Internet access service
+11 is not available, excluding any period of time that is for scheduled maintenance for which the
+12 consumer has been notified at least 24 hours in advance.
+13 (2) An Internet service provider operating in this state shall issue a prorated bill credit
+14 to a consumer for any outage to the consumer’s Internet access service that lasts longer
+15 than one hour. The Internet service provider shall:
+16 (a) Calculate the credit based on the consumer’s monthly service rate prorated for the
+17 duration of the outage;
+18 (b) Apply the credit to the consumer’s next billing cycle without requiring the consumer
+19 to take any action; and
+20 (c) Notify the consumer of the outage and credit.
+21 (3) An Internet service provider shall maintain a record of all outages and corresponding
+22 bill credits for a minimum of three years and provide the records to the Public Utility Com-
+23 mission upon request by the commission for the purpose of ensuring compliance with sub-
+24 section (2) of this section.
+25
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 4646

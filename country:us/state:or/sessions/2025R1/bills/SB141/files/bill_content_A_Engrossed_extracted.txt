@@ -1,0 +1,1484 @@
+Title: 
+Official Title: 
+Source: versions - A-Engrossed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+A-Engrossed
+Senate Bill 141
+Ordered by the Senate April 18
+Including Senate Amendments dated April 18
+Printed pursuant to Senate Interim Rule 213.28 by order of the President of the Senate in conformance with pre-
+session filing rules, indicating neither advocacy nor opposition on the part of the President (at the request
+of Governor Tina Kotek for Office of the Governor)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure. The statement includes a measure digest written in compliance with applicable readability standards.
+Digest: Creates framework for school districts to measure the outcomes of students and
+to improve the outcomes. (Flesch Readability Score: 63.6).
+[Digest: Directs ODE to study ways to improve the outcomes of the public schools of this state.
+(Flesch Readability Score: 66.7).]
+[Requires the Department of Education to study methods for increasing the accountability of the
+public education system of this state. Directs the department to submit findings to the interim commit-
+tees of the Legislative Assembly related to education not later than September 15, 2026.]
+[Sunsets January 2, 2027.]
+Requires specified entities that receive moneys from the State School Fund to measure
+the outcomes of the students of the entity. Directs entities to develop performance growth
+targets and prescribes requirements that will be imposed by the Department of Education if
+targets are not met.
+Directs school districts and public charter schools to administer and review interim as-
+sessments in mathematics and language arts to measure student academic growth.
+Authorizes the department to direct school districts and public charter schools to adopt
+specified instructional materials or to participate in training or improvement activities if the
+district or school does not meet the goals established in the early literacy success plan. Re-
+moves the requirement that publishers submit a fee for each instructional material proposed
+by the publisher to the State Board of Education.
+Directs the department to study the reporting requirements imposed on school districts
+and to identify reporting requirements that can be decreased in frequency, eliminated or
+consolidated.
+Directs the department to contract with an entity to review the administrative rule re-
+quirements for a school district or an education service district to be considered standard.
+Directs the department to submit to the Legislative Assembly a report summarizing ad-
+ministrative and organizational changes.
+Declares an emergency, effective on passage.
+1 A BILL FOR AN ACT
+2 Relating to education; creating new provisions; amending ORS 326.051, 327.016, 327.180, 327.185,
+3 327.190, 327.201, 327.208, 327.222, 327.224, 327.235, 327.254, 327.362, 327.837, 329.095, 329.485,
+4 334.217 and 336.680 and section 2, chapter 6, Oregon Laws 2024; repealing ORS 327.214 and
+5 337.065; and declaring an emergency.
+6 Be It Enacted by the People of the State of Oregon:
+7
+8 PERFORMANCE GROWTH METRICS
+9
+10 SECTION 1. Sections 2 to 6 of this 2025 Act are added to and made a part of ORS 327.006
+11 to 327.133.
+12 SECTION 2. As used in sections 2 to 6 of this 2025 Act:
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 531
+
+A-Eng. SB 141
+1 (1) “Disaggregated” means separated based on student group.
+2 (2) “Eighth-grade mathematics proficiency rate” means the percentage of students in the
+3 eighth grade who are determined to be proficient or above in mathematics, as determined
+4 under rules adopted by the State Board of Education.
+5 (3) “Five-year completion rate” means the percentage of students who received a high
+6 school diploma, a modified diploma or an extended diploma or who received a certificate for
+7 passing an approved high school equivalency test such as the General Educational Develop-
+8 ment test (GED) within five years of the student beginning the ninth grade.
+9 (4) “High school diploma” means a diploma that is awarded to a student upon satisfaction
+10 of the requirements prescribed by ORS 329.451 (2).
+11 (5) “Local metric rate” means the percentage of students who meet or exceed an indi-
+12 cator of a measurable student performance outcome.
+13 (6) “Ninth-grade on-track rate” means the percentage of students who, at the end of the
+14 summer following the year the students began ninth grade, completed one quarter of the
+15 credits required for high school graduation.
+16 (7) “On-time graduation rate” means the percentage of students who received a high
+17 school diploma or a modified diploma within four years of the students beginning the ninth
+18 grade.
+19 (8) “Regular attendance rate” means the percentage of students who are absent, as de-
+20 termined by Department of Education policy, for less than 10 percent of the school days for
+21 which the students are enrolled.
+22 (9) “Regular early-grade attendance rate” means the percentage of students in
+23 kindergarten through grade two who are absent, as determined by Department of Education
+24 policy, for less than 10 percent of the school days for which the students are enrolled.
+25 (10) “School district” means:
+26 (a) A common school district or a union high school district.
+27 (b) An education service district that has enrolled students in any grade from
+28 kindergarten through grade 12 for specialized services;
+29 (c) A public charter school;
+30 (d) An approved recovery school;
+31 (e) The Youth Corrections Education Program;
+32 (f) The Juvenile Detention Education Program;
+33 (g) The Oregon School for the Deaf; or
+34 (h) Eligible day treatment programs and eligible residential treatment programs for ed-
+35 ucation services to children who are in treatment programs as described in ORS 343.961.
+36 (11) “Student group” means the following student groups:
+37 (a) Economically disadvantaged students, as determined based on rules adopted by the
+38 State Board of Education;
+39 (b) Students from racial or ethnic groups that have historically experienced academic
+40 disparities, as determined under rules adopted by the State Board of Education;
+41 (c) Students with disabilities;
+42 (d) Students who are English language learners;
+43 (e) Students who are foster children, as defined in ORS 30.297;
+44 (f) Students who are homeless, as determined under rules adopted by the State Board
+45 of Education; and
+[2]
+
+A-Eng. SB 141
+1 (g) Any other student groups that have historically experienced academic disparities, as
+2 determined by the State Board of Education by rule.
+3 (12) “Third-grade reading proficiency rate” means the percentage of students in the third
+4 grade who are determined to be proficient or above in English language arts, as determined
+5 under rules adopted by the State Board of Education.
+6 SECTION 3. (1) Each school district that receives moneys from the State School Fund
+7 shall measure outcomes of the students of the school district as provided by this section.
+8 (2)(a) The State Board of Education shall develop statewide targets for the following
+9 metrics:
+10 (A) On-time graduation rate;
+11 (B) Five-year completion rate;
+12 (C) Ninth-grade on-track rate;
+13 (D) Eighth-grade mathematics proficiency rate;
+14 (E) Third-grade reading proficiency rate;
+15 (F) Regular attendance rate;
+16 (G) Regular early-grade attendance rate; and
+17 (H) Local metric rates.
+18 (b) For the purpose of this subsection:
+19 (A) The board shall develop a list of no more than five local metrics; and
+20 (B) Each school district shall select one local metric from the list developed under sub-
+21 paragraph (A) of this paragraph.
+22 (3) Based on the statewide metric targets developed under subsection (2) of this section,
+23 the Department of Education shall establish metric targets for similar school districts, as
+24 determined by the department. The metric targets for similar school districts shall include:
+25 (a) On-time graduation rates, including:
+26 (A) The overall on-time graduation rate.
+27 (B) Gaps in disaggregated on-time graduation rates.
+28 (b) Five-year completion rates, including:
+29 (A) The overall five-year completion rate.
+30 (B) Gaps in disaggregated five-year completion rates.
+31 (c) Ninth-grade on-track rates, including:
+32 (A) The overall ninth-grade on-track rate.
+33 (B) Gaps in disaggregated ninth-grade on-track rates.
+34 (d) Eighth-grade mathematics proficiency rates, including:
+35 (A) The overall eighth-grade mathematics proficiency rate.
+36 (B) Gaps in disaggregated eighth-grade mathematics proficiency rates.
+37 (e) Third-grade reading proficiency rates, including:
+38 (A) The overall third-grade reading proficiency rate.
+39 (B) Gaps in disaggregated third-grade reading proficiency rates.
+40 (f) Regular attendance rates, including:
+41 (A) The overall regular attendance rate.
+42 (B) Gaps in disaggregated regular attendance rates.
+43 (g) Regular early-grade attendance rates, including:
+44 (A) The overall regular early-grade attendance rate.
+45 (B) Gaps in disaggregated regular early-grade attendance rates.
+[3]
+
+A-Eng. SB 141
+1 (h) Local metric rates, including:
+2 (A) The overall local metric rate.
+3 (B) Gaps in disaggregated local metric rates.
+4 (4)(a) The department shall collaborate with each school district to develop performance
+5 growth targets for the school district to make progress toward meeting the metric targets
+6 established under subsection (3) of this section. The board shall adopt by rule requirements
+7 for a school district not identified in section 2 (10)(a) or (c) of this 2025 Act for the purpose
+8 of developing differentiated performance growth targets for the school district.
+9 (b) The performance growth targets must:
+10 (A) Be based on data available for longitudinal analysis; and
+11 (B) Be developed based on guidance established by the department.
+12 (5) When developing performance growth targets, the department and school district
+13 shall:
+14 (a) Review disaggregated student data;
+15 (b) Apply a process adopted by the department for the purpose of strategically developing
+16 equitable policies and programs; and
+17 (c) Identify which student groups are most at risk of not meeting performance growth
+18 targets.
+19 (6)(a) The department shall make available technical assistance to school districts to as-
+20 sist school districts in meeting performance growth targets. The technical assistance must
+21 include identifying and implementing best practices for meeting performance growth targets.
+22 (b) For the purpose of providing technical assistance under this subsection, the depart-
+23 ment may enter into a contract with any entities the department determines are qualified
+24 to provide the technical assistance.
+25 SECTION 4. For purposes of section 3 of this 2025 Act:
+26 (1) Any performance growth targets developed prior to the effective date of this 2025 Act
+27 by a school district with the Department of Education for the purpose of making progress
+28 toward meeting the metric targets identified in section 3 (3)(a), (b), (c), (e) or (f) of this 2025
+29 Act shall be the performance growth targets for the school district for the 2025-2026 school
+30 year.
+31 (2) For any metric target for which, on the effective date of this 2025 Act, the school
+32 district does not have a performance growth target developed with the department, the
+33 school district and the department must develop the performance growth target and first
+34 apply the performance growth target to the 2026-2027 school year.
+35 SECTION 5. (1) Each year, each school district that receives moneys from the State
+36 School Fund shall review the school district’s progress toward meeting the performance
+37 growth targets developed as provided by section 3 of this 2025 Act.
+38 (2) Results of the school district’s review of progress made toward meeting performance
+39 growth targets must be:
+40 (a) Made available at the main office of the school district and on the school district’s
+41 website.
+42 (b) Presented to the governing body of the school district at an open meeting, following:
+43 (A) Oral presentation of the results by an administrator of the school district to the
+44 governing body of the school district; and
+45 (B) Opportunity for the public to comment on the results at an open meeting.
+[4]
+
+A-Eng. SB 141
+1 (c) Provided to the Department of Education.
+2 (3)(a) Based on information received under subsection (2) of this section, the department
+3 shall determine each year whether the school district met the performance growth targets
+4 developed for the school district as provided by section 3 of this 2025 Act.
+5 (b) In addition to determinations made under paragraph (a) of this subsection, the de-
+6 partment may establish a procedure for conducting performance audits on a random basis
+7 or based on just cause as allowed under rules adopted by the State Board of Education and
+8 consistent with ORS 327.141.
+9 (4) If a school district does not meet the performance growth targets developed as pro-
+10 vided by section 3 of this 2025 Act:
+11 (a) After two years of the district’s not meeting the performance growth targets, the
+12 department shall offer and the school district must accept coaching and support from the
+13 department. Through the coaching, the department shall advise and counsel a school district
+14 on how to meet performance growth targets and shall assist a school district with ongoing
+15 professional development and peer collaboration.
+16 (b) After three or more years of the district’s not meeting the performance growth tar-
+17 gets, the department shall provide and the school district must participate in intensive
+18 coaching as described in ORS 327.222. A school district that participates in intensive coaching
+19 shall receive additional funding based on rules adopted by the State Board of Education. The
+20 school district must use the additional funding as prescribed by the department based on rule
+21 of the board.
+22 (c) After four or more years of the district’s not meeting the performance growth tar-
+23 gets, the department shall require the school district to authorize the department to pre-
+24 scribe the uses of moneys available to the school district as provided by this paragraph. An
+25 authorization made under this paragraph is in addition to the requirement that the school
+26 district participate in intensive coaching as described in paragraph (b) of this subsection. A
+27 school district must authorize the department to prescribe the uses of up to 25 percent of
+28 the moneys available to the school district from:
+29 (A) The State School Fund as follows:
+30 (i) For a common school district or a union high school district, the amount received as
+31 a general purpose grant under ORS 327.013.
+32 (ii) For an education service district, the amount received under ORS 327.019.
+33 (iii) For a public charter school, the amount received under ORS 338.155.
+34 (iv) For an approved recovery school, the amount received under ORS 327.029.
+35 (v) For the Youth Corrections Education Program, the amount received under ORS
+36 327.026.
+37 (vi) For the Juvenile Detention Education Program, the amount received under ORS
+38 327.026.
+39 (vii) For the Oregon School for the Deaf, the amount received under ORS 343.243.
+40 (viii) For eligible day treatment programs and eligible residential treatment programs,
+41 the amount received under ORS 343.243.
+42 (B) Grants awarded from the Student Investment Account under ORS 327.195.
+43 (5) For the purpose of providing coaching under this section, the department may enter
+44 into a contract with any entities the department determines are qualified to provide the
+45 coaching.
+[5]
+
+A-Eng. SB 141
+1 (6) For the purpose of prescribing the uses of the moneys identified in subsection (4)(c)
+2 of this section, the department shall:
+3 (a) Present the proposed uses of the moneys to the governing body of the school district
+4 at an open meeting of the governing body that occurs no later than January 31 of the school
+5 year preceding the school year during which the department will be prescribing the uses of
+6 the moneys; and
+7 (b) Enter into a partnership with an organization that specializes in budgets for public
+8 kindergarten through grade 12 schools to provide additional training and consultation ser-
+9 vices for a school district for which the uses of moneys will be prescribed.
+10 (7) The State Board of Education shall adopt by rule timelines and criteria for reconsid-
+11 eration of whether a school district shall remain subject to the provisions of subsection (4)
+12 of this section. The criteria:
+13 (a) Must take into consideration data from the statewide assessment system and interim
+14 assessments; and
+15 (b) May allow the department to determine that a school district is making satisfactory
+16 progress, as defined by rule, toward meeting performance growth targets and is no longer
+17 subject to the provisions of subsection (4) of this section.
+18 SECTION 6. (1) The review of a school district’s progress toward meeting performance
+19 growth targets under section 5 (3) of this 2025 Act shall first be made based on the 2026-2027
+20 school year and a school district may first be required to accept coaching and support under
+21 section 5 (4)(a) of this 2025 Act for the 2028-2029 school year.
+22 (2) Notwithstanding subsection (1) of this section, a school district that had agreed to
+23 participate in the intensive program under ORS 327.222 prior to the effective date of this 2025
+24 Act:
+25 (a) May complete the terms of the school district’s agreement for participation; and
+26 (b) Is not subject to a review of the school district’s progress toward meeting perform-
+27 ance growth targets under section 5 (3) of this 2025 Act until the school district completes
+28 the terms of the school district’s agreement for participation.
+29 SECTION 7. ORS 327.222, 327.224 and 327.235 are added to and made a part of sections 2
+30 to 6 of this 2025 Act.
+31 SECTION 8. ORS 327.222 is amended to read:
+32 327.222. (1) The Department of Education shall establish an intensive coaching program for
+33 school districts [with the highest needs in this state.] that do not meet performance growth tar-
+34 gets for three or more years, as described in section 5 of this 2025 Act.
+35 [(2)(a) The department shall identify and select school districts to participate in the intensive pro-
+36 gram. The department may not select a public charter school under this section.]
+37 [(b) A school district that agrees to participate in the intensive program must participate in the
+38 program for at least four years.]
+39 [(3) A school district that agrees to participate in the intensive program shall be eligible for addi-
+40 tional funding from the Statewide Education Initiatives Account. The additional funding shall be based
+41 on rules adopted by the State Board of Education and shall be calculated based on the ADMw of the
+42 school district, as calculated under ORS 327.195.]
+43 [(4)] (2) A school district that [agrees to participate] participates in the intensive coaching
+44 program shall:
+45 (a) Commit to regular student success plan meetings to monitor practices;
+[6]
+
+A-Eng. SB 141
+1 (b) Use data to track student progress;
+2 (c) Ensure school employees receive appropriate professional development and training;
+3 (d) Create safe and inclusive learning environments;
+4 (e) Improve school and school district practices and structures to support teaching and learning;
+5 and
+6 (f) Improve the skills of the members of the school board.
+7 [(5)] (3)(a) For the purpose of assisting school districts participating in the intensive coaching
+8 program, the department shall establish student success teams. To the greatest extent practicable,
+9 student success teams shall assist school districts in person and while on site at the school
+10 district.
+11 (b) Student success teams shall be [composed of]:
+12 (A) Led by a person who has at least seven years of relevant experience, as determined
+13 by the department, in systems change, curriculum and instruction, leadership, finance, hu-
+14 man resources, school district board governance, local district continuous improvement
+15 plans, labor and management relations or community engagement; and
+16 (B) Supported by personnel with expertise in school and school district improvement strategies,
+17 including the use of differentiated instruction and inclusionary practices.
+18 (c) A student success team is not a government body and is not subject to any statute or rule
+19 applicable to a public body.
+20 [(6)(a)] (4)(a) Under the intensive coaching program, student success teams shall:
+21 (A) Advise and counsel school districts on how to improve performance outcomes; and
+22 (B) Develop recommendations for meeting performance growth targets.
+23 (b) School district boards and superintendents of school districts participating in an intensive
+24 coaching program must:
+25 (A) Accept all recommendations of the student success teams related to the use of State School
+26 Fund moneys, Student Investment Account grant moneys and additional funding received under
+27 this section. A school district that does not accept the recommendations made under this subpara-
+28 graph is not eligible for additional funding under this section.
+29 (B) Consider, and may accept, all recommendations of the student success teams not described
+30 in subparagraph (A) of this paragraph.
+31 (c) A school district that receives recommendations under this subsection must issue a report
+32 that:
+33 (A) Describes the recommendations;
+34 (B) Identifies the recommendations that will be implemented and the timelines for implementing
+35 the recommendations; and
+36 (C) Identifies the recommendations that will not be implemented and an explanation for why the
+37 recommendations will not be implemented.
+38 (d) The report required under paragraph (c) of this subsection must be:
+39 (A) Made available at the school district’s main office and on the school district’s website; and
+40 (B) Distributed to the school district community, including employees of the school district and
+41 families of the students of the school district.
+42 SECTION 9. ORS 327.224 is amended to read:
+43 327.224. (1) The Student Success Teams Account is established in the State Treasury, separate
+44 and distinct from the General Fund.
+45 (2) The Student Success Teams Account shall consist of:
+[7]
+
+A-Eng. SB 141
+1 (a) Moneys transferred to the account from the Statewide Education Initiatives Account;
+2 (b) Moneys appropriated or otherwise transferred to the Student Success Teams Account by the
+3 Legislative Assembly; and
+4 (c) Other amounts deposited into the account from any source.
+5 (3) Moneys in the Student Success Teams Account are continuously appropriated to the De-
+6 partment of Education for the purpose of funding the intensive coaching program for school dis-
+7 tricts [with the highest needs] established under ORS 327.222, including funding any costs incurred
+8 for student success teams under that program.
+9 SECTION 10. ORS 327.235 is amended to read:
+10 327.235. The Department of Education shall make a report to the committees of the Legislative
+11 Assembly related to education no later than February 1 of each year regarding the implementation
+12 of ORS 327.175 to 327.235 and sections 2 to 5 of this 2025 Act. The report must include an annual
+13 performance review of each school district and, if applicable, each eligible applicant, as defined
+14 in ORS 327.185. The report must:
+15 (1) For eligible applicants for a grant awarded from the Student Investment Account
+16 under ORS 327.195, identify whether the eligible applicant received a grant under ORS 327.175 to
+17 327.235.
+18 (2) For school districts and grant recipients, include a comparison of the school district’s or
+19 grant recipient’s progress toward meeting performance growth targets compared with the actual
+20 performance growth targets [established] developed by the department for the following:
+21 (a) On-time graduation rates and five-year completion rates, including the overall rate and dis-
+22 aggregated student group rates;
+23 (b) Ninth-grade on-track rates, including the overall rate and disaggregated student group rates;
+24 (c) Eighth-grade mathematics proficiency rates and third-grade reading proficiency rates,
+25 including the overall rate and disaggregated student group rates;
+26 (d) Regular attendance rates and regular early-grade attendance rates, including the overall
+27 rate and disaggregated student group rates; [and]
+28 (e) Local metrics rates, including the overall rate and the disaggregated student group
+29 rates; and
+30 [(e)] (f) Any optional local metrics or any targets related to student mental and behavioral
+31 health needs established by the State Board of Education for purposes of ORS 327.175 to 327.235.
+32 SECTION 11. (1) The amendments to ORS 327.235 by section 10 of this 2025 Act become
+33 operative on January 1, 2028.
+34 (2) The Department of Education shall make the first report required under ORS 327.235,
+35 as amended by section 10 of this 2025 Act, no later than February 1, 2028, based on the
+36 2026-2027 school year.
+37
+38 ALIGNMENT WITH OTHER PROGRAMS
+39
+40 SECTION 12. ORS 327.180 is amended to read:
+41 327.180. (1) In addition to those moneys distributed through the State School Fund, the Depart-
+42 ment of Education shall award grants from the Student Investment Account. Grants shall be dis-
+43 tributed as provided under ORS 327.195.
+44 (2) The purposes of grants distributed under ORS 327.195 shall be to:
+45 (a) Meet students’ mental or behavioral health needs; and
+[8]
+
+A-Eng. SB 141
+1 (b) Increase academic achievement for students, including reducing academic disparities for
+2 each student group identified in section 2 (11) of this 2025 Act.[:]
+3 [(A) Economically disadvantaged students, as determined based on rules adopted by the State
+4 Board of Education;]
+5 [(B) Students from racial or ethnic groups that have historically experienced academic disparities,
+6 as determined under rules adopted by the State Board of Education;]
+7 [(C) Students with disabilities;]
+8 [(D) Students who are English language learners;]
+9 [(E) Students who are foster children, as defined in ORS 30.297;]
+10 [(F) Students who are homeless, as determined under rules adopted by the State Board of Educa-
+11 tion; and]
+12 [(G) Any other student groups that have historically experienced academic disparities, as deter-
+13 mined by the State Board of Education by rule.]
+14 (3) Grant moneys received under ORS 327.195 may be used by a grant recipient only for:
+15 (a) Increasing instructional time, which may include:
+16 (A) More hours or days of instructional time;
+17 (B) Summer programs;
+18 (C) Before-school or after-school programs; or
+19 (D) Technological investments that minimize class time used for assessments administered to
+20 students.
+21 (b) Addressing students’ health or safety needs, which may include:
+22 (A) Social-emotional learning and development;
+23 (B) Student mental and behavioral health;
+24 (C) Improvements to teaching and learning practices or organizational structures that lead to
+25 better interpersonal relationships at the school;
+26 (D) Student health and wellness;
+27 (E) Trauma-informed practices;
+28 (F) School health professionals and assistants; or
+29 (G) Facility improvements directly related to improving student health or safety.
+30 (c) Reducing class sizes, which may include increasing the use of instructional assistants, by
+31 using evidence-based criteria to ensure appropriate student-teacher ratios or staff caseloads.
+32 (d) Expanding availability of and student participation in well-rounded learning experiences,
+33 which may include:
+34 (A) Developmentally appropriate and culturally responsive early literacy practices and programs
+35 in prekindergarten through third grade;
+36 (B) Culturally responsive practices and programs in grades six through eight, including learning,
+37 counseling and student support that is connected to colleges and careers;
+38 (C) Broadened curricular options at all grade levels, including access to:
+39 (i) Art, music and physical education classes;
+40 (ii) Science, technology, engineering and mathematics education;
+41 (iii) Career and technical education, including career and technical student organization pro-
+42 grams and payment of student fees, costs and instructors of those programs;
+43 (iv) Electives that are engaging to students;
+44 (v) Accelerated college credit programs, including dual credit programs, International
+45 Baccalaureate programs and advanced placement programs;
+[9]
+
+A-Eng. SB 141
+1 (vi) Dropout prevention programs and transition supports;
+2 (vii) Life skills classes; or
+3 (viii) Talented and gifted programs; or
+4 (D) Access to licensed educators with a library media endorsement.
+5 SECTION 13. ORS 327.185 is amended to read:
+6 327.185. (1) As used in this section, “eligible applicant” means any of the following entities:
+7 (a) Common school districts and union high school districts.
+8 (b) The Youth Corrections Education Program or the Juvenile Detention Education Program.
+9 (c) Public charter schools that are not virtual public charter schools, as defined in ORS 338.005,
+10 and that have a student population of which:
+11 (A) At least 35 percent of the student population is composed of students from the following
+12 student groups:
+13 (i) Economically disadvantaged, as described in [ORS 327.180 (2)(b)(A)] section 2 (11)(a) of this
+14 2025 Act;
+15 (ii) Racial or ethnic groups that have historically experienced academic disparities, as described
+16 in [ORS 327.180 (2)(b)(B)] section 2 (11)(b) of this 2025 Act; or
+17 (iii) Students with disabilities, as described in [ORS 327.180 (2)(b)(C)] section 2 (11)(c) of this
+18 2025 Act; and
+19 (B) The percentage of the students from student groups identified under subparagraph (A) of this
+20 paragraph is greater than or equal to:
+21 (i) The percentage of all students in the school district who are economically disadvantaged, if
+22 eligibility is determined based on the percentage of students who are economically disadvantaged;
+23 (ii) The percentage of all students in the school district who are from racial or ethnic groups
+24 that have historically experienced academic disparities, if eligibility is determined based on the
+25 percentage of students who are from those racial or ethnic groups; or
+26 (iii) The percentage of all students in the school district who are disabled, if eligibility is de-
+27 termined based on the percentage of students who are disabled.
+28 (2)(a) Eligible applicants may apply for a grant from the Student Investment Account to receive
+29 a distribution under ORS 327.190.
+30 (b) Notwithstanding ORS 338.155 (9), a public charter school that is not an eligible applicant
+31 may not apply for a grant under this section.
+32 (3) Prior to preparing a grant application, an eligible applicant must:
+33 (a) If the eligible applicant is a school district, determine whether the school district will allow
+34 public charter schools sponsored by, or located within, the school district to participate in the grant
+35 application and the grant agreement.
+36 (b) If the eligible applicant is a public charter school, determine whether the public charter
+37 school intends to apply for a grant and provide notice of that intent to the school district in which
+38 the public charter school is located and to the Department of Education.
+39 (4)(a) If an eligible applicant is a school district and decides to include public charter schools
+40 in the grant application and grant agreement, the school district must provide all public charter
+41 schools sponsored by, or located within, the school district the opportunity to participate in the
+42 grant application and grant agreement.
+43 (b)(A) A public charter school is not required to participate in the grant application and grant
+44 agreement of a school district.
+45 (B) If a public charter school does not participate in a grant application and grant agreement
+[10]
+
+A-Eng. SB 141
+1 under this subsection:
+2 (i) The ADMw of the public charter school may not be used in the calculation of the school
+3 district ADMw for grants distributed under ORS 327.195; and
+4 (ii) The public charter school is not entitled to any grant moneys distributed under ORS 327.195.
+5 (C) If a public charter school participates in a grant application and grant agreement under this
+6 subsection:
+7 (i) The public charter school and school district shall enter into an agreement for the distrib-
+8 ution of moneys or the provision of services, including any accountability measures required of the
+9 public charter school by the school district;
+10 (ii) The ADMw of the public charter school shall be used in the calculation of the school district
+11 ADMw for grants distributed under ORS 327.195; and
+12 (iii) The public charter school is entitled to any grant moneys or services provided for in the
+13 agreement entered into under this subparagraph.
+14 (5)(a) For the purpose of preparing a grant application, an eligible applicant must determine:
+15 (A) Which of the allowed uses identified in ORS 327.180 (3) the eligible applicant will fund with
+16 grant moneys; and
+17 (B) Which of the eligible uses identified under subparagraph (A) of this paragraph the eligible
+18 applicant will designate to meeting student mental and behavioral health needs.
+19 (b) An eligible applicant shall make the determinations required under paragraph (a) of this
+20 subsection by:
+21 (A) Engaging in strategic planning; and
+22 (B) Considering the recommendations of the Quality Education Commission established under
+23 ORS 327.500 and recommendations from the advisory groups formed by the Department of Education
+24 for the purposes of the statewide education plans developed and implemented by the department.
+25 (6)(a) The strategic planning required under subsection (5) of this section must include:
+26 (A) A completed needs assessment, as described in ORS 329.095;
+27 (B) An analysis of the potential academic impact, both for the students of the eligible applicant
+28 and for student groups identified in [ORS 327.180 (2)(b)] section 2 (11) of this 2025 Act, from the
+29 allowed uses that would be funded by grant moneys; and
+30 (C) The creation of budgets for the allowed uses that would be funded by grant moneys.
+31 (b) The strategic planning required under subsection (5) of this section must take into consid-
+32 eration:
+33 (A) Input from the community of the eligible applicant, including school employees, students
+34 from student groups identified in [ORS 327.180 (2)(b)] section 2 (11) of this 2025 Act and parents
+35 of those students; and
+36 (B) Data collected by the eligible applicant to enable the eligible applicant to make equity-based
+37 decisions.
+38 (7) Based on the strategic planning described in subsection (6) of this section, the eligible ap-
+39 plicant shall develop a four-year plan for the use of grant moneys. The plan must be updated every
+40 two years and must:
+41 (a) Identify which allowed uses identified in ORS 327.180 (3) will be funded with grant moneys
+42 and which of those uses will be designated to meet student mental and behavioral health needs.
+43 (b) Describe how the allowed uses identified under paragraph (a) of this subsection will be used
+44 to:
+45 (A) Meet students’ mental and behavioral health needs;
+[11]
+
+A-Eng. SB 141
+1 (B) Increase academic achievement for students of the eligible applicant; and
+2 (C) Reduce academic disparities for student groups identified in [ORS 327.180 (2)(b)] section 2
+3 (11) of this 2025 Act who are served by the eligible applicant, and identify which of those student
+4 groups will benefit from the allowed uses that are being funded with grant moneys.
+5 (c) Include the budgets for the allowed uses to be funded with grant moneys.
+6 (d) Be approved by the governing body of the eligible applicant at an open meeting, following:
+7 (A) Provision of the plan at the main office of the eligible applicant and on the eligible
+8 applicant’s website;
+9 (B) Oral presentation of the plan by an administrator of the eligible applicant to the governing
+10 body of the eligible applicant; and
+11 (C) Opportunity for the public to comment on the plan at an open meeting.
+12 (e) Be a part of the local district continuous improvement plan described in ORS 329.095, if the
+13 eligible applicant is a school district.
+14 (8) To apply for a grant, an eligible applicant must submit an application every two years in a
+15 format and according to timelines prescribed by the Department of Education. The application must
+16 include:
+17 (a) A completed needs assessment, as described in ORS 329.095;
+18 (b) The plan developed under subsection (7) of this section; and
+19 (c) Budget estimates for each of the allowed uses identified in the plan developed under sub-
+20 section (7) of this section that will be funded by grant moneys.
+21 SECTION 14. ORS 327.190 is amended to read:
+22 327.190. [(1) As used in this section:]
+23 [(a) “Disaggregated” means separated based on the student groups identified in ORS 327.180
+24 (2)(b).]
+25 [(b) “Five-year completion rate” means the percentage of students who received a high school di-
+26 ploma, a modified diploma or an extended diploma or who received a certificate for passing an ap-
+27 proved high school equivalency test such as the General Educational Development test (GED) within
+28 five years of the student beginning the ninth grade.]
+29 [(c) “High school diploma” means a diploma that is awarded to a student upon satisfaction of the
+30 requirements prescribed by ORS 329.451 (2).]
+31 [(d) “Ninth-grade on-track rates” means the percentage of students who, at the end of the summer
+32 following the year the students began ninth grade, completed one quarter of the credits required for
+33 high school graduation.]
+34 [(e) “On-time graduation rate” means the percentage of students who received a high school di-
+35 ploma or a modified diploma within four years of the students beginning the ninth grade.]
+36 [(f) “Regular attendance rates” means the percentage of students who are absent, as determined by
+37 Department of Education policy, for less than 10 percent of the school days for which the students are
+38 enrolled.]
+39 [(g) “Third-grade reading proficiency rate” means the percentage of students in the third grade who
+40 are determined to be proficient or above in English language arts, as determined under rules adopted
+41 by the State Board of Education.]
+42 [(2)] (1) The Department of Education shall review all applications for grants from the Student
+43 Investment Account that comply with the requirements prescribed by ORS 327.185.
+44 [(3)] (2) If an application complies with the requirements of ORS 327.185, the department shall:
+45 (a) If the grant applicant has developed performance growth targets as provided by sec-
+[12]
+
+A-Eng. SB 141
+1 tion 3 of this 2025 Act, confirm the applicable performance growth targets; or
+2 (b) If the grant applicant has not developed performance growth targets under section 3
+3 of this 2025 Act, collaborate with the grant [recipient] applicant to develop applicable
+4 [longitudinal] performance growth targets that are in alignment with section 3 of this 2025 Act.
+5 [The longitudinal performance growth targets must:]
+6 [(a) Be based on data available for longitudinal analysis;]
+7 [(b) Be developed based on guidance established by the department; and]
+8 [(c) Use the following applicable metrics:]
+9 [(A) On-time graduation rates and five-year completion rates, including:]
+10 [(i) The overall on-time graduation rate and five-year completion rate.]
+11 [(ii) Gaps in disaggregated on-time graduation rates and five-year completion rates.]
+12 [(B) Ninth-grade on-track rates, including:]
+13 [(i) The overall ninth-grade on-track rate.]
+14 [(ii) Gaps in disaggregated ninth-grade on-track rates.]
+15 [(C) Third-grade reading proficiency rates, including:]
+16 [(i) The overall third-grade reading proficiency rate.]
+17 [(ii) Gaps in disaggregated third-grade reading proficiency rates.]
+18 [(D) Regular attendance rates, including:]
+19 [(i) The overall regular attendance rate.]
+20 [(ii) Gaps in disaggregated regular attendance rates.]
+21 [(4)] (3) In addition to the metrics [identified] confirmed or developed in subsection [(3)] (2) of
+22 this section, the following may be used to develop applicable performance growth targets:
+23 (a) Local metrics; and
+24 (b) Targets related to student mental and behavioral health needs, as established by the State
+25 Board of Education by rule.
+26 [(5) When developing performance growth targets, the department and grant recipient shall:]
+27 [(a) Review disaggregated student data;]
+28 [(b) Apply a process adopted by the department for the purpose of strategically developing equitable
+29 policies and programs; and]
+30 [(c) Identify which student groups identified in ORS 327.180 (2)(b) are most at risk of not meeting
+31 performance growth targets.]
+32 [(6)(a)] (4)(a) After confirming or developing performance growth targets, the department and
+33 grant [recipient] applicant shall enter into a grant agreement. The grant agreement must include
+34 applicable performance growth targets for measuring the academic growth of the students of the
+35 grant recipient.
+36 (b) A grant agreement is not valid until approved by the governing body of the grant
+37 [recipient] applicant at an open meeting following:
+38 (A) Provision of the plan at the main office of the grant recipient and on the grant recipient’s
+39 website;
+40 (B) Oral presentation of the plan by an administrator of the grant recipient to the governing
+41 body of the grant recipient; and
+42 (C) Opportunity for the public to comment on the plan at an open meeting.
+43 [(7)] (5) Any agreements between a public charter school and a grant recipient that is a school
+44 district shall become part of the grant agreement.
+45 SECTION 15. ORS 327.201 is amended to read:
+[13]
+
+A-Eng. SB 141
+1 327.201. (1)(a) Each year, each recipient of a grant from the Student Investment Account
+2 shall[:]
+3 [(A)] conduct a financial audit of the use of grant moneys that is prepared in accordance with
+4 the Municipal Audit Law. [; and]
+5 [(B) Review the grant recipient’s progress toward meeting the performance growth targets in the
+6 grant agreement.]
+7 (b) Results of the financial audit [and progress review] must be:
+8 (A) Made available at the main office of the grant recipient and on the grant recipient’s website.
+9 (B) Presented to the governing body of the grant recipient at an open meeting, following:
+10 (i) Oral presentation of the results by an administrator of the grant recipient to the governing
+11 body of the grant recipient; and
+12 (ii) Opportunity for the public to comment on the results at an open meeting.
+13 (C) Forwarded to the Department of Education.
+14 (2)(a) Based on information received under subsection (1) of this section, the department shall
+15 determine each year whether grant moneys received by a grant recipient were used as provided by
+16 the grant agreement.
+17 (b) If a grant recipient did not use grant moneys as provided by the grant agreement, the de-
+18 partment shall:
+19 (A) Collaborate with the grant recipient to identify and implement specific interventions;
+20 (B) Provide technical assistance to the grant recipient as described in ORS 327.208; [or]
+21 (C) Direct amounts of future grant distributions for specific investments; or
+22 [(C)] (D) Deduct amounts from future grant distributions.
+23 (c) If amounts are to be deducted from future grant distributions under paragraph [(b)(C)] (b)(D)
+24 of this subsection, the grant recipient may appeal to the State Board of Education for review as
+25 provided by the board by rule.
+26 (d) If a grant recipient fails to commit to spending all available grant moneys, the department
+27 may deduct amounts not committed from future grant distributions.
+28 [(3)(a) The department shall determine each biennium if a grant recipient does not meet perform-
+29 ance growth targets identified in the grant agreement.]
+30 [(b) If a grant recipient does not meet the performance growth targets:]
+31 [(A) The grant recipient may submit an explanation for the reasons why the performance growth
+32 targets were not met; and]
+33 [(B) The department may:]
+34 [(i) Take into consideration the explanation submitted by the grant recipient;]
+35 [(ii) Require the grant recipient to enter into a coaching program described in ORS 327.214; or]
+36 [(iii) Direct the expenditure of grant moneys.]
+37 [(4) Each grant recipient must conduct a performance review every four years, as required by
+38 standards adopted by the board by rule.]
+39 [(5)(a)] (3) Based on a review of the information received under subsection (1) of this section,
+40 the department may require a grant recipient to conduct a financial audit on a specific funding area
+41 or multiple funding areas.
+42 [(b) The department may establish a procedure for conducting performance audits on a random
+43 basis or based on just cause as allowed under rules adopted by the board.]
+44 SECTION 16. ORS 327.208 is amended to read:
+45 327.208. (1) The Department of Education shall make available technical assistance to eligible
+[14]
+
+A-Eng. SB 141
+1 applicants, as defined in ORS 327.185, and to recipients of a grant from the Student Investment Ac-
+2 count. The technical assistance shall include the provision of assistance with:
+3 (a) Strategic planning for the use of grant moneys;
+4 (b) Developing an application for a grant from the Student Investment Account; and
+5 [(c) Identifying and implementing best practices for meeting performance growth targets; and]
+6 [(d)] (c) Identifying and implementing promising practices related to a grant agreement.
+7 (2) When providing technical assistance, the department shall:
+8 (a) Apply a process adopted by the department to strategically develop equitable policies and
+9 programs; and
+10 (b) Ensure that technical assistance is based on the eligible applicant’s or grant recipient’s
+11 specific needs and demographics.
+12 (3) For the purpose of providing technical assistance under this section, the department may
+13 enter into contracts with entities the department determines are qualified to provide the technical
+14 assistance.
+15 SECTION 17. ORS 327.254, as amended by section 25, chapter 95, Oregon Laws 2024, is
+16 amended to read:
+17 327.254. (1) The Department of Education shall use moneys in the Statewide Education Initi-
+18 atives Account to provide funding for statewide education initiatives, including:
+19 (a) Funding the High School Graduation and College and Career Readiness Act at the levels
+20 prescribed by ORS 327.856;
+21 (b) Expanding school breakfast and lunch programs;
+22 (c) Operating youth reengagement programs or providing youth reengagement services;
+23 (d) Establishing and maintaining the Statewide School Safety and Prevention System under ORS
+24 339.341;
+25 (e) Developing and providing statewide equity initiatives, including any statewide education plan
+26 developed and implemented by the department;
+27 (f) Providing summer learning programs at schools that are considered high poverty under Title
+28 I of the federal Elementary and Secondary Education Act of 1965;
+29 (g) Funding early warning systems to assist students in graduating from high school, as de-
+30 scribed in ORS 327.367;
+31 (h) Developing and implementing professional development programs and training programs, in-
+32 cluding programs that increase educator diversity and retain diverse educators;
+33 (i) Planning for increased transparency and accountability in the public education system of this
+34 state;
+35 (j) Providing additional funding to school districts participating in the intensive coaching pro-
+36 gram under ORS 327.222;
+37 (k) Providing technical assistance, including costs incurred for:
+38 (A) The coaching [program] and support described in [ORS 327.214] section 5 of this 2025
+39 Act; and
+40 (B) The intensive coaching program described in ORS 327.222, including costs for student suc-
+41 cess teams;
+42 (L) Funding public charter schools, as described in ORS 327.362;
+43 (m) Funding the Early Literacy Success School Grant program, as provided by ORS 327.833;
+44 (n) Funding the Early Literacy Success Community Grant program, as established by ORS
+45 327.843;
+[15]
+
+A-Eng. SB 141
+1 (o) Funding any additional amounts for approved recovery schools, as provided by rules of the
+2 State Board of Education adopted under ORS 327.029;
+3 (p) Funding education service districts, as described in subsection (2) of this section;
+4 (q) Funding the Youth Corrections Education Program and the Juvenile Detention Education
+5 Program through the Juvenile Justice Education Fund established under section 22, chapter 95,
+6 Oregon Laws 2024, when necessary as provided by section 23, chapter 95, Oregon Laws 2024; and
+7 (r) Funding costs incurred by the department in implementing this section and ORS 327.175 to
+8 327.235 and 327.274.
+9 (2)(a) The amount of a distribution to an education service district under this section shall be
+10 made as provided by paragraph (b) of this subsection after calculating the following for each edu-
+11 cation service district:
+12 (A) One percent of the total amount available for distribution to education service districts in
+13 each biennium.
+14 (B) The education service district’s ADMw × (the total amount available for distribution to
+15 education service districts in each biennium ÷ the total ADMw of all education service districts
+16 that receive a distribution).
+17 (b) The amount of the distribution to an education service district shall be the greater of the
+18 amounts calculated under paragraph (a) of this subsection, except that, for distributions made as
+19 provided by paragraph (a)(B) of this subsection, the total amount available for distribution to edu-
+20 cation service districts shall be the amount remaining after any distributions required under para-
+21 graph (a)(A) of this subsection have been made.
+22 (c) For purposes of this subsection, ADMw equals the ADMw as calculated under ORS 327.013,
+23 except that the additional amount allowed for students who are in poverty families, as determined
+24 under ORS 327.013 (1)(c)(A)(v)(I), shall be 0.5.
+25 (d) An education service district shall use moneys received under this section as provided by a
+26 plan developed by the school districts located within the education service district. A school district
+27 that declines to participate in the development of the plan or that has withdrawn from an education
+28 service district as provided by ORS 334.015 is not entitled to any moneys distributed to the educa-
+29 tion service district under this subsection.
+30 (e) A plan developed under this subsection must:
+31 (A) Align with and support the meeting of performance growth targets established for recipients
+32 of moneys under ORS 327.195 that are located within the education service district;
+33 (B) Include the provision, to recipients of moneys under ORS 327.195 that are located within the
+34 education service district, of technical assistance in developing, implementing and reviewing a plan
+35 for receiving a grant from the Student Investment Account;
+36 (C) Provide for coordination with the department in administering and providing technical as-
+37 sistance to recipients of moneys under ORS 327.195 that are located within the education service
+38 district, including coordinating any coaching [programs] and support established under [ORS
+39 327.214] section 5 of this 2025 Act; and
+40 (D) Be adopted and amended as provided for local service plans under ORS 334.175 and approved
+41 by the department.
+42 (f) For the purposes of paragraph (e) of this subsection, recipients of moneys under ORS 327.195
+43 that are located within the education service district include, as applicable:
+44 (A) Common school districts and union high school districts;
+45 (B) Any charter school that is an eligible applicant, as defined in ORS 327.185; and
+[16]
+
+A-Eng. SB 141
+1 (C) The Youth Corrections Education Program or the Juvenile Detention Education Program.
+2 (g) Each education service district must submit an annual report to the department that:
+3 (A) Describes how the education service district spent moneys received under this subsection;
+4 and
+5 (B) Includes an evaluation of the education service district’s compliance with the plan from the
+6 superintendent of each school district that participated in the development of the plan.
+7 (3) The State Board of Education shall adopt rules necessary for the distribution of moneys un-
+8 der this section.
+9 SECTION 18. ORS 327.362 is amended to read:
+10 327.362. (1) As used in this section:
+11 (a) “ADMw” means weighted average daily membership, as calculated under ORS 327.013.
+12 (b) “Eligible public charter school” means a public charter school that is not a virtual public
+13 charter school, as defined in ORS 338.005, and that has a student population of which at least 65
+14 percent of the total student population is composed of students from the following combined student
+15 groups:
+16 (A) Racial or ethnic groups that have historically experienced academic disparities, as described
+17 in [ORS 327.180 (2)(b)(B)] section 2 (11)(b) of this 2025 Act; and
+18 (B) Students with disabilities, as described in [ORS 327.180 (2)(b)(C)] section 2 (11)(c) of this
+19 2025 Act.
+20 (2) In addition to those moneys distributed through the State School Fund, the Department of
+21 Education shall award grants under this section to eligible public charter schools from the State-
+22 wide Education Initiatives Account.
+23 (3) The amount of a grant awarded to an eligible public charter school under this section = the
+24 public charter school’s ADMw × the difference between:
+25 (a) The amount of the General Purpose Grant per ADMw for the school district that has
+26 contractually established payment for the provision of educational services to the public charter
+27 school’s students under ORS 338.155 (2) or (3); and
+28 (b) The amount of the General Purpose Grant per ADMw that the public charter school receives
+29 under a contract for the provision of educational services to the public charter school’s students
+30 under ORS 338.155 (2) or (3).
+31 (4) The purpose of grants distributed under this section shall be to increase academic achieve-
+32 ment, including reducing academic disparities, for:
+33 (a) Students from racial or ethnic groups that have historically experienced academic disparities,
+34 as determined under rules adopted by the State Board of Education; and
+35 (b) Students with disabilities.
+36 (5) Any eligible public charter school may apply for and receive a grant as provided by this
+37 section. A grant application must:
+38 (a) Describe how grant moneys will be used to advance the purpose described in subsection (4)
+39 of this section.
+40 (b) Specify the supports that will be:
+41 (A) Provided to students with a disability; or
+42 (B) Used to enhance special education and related services that are provided by a school district
+43 under ORS 338.165 to the students of the public charter school.
+44 (c) Identify any applicable longitudinal performance growth targets for the public charter school
+45 that have been established:
+[17]
+
+A-Eng. SB 141
+1 (A) Under contract between the public charter school and the sponsor of the public charter
+2 school; or
+3 (B) By the public charter school or the school district in which the public charter school is lo-
+4 cated for purposes of grants from the Student Investment Account, as provided by ORS 327.190.
+5 (d) Be submitted based on the timelines and forms prescribed by the department.
+6 (6)(a) If the department determines that a grant application complies with the requirements
+7 prescribed under this section, the department shall enter into a grant agreement with the eligible
+8 public charter school.
+9 (b) A grant agreement must include longitudinal performance growth targets for the public
+10 charter school. If the grant application identified longitudinal performance growth targets, those
+11 targets shall be included in the grant agreement. If the grant application did not identify longitudi-
+12 nal performance growth targets, the public charter school shall collaborate with the department to
+13 develop longitudinal performance growth targets. Longitudinal performance growth targets must:
+14 (A) Be based on data available for longitudinal analysis; and
+15 (B) Use the following applicable metrics:
+16 (i) Third-grade reading proficiency rates, as defined in [ORS 327.190] section 2 of this 2025
+17 Act;
+18 (ii) Regular attendance rates, as defined in [ORS 327.190] section 2 of this 2025 Act; and
+19 (iii) Any other metrics identified by the department in collaboration with the public charter
+20 school.
+21 (7) After the department and the public charter school have entered into a grant agreement, the
+22 department shall award a grant to the public charter school in the amount calculated under sub-
+23 section (3) of this section. A grant recipient shall deposit grant moneys received under this section
+24 into a separate account and shall apply the amounts in that account as provided by the grant
+25 agreement.
+26 (8)(a) Each year, each grant recipient must submit to the department a description of:
+27 (A) How grant moneys received under this section were used to advance the purpose described
+28 in subsection (4) of this section and to meet performance growth targets in the grant agreement; and
+29 (B) Progress made by the grant recipient toward meeting the performance growth targets in the
+30 grant agreement.
+31 (b) A grant recipient shall provide the information required under this subsection based on the
+32 timelines and forms prescribed by the department. To the greatest extent practicable, the depart-
+33 ment shall accept the information described in this subsection in the manner that it is made avail-
+34 able by a public charter school to the sponsor of the public charter school.
+35 (9) To the greatest extent practicable, any requirements prescribed by the department or the
+36 board under this section in relation to an application, a grant agreement or the submission of in-
+37 formation under subsection (8) of this section shall reduce any redundancies between a grant
+38 awarded under this section and a grant awarded from the Student Investment Account. Reduction
+39 in redundancies includes accepting for the purposes of grants awarded under this section any ap-
+40 plicable forms or information submitted by the public charter school to the department or a school
+41 district for the purposes of a grant awarded from the Student Investment Account.
+42 (10) A public charter school and a school district may not consider moneys received by the
+43 public charter school under this section when establishing payment for the provision of educational
+44 services to the public charter school’s students under ORS 338.155 (2) or (3).
+45 (11) Prior to February 1 of each year, the department shall submit to the appropriate interim
+[18]
+
+A-Eng. SB 141
+1 legislative committees a report related to the grants awarded under this section. The report must
+2 describe:
+3 (a) The public charter schools that applied for the grants and the public charter schools that
+4 received the grants;
+5 (b) The longitudinal performance growth targets included in grant agreements, as provided by
+6 subsection (6)(b) of this section; and
+7 (c) Progress made toward meeting longitudinal performance growth targets, as reported under
+8 subsection (8)(a) of this section.
+9 (12) The State Board of Education shall adopt any rules necessary for the distribution of grants
+10 under this section.
+11 SECTION 19. ORS 329.095 is amended to read:
+12 329.095. (1)(a) The Department of Education shall require school districts and schools to conduct
+13 self-evaluations and to periodically update their local district continuous improvement plans. Except
+14 as provided by paragraph (b)(C) of this subsection, the department may not require school districts
+15 or schools to conduct self-evaluations or to update their local district continuous improvement plans
+16 more frequently than biennially.
+17 (b) The department may require a school district to:
+18 (A) File, periodically, or at the department’s request, its local district continuous improvement
+19 plan with the department;
+20 (B) Notify the department of any substantial changes, as defined by rule of the State Board of
+21 Education, to the school district; or
+22 (C) Update its local district continuous improvement plan when there has been a substantial
+23 change, as defined by rule of the board, to the school district.
+24 (c) The self-evaluation process conducted as provided by this subsection shall involve the public
+25 in the setting of local goals. The school districts shall ensure that representatives from the demo-
+26 graphic groups of their school population are invited to participate in the development of local dis-
+27 trict continuous improvement plans to achieve the goals.
+28 (2) As part of setting local goals, school districts shall undertake a communications process that
+29 involves parents, students, teachers, school employees, the educational equity advisory committee
+30 and community representatives to explain and discuss the local goals and their relationship to pro-
+31 grams under this chapter.
+32 (3) At the request of the school district, department staff shall provide ongoing technical as-
+33 sistance in the development and implementation of the local district continuous improvement plan.
+34 (4) The local district continuous improvement plan shall include:
+35 (a) Goals to implement the following:
+36 (A) A rigorous curriculum aligned with state standards;
+37 (B) High-quality instructional programs;
+38 (C) Short-term and long-term professional development plans;
+39 (D) Programs and policies that achieve a safe educational environment;
+40 (E) A plan for family and community engagement;
+41 (F) Staff leadership development;
+42 (G) High-quality data systems;
+43 (H) Improvement planning that is data-driven;
+44 (I) Education service plans for students who have or have not exceeded all of the academic
+45 content standards; and
+[19]
+
+A-Eng. SB 141
+1 (J) A strong school library program;
+2 (b) A review of demographics, student performance, staff characteristics and student access to,
+3 and use of, educational opportunities;
+4 (c) A description of district efforts to achieve local efficiencies and efforts to make better use
+5 of resources; and
+6 (d) A needs assessment, which shall:
+7 (A) Be conducted in a manner that is inclusive of school employees, students from student
+8 groups identified in [ORS 327.180 (2)(b)] section 2 (11) of this 2025 Act and parents of those stu-
+9 dents.
+10 (B) Address the following priorities:
+11 (i) Reducing academic disparities for students from student groups identified in [ORS 327.180
+12 (2)(b)] section 2 (11) of this 2025 Act;
+13 (ii) Meeting students’ mental or behavioral health needs;
+14 (iii) Providing equitable access to academic courses across the school district or public charter
+15 school, with specific emphasis on access by students from student groups identified in [ORS 327.180
+16 (2)(b)] section 2 (11) of this 2025 Act;
+17 (iv) Allowing teachers and staff to have sufficient time to:
+18 (I) Collaborate with other teachers and staff;
+19 (II) Review data on students’ grades, absences and discipline, based on school and on grade level
+20 or course; and
+21 (III) Develop strategies to ensure that at-risk students stay on track to graduate; and
+22 (v) Possible partnerships with other organizations, federally recognized Indian tribes, school
+23 districts, education service districts, regional achievement collaboratives, post-secondary institutions
+24 of education, education partners or nonprofit programs and community-based programs that have
+25 demonstrated achievement of positive outcomes in work with students from student groups identified
+26 in [ORS 327.180 (2)(b)] section 2 (11) of this 2025 Act.
+27 SECTION 20. ORS 336.680, as amended by section 45, chapter 95, Oregon Laws 2024, is
+28 amended to read:
+29 336.680. (1) As used in this section, “approved recovery school” means a school that is under
+30 an agreement with the Department of Education to provide students enrolled in the school with a
+31 holistic approach to:
+32 (a) Educational services for grades 9 through 12; and
+33 (b) Health care services related to recovery from substance use disorders.
+34 (2) The department shall provide or cause to be provided appropriate education for students
+35 enrolled in an approved recovery school. For the purpose of paying the costs of providing education
+36 to students enrolled in an approved recovery school, the Superintendent of Public Instruction shall
+37 make the following:
+38 (a) Payments from amounts available from the State School Fund under ORS 327.029.
+39 (b) Payments from the Statewide Education Initiatives Account, as provided by rule adopted by
+40 the State Board of Education in collaboration with the advisory committee convened under ORS
+41 336.685. The rules adopted as provided by this paragraph may include a minimum amount, a maxi-
+42 mum amount or both for approved recovery schools.
+43 (3) The Superintendent of Public Instruction may contract with a school district, an education
+44 service district or a public charter school to provide or cause to be provided appropriate education
+45 to students enrolled in an approved recovery school. Unless otherwise specified, any educational
+[20]
+
+A-Eng. SB 141
+1 services provided under a contract entered into under this subsection shall be paid as described in
+2 this section and not by any other state moneys distributed based on average daily membership that
+3 are available to the school district, education service district or public charter school for the pur-
+4 pose of providing educational services.
+5 (4) The State Board of Education shall adopt by rule the standards for a recovery school to
+6 become and operate as an approved recovery school. The standards must provide that:
+7 (a) The recovery school must align, to the extent identified by the board, with standards for
+8 accreditation established by a nonprofit accrediting organization composed of representatives of re-
+9 covery schools and individuals who support the growth of recovery schools. The standards must in-
+10 clude requirements that:
+11 (A) The recovery school, in compliance with timelines established by the department, be ac-
+12 credited by a nonprofit accrediting organization that establishes standards for recovery schools.
+13 Nothing in this subparagraph requires the recovery school to be accredited at the time the super-
+14 intendent first enters into a contract with the recovery school.
+15 (B) Student enrollment in the recovery school is voluntary. No school district or state or local
+16 agency may compel or otherwise require a student to enroll in a recovery school. Students enrolled
+17 in an approved recovery school may not be counted in determining the number of pupils in average
+18 daily membership for purposes of ORS 334.175 (5).
+19 (C) All students who reside in this state and who meet the eligibility criteria established under
+20 subsection (8) of this section may enroll in an approved recovery school if space is available. If
+21 space is not available, the approved recovery school may prioritize for enrollment student groups
+22 identified in [ORS 327.180 (2)(b)] section 2 (11) of this 2025 Act.
+23 (D) The school district, education service district or public charter school with which the de-
+24 partment has entered into a contract for a recovery school must agree to award high school diplo-
+25 mas, modified diplomas, extended diplomas and alternative certificates as provided by ORS 329.451
+26 and 339.877. An entity that awards high school diplomas as provided by this subparagraph:
+27 (i) May not impose requirements for a high school diploma that are in addition to the require-
+28 ments prescribed by ORS 329.451 (2)(a) or by rule of the State Board of Education; and
+29 (ii) Must accept any credits previously earned by students in another school or educational
+30 program in this state and apply those credits toward the requirements prescribed by ORS 329.451
+31 (2)(a) or by rule of the State Board of Education.
+32 (E) Except as provided by subparagraphs (F) and (G) of this paragraph, the recovery school must
+33 satisfy the same laws that apply to public charter schools under ORS 338.115.
+34 (F) All administrators and teachers at the recovery school must be licensed by the Teacher
+35 Standards and Practices Commission.
+36 (G) An approved recovery school is not required to comply with the enrollment requirements
+37 prescribed by ORS 338.115 (1)(bb) or (5).
+38 (H) An approved recovery school must comply with the requirements of the uniform budget and
+39 accounting system adopted by rule of the State Board of Education under ORS 327.511.
+40 (b) Recovery schools will be approved, to the greatest extent practicable, in a manner that:
+41 (A) Represents a geographic distribution across this state; and
+42 (B) Takes into consideration the needs for services by the community in which the recovery
+43 school would be located.
+44 (5) Any school that provides the services of a recovery school may enter into a contract with
+45 the superintendent to become an approved recovery school, including schools already providing the
+[21]
+
+A-Eng. SB 141
+1 services of a recovery school and schools that are proposing to provide the services of a recovery
+2 school.
+3 (6) An approved recovery school may enter into agreements with other entities, including
+4 community-based organizations and federally recognized tribes of this state, for the purposes of
+5 providing educational and health care services to students enrolled in the approved recovery school.
+6 (7)(a) The department shall be responsible for:
+7 (A) Identifying, locating and evaluating students enrolled in an approved recovery school who
+8 may be in need of special education and related services; and
+9 (B) Ensuring that eligible students receive special education and related services.
+10 (b) For the purpose of this subsection, the department may enter into a contract with a school
+11 district or an education service district.
+12 (8) The department shall establish eligibility criteria for students to enroll in an approved re-
+13 covery school, based on input from the advisory committee convened under ORS 336.685 and based
+14 on research from a nonprofit organization composed of representatives of recovery schools and in-
+15 dividuals who support the growth of recovery schools and other relevant organizations.
+16 (9) For the purposes of administering this section:
+17 (a) The State Board of Education shall adopt any necessary rules.
+18 (b) The department shall collaborate with the Oregon Health Authority, the Youth Development
+19 Division, the Alcohol and Drug Policy Commission, the Oregon Youth Authority, the Department
+20 of Human Services and local public health and mental health authorities or providers and shall co-
+21 ordinate, to the greatest extent practicable, funding of services provided in relation to approved
+22 recovery schools.
+23 (10) Each biennium, the Department of Education shall prepare a report on the progress, suc-
+24 cesses and challenges of approved recovery schools and submit that report to:
+25 (a) The interim committees of the Legislative Assembly related to education; and
+26 (b) The advisory committee convened under ORS 336.685.
+27 SECTION 21. Section 2, chapter 6, Oregon Laws 2024, is amended to read:
+28 Sec. 2. (1) The Department of Education shall establish and administer the Summer Learning
+29 Grant program.
+30 (2) Under the grant program, the department shall award grants for summer learning programs
+31 that are provided to incoming kindergarten students through outgoing grade 12 students. A summer
+32 learning program is eligible for a grant if the program meets all three of the following requirements:
+33 (a) The program provides academic enrichment by:
+34 (A) Using a variety of learning strategies that align with academic content standards adopted
+35 under ORS 329.045 and focused on mathematics, science, language arts or personal financial educa-
+36 tion and that, when appropriate, assist with credit recovery; and
+37 (B) As appropriate, assisting with school readiness and providing transition supports prior to
+38 kindergarten, prior to middle school, through the middle and high school grades or after high school
+39 graduation.
+40 (b) The program provides youth development by using a broad array of well-rounded enrichment
+41 opportunities that:
+42 (A) Include hands-on, inquiry-based and project-based learning, which may include access to the
+43 arts; and
+44 (B) Support students’ mental, emotional and social well-being.
+45 (c) The program provides equitable access, outreach and engagement by:
+[22]
+
+A-Eng. SB 141
+1 (A) Using culturally and linguistically responsive approaches to student academic success and
+2 well-being; and
+3 (B) Engaging families as partners in students’ academic success.
+4 (3) In addition to the requirements prescribed by subsection (2) of this section, a summer
+5 learning program must be provided for a minimum of 80 total hours for each session of the program.
+6 Calculations made under this subsection may include hours provided by an entity with which a
+7 partnership has been entered, as described in subsection (4)(c) of this section.
+8 (4)(a) Any school district, education service district or public charter school, or any combination
+9 thereof, may apply to receive a grant under this section for a summer learning program.
+10 (b) The department shall award a grant to an applicant based on whether the applicant meets
+11 the requirements for the grant. An application for a grant must include:
+12 (A) A description of the summer learning program and how the program satisfies the require-
+13 ments described in subsections (2) and (3) of this section.
+14 (B) Documentation that the applicant has a plan for summer learning, which may include:
+15 (i) A plan developed under ORS 327.185 to receive a grant from the Student Investment Account;
+16 (ii) An early literacy success plan developed under ORS 327.831 to receive a grant under the
+17 Early Literacy Success School Grant program;
+18 (iii) A plan developed under ORS 327.883 to receive a grant under the High School Graduation
+19 and College and Career Readiness Act; or
+20 (iv) A plan developed as required to receive federal funding, as identified by the State Board
+21 of Education by rule.
+22 (C) A description of how the grant will be used with other funding sources available to the ap-
+23 plicant.
+24 (c)(A) An applicant for a grant may enter into a partnership with one or more entities to provide
+25 a summer learning program that is funded by a grant under this section.
+26 (B) Entities with which an applicant may enter into a partnership include a school district, an
+27 education service district, a federally recognized Indian tribe in this state, a community-based or-
+28 ganization, a unit of local government as defined in ORS 190.003 or a local service district as defined
+29 in ORS 174.116.
+30 (C) If an applicant applies for a grant based on a plan that includes a partnership with an entity
+31 identified in subparagraph (B) of this paragraph, the applicant must provide with the application a
+32 written letter of support from the entity. The letter must include a description of services to be
+33 provided by the entity and the budget of the entity for the provision of those services.
+34 (5)(a) The department shall award grants under this section based on a formula established by
+35 the State Board of Education by rule.
+36 (b) When awarding grants, the department shall:
+37 (A) Prioritize funding for summer learning programs that serve student groups that have his-
+38 torically experienced academic disparities, as [described in ORS 327.180 (2)(b)] identified in section
+39 2 (11) of this 2025 Act.
+40 (B) Encourage and support partnerships with entities identified in subsection (4)(c)(B) of this
+41 section to provide expanded learning opportunities during nonschool hours.
+42 (c) The department shall establish the process and timelines for awarding a grant under this
+43 section. The process must be communicated on the department’s website and be easily accessible
+44 by applicants.
+45 (6)(a) Grants awarded under this section may be used for all expenses related to:
+[23]
+
+A-Eng. SB 141
+1 (A) Providing personnel and staffing for a summer learning program, including professional de-
+2 velopment.
+3 (B) Providing summer learning, including curriculum, technology and other supplies.
+4 (C) Contracting with third parties to provide a summer learning program.
+5 (D) Providing incentives and removing barriers to student participation in a summer learning
+6 program.
+7 (E) Providing facilities that will support and accommodate a summer learning program.
+8 (F) Providing student transportation for a summer learning program.
+9 (G) Providing nutritious snacks and meals to participants of a summer learning program.
+10 (H) Engaging family members in summer learning program activities.
+11 (b) As provided by rule of the State Board of Education, a recipient of a grant received under
+12 this section may use a percentage of the grant moneys for administrative expenses. The rules shall:
+13 (A) Provide for the use of grant moneys for the administrative expenses of both the applicant
+14 and any entities with which the applicant has entered into a partnership to provide a summer
+15 learning program; and
+16 (B) Limit the percentage of grant moneys that may be used for administrative expenses, as al-
+17 lowed under subparagraph (A) of this paragraph, to no more than a total of 10 percent of the grant
+18 amount.
+19 (7) In administering the grant program, the department shall minimize administrative barriers
+20 for grant recipients while retaining accountability for resources allocated and spent. Recipients of
+21 a grant must provide to the department a report that includes:
+22 (a) The number and demographics of students served by the summer learning program;
+23 (b) Activities of the summer learning program;
+24 (c) Information regarding staffing levels of the summer learning program and training provided
+25 to staff of the summer learning program;
+26 (d) A description of how activities of the summer learning program supported the requirements
+27 described in subsection (2) of this section; and
+28 (e) A report on three or more of the following outcome areas:
+29 (A) Perception surveys of the summer learning program, as provided by students, staff and fam-
+30 ilies;
+31 (B) Qualitative data and stories of impact for the summer learning program;
+32 (C) Credits earned by participants of the summer learning program, if applicable;
+33 (D) Participation of the summer learning program provider in site visits, interviews or focus
+34 groups; or
+35 (E) Summer learning program evaluations by a third party.
+36 (8) The State Board of Education may adopt any rules necessary for the administration of this
+37 section.
+38 SECTION 22. ORS 327.016 is amended to read:
+39 327.016. (1) The Department of Education shall prepare an annual report that:
+40 (a) Identifies the total amounts that are:
+41 (A) Allocated to each school district from the State School Fund for students eligible for and
+42 enrolled in an English language learner program as provided by ORS 327.013 (1)(c)(A)(ii);
+43 (B) Expended from the amounts identified in subparagraph (A) of this paragraph for students in
+44 average daily membership who are eligible for and enrolled in an English language learner program;
+45 and
+[24]
+
+A-Eng. SB 141
+1 (C) Expended as described in subparagraph (B) of this paragraph by category of expenditure, as
+2 identified and defined by the State Board of Education by rule.
+3 (b) Summarizes the progress for each school district on meeting objectives and the needs of
+4 students eligible for and enrolled in an English language learner program, including progress of
+5 English language learners toward meeting performance growth targets developed as provided
+6 by section 3 of this 2025 Act.
+7 (c) Provides information on the demographics of students in English language learner programs
+8 in each school district, including:
+9 (A) The average number of years students have been enrolled in an English language learner
+10 program;
+11 (B) The average number of years the students have attended their current schools;
+12 (C) The percentage of students who also receive special education and related services; and
+13 (D) Any other information identified by the department.
+14 (2) The report prepared under subsection (1) of this section must:
+15 (a) Be made available on the department’s website by June 30 of each year;
+16 (b) Be provided to each school district board by September 1 of each year and made available
+17 at the school district’s main office and on the school district’s website; and
+18 (c) Cover the school year ending June 30 of the prior year.
+19 (3) Prior to January 1 of each odd-numbered year, the department shall submit to the interim
+20 legislative committees on education a summary of the two most recent reports prepared under sub-
+21 section (1) of this section.
+22 SECTION 23. ORS 327.214 is repealed.
+23
+24 INTERIM ASSESSMENTS
+25
+26 SECTION 24. ORS 329.485 is amended to read:
+27 329.485. (1) As used in this section:
+28 (a) “Content-based assessment” means testing of the understanding of a student of a predeter-
+29 mined body of knowledge.
+30 (b) “Criterion-referenced assessment” means testing of the knowledge or ability of a student with
+31 respect to some standard.
+32 (c) “Performance-based assessment” means testing of the ability of a student to use knowledge
+33 and skills to create a complex or multifaceted product or complete a complex task.
+34 (2)(a) The Department of Education shall implement statewide a valid and reliable assessment
+35 system for all students that meets technical adequacy standards. The assessment system shall in-
+36 clude criterion-referenced assessments including performance-based assessments, content-based as-
+37 sessments, and other valid methods to measure the academic content standards and to identify
+38 students who meet or exceed the standards.
+39 (b) The department shall develop the statewide assessment system in mathematics, science, lan-
+40 guage arts, history, geography, economics and civics.
+41 (3) In addition to the assessment system implemented under subsection (2) of this section, the
+42 department may make available to school districts and public charter schools an assessment system
+43 that uses criterion-referenced assessments, including performance-based assessments and content-
+44 based assessments to:
+45 (a) Measure a student’s progress toward mastery of the knowledge and skills of the student’s
+[25]
+
+A-Eng. SB 141
+1 current grade level or course content level;
+2 (b) Determine the student’s level of mastery, which shall be determined regardless of the actual
+3 grade level of the student and may be determined by adapting the assessment during the assessment
+4 process as a result of the performance of the student;
+5 (c) Track and provide reports on the progress of a student based on the information provided
+6 under paragraphs (a) and (b) of this subsection; and
+7 (d) Provide predictions of anticipated student progress that are based on the information pro-
+8 vided under this subsection and not on the current grade level of the student.
+9 (4)(a) School districts and public charter schools shall implement the statewide assessment sys-
+10 tem in mathematics, science and language arts. In addition, school districts and public charter
+11 schools may implement the statewide assessment system in history, geography, economics and civics.
+12 (b) School districts and public charter schools may choose to implement the assessment system
+13 described in subsection (3) of this section.
+14 (5)(a) School districts and public charter schools shall administer interim assessments in
+15 mathematics and language arts to measure student academic growth during the school year.
+16 (b) To comply with the provisions of this subsection, school districts and public charter
+17 schools must:
+18 (A) Select interim assessments that measure student performance growth from the list
+19 of interim assessments adopted by the State Board of Education;
+20 (B) At least three times each school year, administer interim assessments selected under
+21 subparagraph (A) of this paragraph in mathematics and language arts; and
+22 (C) For interim assessments in mathematics and language arts administered as provided
+23 by subparagraph (B) of this paragraph to students in any grade from kindergarten through
+24 grade eight, review the data collected from the interim assessments:
+25 (i) At least three times each school year, for the administrators of each of the schools
+26 of the school district and for the administrators of each public charter school; and
+27 (ii) At least three times each school year during a public meeting, for the superintendent
+28 of the school district, the school district board and, if applicable, the governing body of the
+29 public charter school.
+30 (c) For the purpose of this subsection, the State Board of Education shall adopt a list of
+31 no more than four approved interim assessments.
+32 [(5)(a)] (6)(a) Each year the resident school district shall be accountable for determining the
+33 student’s progress toward achieving the academic content standards. Progress toward the academic
+34 content standards:
+35 (A) Shall clearly show the student and parents whether the student is making progress toward
+36 meeting or exceeding the academic content standards at the student’s current grade level or course
+37 content level;
+38 (B) Shall be based on the student’s progress toward mastery of a continuum of academic
+39 knowledge and skills; and
+40 (C) May be based on the student’s progress in a continuum of knowledge and skills that are not
+41 academic and that may include student behaviors that are defined by the school district.
+42 (b) School districts shall determine the method and format for showing student progress toward
+43 achieving the academic content standards. Communications on student progress shall include a
+44 reasonable number, as determined by the school district, of academic knowledge and skills in a
+45 content area to enable parents and students to understand a student’s progress toward meeting or
+[26]
+
+A-Eng. SB 141
+1 exceeding the academic content standards. No more than three indicators of academic knowledge
+2 and skills per content area reporting category shall be required as provided by this section. A
+3 school district may use more than three indicators of academic knowledge and skills per content
+4 area reporting category if the school district implements a proficiency education system as provided
+5 by ORS 329.119.
+6 [(6)] (7) In addition to the requirements described in subsection [(5)] (6) of this section, the
+7 school district shall adopt and implement a reporting system based on the school district board
+8 adopted course content of the school district’s curriculum. The reporting system:
+9 (a) Shall clearly show the student and parents whether the student is achieving course require-
+10 ments at the student’s current grade level or course content level;
+11 (b) Shall be based on the student’s progress toward mastery of a continuum of academic knowl-
+12 edge and skills; and
+13 (c) May be based on the student’s progress in a continuum of knowledge and skills that are not
+14 academic and that may include student behaviors that are defined by the school district.
+15 [(7)] (8) If a student has not met or has exceeded all of the academic content standards, the
+16 school district shall make additional services or alternative educational or public school options
+17 available to the student.
+18 [(8)] (9) If the student to whom additional services or alternative educational options have been
+19 made available does not meet or exceed the academic content standards within one year, the school
+20 district, with the consent of the parents, shall make an appropriate placement, which may include
+21 an alternative education program or the transfer of the student to another public school in the
+22 school district or to a public school in another school district that agrees to accept the student. The
+23 school district that receives the student shall be entitled to payment. The payment shall consist of:
+24 (a) An amount equal to the school district’s expenses from its local revenues for each student
+25 in average daily membership, payable by the resident school district in the same year; and
+26 (b) Any state and federal funds the attending school district is entitled to receive payable as
+27 provided in ORS 339.133 (2)(b).
+28 SECTION 25. (1) The amendments to ORS 329.485 by section 24 of this 2025 Act become
+29 operative on July 1, 2026.
+30 (2) Notwithstanding the operative date set forth in subsection (1) of this section, the
+31 State Board of Education shall adopt a list of approved interim assessments to measure
+32 student performance growth no later than January 31, 2026.
+33 (3) The amendments to ORS 329.485 by section 24 of this 2025 Act first apply to the
+34 2026-2027 school year.
+35
+36 CURRICULA STANDARDS
+37
+38 SECTION 26. ORS 327.837 is amended to read:
+39 327.837. (1) Based on the reports submitted under ORS 327.835, the Department of Education
+40 shall monitor a school district’s or a public charter school’s progress toward achieving the goals
+41 established in the early literacy success plan, as described in ORS 327.831 (3).
+42 (2) The department shall intervene when a school district or public charter school does not meet
+43 the goals established in the early literacy success plan.
+44 (3) When the department intervenes, as provided by subsection (2) of this section, the depart-
+45 ment:
+[27]
+
+A-Eng. SB 141
+1 (a) Shall assist the school district or the public charter school in developing a corrective action
+2 plan; [and]
+3 (b) May retain any or all of the amount the school district or public charter school would have
+4 received as a distribution under ORS 327.833 and may use a portion of the amount retained to pre-
+5 pare and assist the school district or the public charter school in implementing the corrective action
+6 plan[.];
+7 (c) May require the school district or public charter school to adopt textbooks or other
+8 instructional materials from the list of textbooks and other instructional materials adopted
+9 by the State Board of Education under ORS 337.050 for early literacy; and
+10 (d) May require the school district or public charter school to participate in school or
+11 school district training or improvement activities, as identified by the department.
+12 (4) An intervention and corrective action plan shall continue until the school district or public
+13 charter school makes sufficient and sustained progress toward achieving the goals established in the
+14 early literacy success plan. The department shall determine when sufficient and sustained progress
+15 has been achieved.
+16 (5) If a school district or public charter school continues to fail to make progress toward
+17 achieving the goals established in the early literacy success plan, the department may take addi-
+18 tional action, including not allowing for the distribution to the school district or public charter
+19 school of any additional moneys under ORS 327.833.
+20 SECTION 27. ORS 337.065 is repealed.
+21
+22 REDUCTION OF REDUNDANCIES
+23
+24 SECTION 28. (1) The Department of Education shall study the reporting requirements
+25 imposed on school districts, as defined in section 2 of this 2025 Act.
+26 (2) As part of the study conducted under this section, the department shall identify:
+27 (a) Requirements for school districts to report to the department;
+28 (b) State reporting requirements that can be decreased in frequency, eliminated or con-
+29 solidated;
+30 (c) State reporting requirements that can be aligned with federal reporting requirements,
+31 including any necessary changes to state programs to align with federal programs; and
+32 (d) Statutory changes that would provide for the alignment of grants, programs, plan-
+33 ning, reporting and monitoring processes.
+34 (3) The department shall submit a report on the study conducted under this section in
+35 the manner provided by ORS 192.245, and may include recommendations for legislation, to
+36 the interim committees of the Legislative Assembly related to education no later than De-
+37 cember 15, 2026.
+38
+39 DISTRICT STANDARDS
+40
+41 SECTION 29. (1) The Department of Education shall contract with a public or private
+42 entity to review the administrative rule requirements that must be met for a school district
+43 to be considered standard under ORS 327.103 or an education service district to be considered
+44 standard under ORS 334.217.
+45 (2) When conducting the review under subsection (1) of this section, the entity shall
+[28]
+
+A-Eng. SB 141
+1 identify:
+2 (a) Standards that best support student outcomes and that should be prioritized by the
+3 department and districts.
+4 (b) Standards that make less significant contributions to the support of student outcomes
+5 and can be removed.
+6 (c) Effective methods for enforcing whether a district is standard.
+7 (d) A process for a person who resides in the district, or a parent or guardian of a stu-
+8 dent who attends school in the district, to submit a complaint about noncompliance with a
+9 standard, including timelines for investigating and resolving the complaint. The process may
+10 require the person, parent or guardian to first attempt to resolve the complaint with the
+11 district when the complaint involves specified types of standards.
+12 (3) The department shall submit a report on the review required under this section in the
+13 manner provided by ORS 192.245, and may include recommendations for legislation, to the
+14 interim committees of the Legislative Assembly related to education no later than December
+15 15, 2026.
+16 SECTION 30. Section 29 of this 2025 Act is repealed on January 2, 2027.
+17 SECTION 31. ORS 326.051 is amended to read:
+18 326.051. Subject to ORS 417.300 and 417.305:
+19 (1) In addition to such other duties as are prescribed by law and pursuant to the requirement
+20 of ORS chapter 183, the State Board of Education shall:
+21 (a) Establish and enforce state standards for public kindergartens and public elementary and
+22 secondary schools consistent with the policies stated in ORS 326.011, including providing a pro-
+23 cess for a person who resides in the district, or a parent or guardian of a student who at-
+24 tends school in the district, to file a complaint about noncompliance with a standard.
+25 (b) Adopt rules for the general governance of public kindergartens and public elementary and
+26 secondary schools.
+27 (c) Prescribe required or minimum courses of study.
+28 (d) Adopt rules for public kindergartens and public elementary and secondary schools consistent
+29 with the policy stated in ORS 342.437.
+30 (e) Adopt rules regarding school and interscholastic activities.
+31 (f) Adopt rules that provide that no public elementary or secondary school shall discriminate in
+32 determining participation in interscholastic activities. As used in this paragraph, “discrimination”
+33 has the meaning given that term in ORS 659.850.
+34 (g) Adopt rules that will eliminate the use and purchase of elemental mercury, mercury com-
+35 pounds and mercury-added instructional materials by public elementary and secondary schools.
+36 (2) The State Board of Education may:
+37 (a) Consistent with the laws of this state, accept money or property not otherwise provided for
+38 under paragraph (b) of this subsection, which is donated for the use or benefit of the public
+39 kindergartens and public elementary and secondary schools and use such money or property for the
+40 purpose for which it was donated. Until it is used, the board shall deposit any money received under
+41 this paragraph in a special fund with the State Treasurer as provided in ORS 293.265 to 293.275.
+42 (b) Apply for federal funds, accept and enter into any contracts or agreements on behalf of the
+43 state for the receipt of funds from the federal government or its agencies and disburse or expend
+44 the federal funds as provided by ORS 327.128. This paragraph applies to federal funds to be used for:
+45 (A) Educational purposes, including but not limited to any funds available for the school lunch
+[29]
+
+A-Eng. SB 141
+1 program;
+2 (B) Career and technical education programs in public elementary and secondary schools; and
+3 (C) Any grants available to the state or its political subdivisions for general federal aid for
+4 public kindergartens, public elementary schools and public secondary schools and their auxiliary
+5 services, improvement of teacher preparation, teacher salaries, construction of school buildings, ad-
+6 ministration of the Department of Education and any other educational activities under the juris-
+7 diction of the State Board of Education.
+8 (c) Adopt rules to administer the United States Department of Agriculture’s National School
+9 Lunch Program and School Breakfast Program for public and private prekindergarten through grade
+10 12 schools and residential child care facilities.
+11 SECTION 32. ORS 334.217 is amended to read:
+12 334.217. (1) The State Board of Education by rule shall establish and enforce standards to de-
+13 termine the adequacy of services and facilities provided by the education service districts. In es-
+14 tablishing such standards, the state board shall:
+15 (a) Consider the most economic method of providing services and facilities, the quality of the
+16 services and facilities according to the best educational standards, and the needs of the students[.];
+17 and
+18 (b) Provide a process for a person who resides in the district, or a parent or guardian
+19 of a student who attends school in the district, to file a complaint about noncompliance with
+20 a standard.
+21 (2) When the Superintendent of Public Instruction determines pursuant to rule that an education
+22 service district is nonstandard, the district designated nonstandard shall file a plan to meet stan-
+23 dards over a specified period of time. The Superintendent of Public Instruction may accept, reject
+24 or modify the plan and order the nonstandard district to comply with the plan as approved by the
+25 superintendent. Once a plan is approved, the district shall be conditionally standard until all defi-
+26 ciencies are corrected. If a district corrects all deficiencies, the district shall be designated as
+27 standard. The district shall have 180 days from the date the plan is accepted to make all corrections.
+28 After that time, the Superintendent of Public Instruction may impose sanctions on the district if the
+29 district has not made the necessary corrections.
+30 (3) The state board shall establish by rule appropriate sanctions for noncompliance. The sanc-
+31 tions may include:
+32 (a) Mandatory merger of the nonstandard education service district with a contiguous education
+33 service district that is standard;
+34 (b) The sanctions described in ORS 342.173, if applicable;
+35 (c) The withholding of funds from the State School Fund;
+36 (d) The removal of the superintendent of the education service district;
+37 (e) The temporary governance of the education service district by the state board; or
+38 (f) Dissolution of the education service district.
+39 SECTION 33. (1) The amendments to ORS 326.051 and 334.217 by sections 31 and 32 of this
+40 2025 Act become operative on December 31, 2026.
+41 (2) When adopting rules for the purposes of determining how to enforce standards and
+42 of providing a complaint process for a person who resides in the district, or a parent or
+43 guardian of a student who attends school in the district, to file a complaint about noncom-
+44 pliance with a standard, including the timelines for the investigation and resolution of a
+45 complaint, the State Board of Education shall take into consideration the review conducted
+[30]
+
+A-Eng. SB 141
+1 as provided by section 29 of this 2025 Act.
+2
+3 DEPARTMENT OF EDUCATION REPORT
+4
+5 SECTION 34. No later than December 15, 2025, the Department of Education shall submit
+6 a report in the manner provided by ORS 192.245 to the interim committees of the Legislative
+7 Assembly related to education. The report must provide a summary of:
+8 (1) The administrative and organizational changes made to the department between
+9 January 1, 2025, and December 1, 2025, to:
+10 (a) Improve grant consolidation, reporting, data collection and public transparency before
+11 the 2026-2027 school year;
+12 (b) Improve and align internal operations across programs and offices in the department
+13 before the 2026-2027 school year; and
+14 (c) Organize state and regional efforts to elevate best practices and responsive support
+15 for school districts before the 2026-2027 school year.
+16 (2) The status on the implementation of the provisions of this 2025 Act.
+17 SECTION 35. Section 34 of this 2025 Act is repealed on January 2, 2026.
+18
+19 MISCELLANEOUS
+20
+21 SECTION 36. The unit captions used in this 2025 Act are provided only for the conven-
+22 ience of the reader and do not become part of the statutory law of this state or express any
+23 legislative intent in the enactment of this 2025 Act.
+24 SECTION 37. This 2025 Act being necessary for the immediate preservation of the public
+25 peace, health and safety, an emergency is declared to exist, and this 2025 Act takes effect
+26 on its passage.
+27
+[31]
