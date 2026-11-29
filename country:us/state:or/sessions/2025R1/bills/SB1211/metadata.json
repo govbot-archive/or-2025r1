@@ -1,0 +1,102 @@
+{
+  "legislative_session": "2025R1",
+  "identifier": "SB1211",
+  "title": "Relating to the possession of firearms by certain persons; declaring an emergency.",
+  "from_organization": "~{\"classification\": \"upper\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Directs the court to enter an order, at the first appearance on a charge of misdemeanor unlawful possession of a controlled substance, prohibiting the charged person from possessing a firearm. Specifies a process for surrendering firearms and the return of firearms. Specifies the circumstances when the court must terminate the order. Provides that possession of a firearm by the prohibited person is punishable by a maximum of 364 days' imprisonment, a $6,250 fine, or both. Requires that deflection programs, including those receiving grant funding, require participants to transfer all firearms to a law enforcement agency, a gun dealer or a third party until the program is completed. Declares an emergency, effective on passage."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-or-2025r1-sb1211"
+    }
+  ],
+  "actions": [
+    {
+      "description": "Introduction and first reading. Referred to President's desk.",
+      "date": "2025-05-28T20:29:31+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:16Z"
+      }
+    },
+    {
+      "description": "Referred to Judiciary.",
+      "date": "2025-05-30T00:07:47+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:16Z"
+      }
+    },
+    {
+      "description": "In committee upon adjournment.",
+      "date": "2025-06-28T06:15:00+00:00",
+      "organization_id": "~{\"classification\": \"upper\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:16Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Cedric Hayden",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Cedric Hayden\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/SB1211/Introduced",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/SB1211",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:or/government",
+    "name": "Oregon",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:or"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:16Z"
+  }
+}

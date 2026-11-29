@@ -1,0 +1,102 @@
+{
+  "legislative_session": "2025R1",
+  "identifier": "HB3812",
+  "title": "Relating to school nursing.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "Requires school districts to develop, implement and annually update a health services plan for the students of the school district. Prescribes standards for the health services plans. Modifies the categories of students requiring school nursing services and the ratios for students in those categories. Directs the Teacher Standards and Practices Commission to offer professional development on school health services and apply any hours taken toward the renewal of an administrative license."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-or-2025r1-hb3812"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading. Referred to Speaker's desk.",
+      "date": "2025-02-27T19:29:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:15Z"
+      }
+    },
+    {
+      "description": "Referred to Education.",
+      "date": "2025-03-05T00:19:48+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:15Z"
+      }
+    },
+    {
+      "description": "In committee upon adjournment.",
+      "date": "2025-06-28T06:15:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:15Z"
+      }
+    }
+  ],
+  "sponsorships": [
+    {
+      "name": "Rep Neron",
+      "classification": "primary",
+      "entity_type": "person",
+      "primary": true,
+      "person_id": "~{\"name\": \"Rep Neron\"}",
+      "organization_id": null
+    }
+  ],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB3812/Introduced",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    }
+  ],
+  "documents": [],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB3812",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:or/government",
+    "name": "Oregon",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:or"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:15Z"
+  }
+}

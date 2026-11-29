@@ -1,0 +1,324 @@
+{
+  "legislative_session": "2025R1",
+  "identifier": "HB2481",
+  "title": "Relating to behavioral health.",
+  "from_organization": "~{\"classification\": \"lower\"}",
+  "classification": [
+    "bill"
+  ],
+  "subject": [],
+  "abstracts": [
+    {
+      "note": "summary",
+      "abstract": "</b> </i>] [<i>Requires the Oregon Health Authority to study behavioral health. Directs the authority to submit findings to the interim committees of the Legislative Assembly related to health not later than September 15, 2026.</i>] <b>Authorizes the Oregon Public Guardian and Conservator to establish a program for persons found to lack fitness to proceed and to receive records concerning such persons. <b>Modifies provisions in civil commitment proceedings regarding notices of the right to counsel and the appointment of counsel.</b> [<i>Sunsets on January 2, 2027.</i>]."
+    }
+  ],
+  "other_titles": [],
+  "other_identifiers": [
+    {
+      "identifier": "ocd-bill-or-2025r1-hb2481"
+    }
+  ],
+  "actions": [
+    {
+      "description": "First reading. Referred to Speaker's desk.",
+      "date": "2025-01-13T16:01:32+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "introduction",
+        "reading-1",
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Referred to Judiciary.",
+      "date": "2025-01-17T20:47:46+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Work Session held.",
+      "date": "2025-04-08T22:02:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Without recommendation as to passage and be referred to Addiction and Community Safety Response.",
+      "date": "2025-04-11T21:48:08+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Referred to Addiction and Community Safety Response by order of Speaker.",
+      "date": "2025-04-11T21:48:09+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Public Hearing held.",
+      "date": "2025-04-24T00:01:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Work Session held.",
+      "date": "2025-05-22T00:02:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Recommendation: Do pass with amendments, be printed A-Engrossed, and be referred to Ways and Means.",
+      "date": "2025-05-28T22:41:23+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "committee-passage-favorable"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "Referred to Ways and Means by order of Speaker.",
+      "date": "2025-05-28T22:41:24+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [
+        "referral-committee"
+      ],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    },
+    {
+      "description": "In committee upon adjournment.",
+      "date": "2025-06-28T06:15:00+00:00",
+      "organization_id": "~{\"classification\": \"lower\"}",
+      "classification": [],
+      "related_entities": [],
+      "_processing": {
+        "log_file_created": "2026-11-29T16:36:17Z"
+      }
+    }
+  ],
+  "sponsorships": [],
+  "related_bills": [],
+  "versions": [
+    {
+      "note": "A-Engrossed",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2481/A-Engrossed",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "House Amendments to Introduced",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2481/House%20Amendments%20to%20Introduced",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    },
+    {
+      "note": "Introduced",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/MeasureDocument/HB2481/Introduced",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": ""
+    },
+    {
+      "note": "JACSR Amendment -11",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/29271",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "",
+      "classification": "amendment"
+    }
+  ],
+  "documents": [
+    {
+      "note": "2025-04-08 Proposed Amendment -1",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28591",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-04-08",
+      "classification": ""
+    },
+    {
+      "note": "2025-04-23 Proposed Amendment -2",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28735",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-04-23",
+      "classification": ""
+    },
+    {
+      "note": "2025-04-23 Proposed Amendment -3",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28736",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-04-23",
+      "classification": ""
+    },
+    {
+      "note": "2025-04-23 Proposed Amendment -6",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28737",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-04-23",
+      "classification": ""
+    },
+    {
+      "note": "2025-04-23 Proposed Amendment -5",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28743",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-04-23",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -2",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28978",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -3",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28979",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -5",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28980",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -6",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28981",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -7",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/28982",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    },
+    {
+      "note": "2025-05-14 Proposed Amendment -9",
+      "links": [
+        {
+          "url": "https://olis.oregonlegislature.gov/liz/2025R1/Downloads/ProposedAmendment/29046",
+          "media_type": "application/pdf"
+        }
+      ],
+      "date": "2025-05-14",
+      "classification": ""
+    }
+  ],
+  "citations": [],
+  "sources": [
+    {
+      "url": "https://olis.oregonlegislature.gov/liz/2025R1/Measures/Overview/HB2481",
+      "note": ""
+    }
+  ],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:or/government",
+    "name": "Oregon",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:or"
+  },
+  "_processing": {
+    "logs_latest_update": "2026-11-29T16:36:17Z"
+  }
+}

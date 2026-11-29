@@ -1,0 +1,14 @@
+{
+  "name": "Oregon Legislative Assembly",
+  "classification": "legislature",
+  "parent_id": null,
+  "links": [],
+  "sources": [],
+  "extras": {},
+  "jurisdiction": {
+    "id": "ocd-jurisdiction/country:us/state:or/government",
+    "name": "Oregon",
+    "classification": "state",
+    "division_id": "ocd-division/country:us/state:or"
+  }
+}
