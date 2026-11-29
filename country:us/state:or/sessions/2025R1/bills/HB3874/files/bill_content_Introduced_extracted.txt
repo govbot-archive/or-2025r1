@@ -1,0 +1,455 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 3874
+Sponsored by Representative HELM; Representatives GAMBA, OWENS
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: Raises to 100 MW the smallest size that a wind power plant needs to be before a site
+certificate from EFSC is required. (Flesch Readability Score: 62.1).
+Increases from 50 megawatts to 100 megawatts the minimum size that a wind energy facility
+needs to be before a wind energy facility is required to obtain a site certificate from the Energy
+Facility Siting Council.
+1 A BILL FOR AN ACT
+2 Relating to the jurisdiction of the Energy Facility Siting Council over wind energy facilities;
+3 amending ORS 215.446, 469.300 and 469.320.
+4 Be It Enacted by the People of the State of Oregon:
+5 SECTION 1. ORS 469.300, as amended by section 1, chapter 25, Oregon Laws 2024, is amended
+6 to read:
+7 469.300. As used in ORS 469.300 to 469.563, 469.590 to 469.619, 469.930 and 469.992, unless the
+8 context requires otherwise:
+9 (1) “Applicant” means any person who makes application for a site certificate in the manner
+10 provided in ORS 469.300 to 469.563, 469.590 to 469.619, 469.930 and 469.992.
+11 (2) “Application” means a request for approval of a particular site or sites for the construction
+12 and operation of an energy facility or the construction and operation of an additional energy facility
+13 upon a site for which a certificate has already been issued, filed in accordance with the procedures
+14 established pursuant to ORS 469.300 to 469.563, 469.590 to 469.619, 469.930 and 469.992.
+15 (3) “Associated transmission lines” means new transmission lines constructed to connect an en-
+16 ergy facility to the first point of junction of such transmission line or lines with either a power
+17 distribution system or an interconnected primary transmission system or both or to the Northwest
+18 Power Grid.
+19 (4) “Average electric generating capacity” means the peak generating capacity of the facility
+20 divided by one of the following factors:
+21 (a) For wind facilities, 3.00;
+22 (b) For geothermal energy facilities, 1.11; or
+23 (c) For all other energy facilities, 1.00.
+24 (5) “Battery energy storage system” means an energy storage system that, other than for per-
+25 sonal, noncommercial use:
+26 (a) Collects energy from the electric grid or an energy generation facility;
+27 (b) Uses rechargeable batteries to retain and store the energy for a period of time; and
+28 (c) Discharges the energy after storage to provide electricity when needed.
+29 (6) “Combustion turbine power plant” means a thermal power plant consisting of one or more
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 1665
+
+HB 3874
+1 fuel-fired combustion turbines and any associated waste heat combined cycle generators.
+2 (7) “Construction” means work performed on a site, excluding surveying, exploration or other
+3 activities to define or characterize the site, the cost of which exceeds $250,000.
+4 (8) “Council” means the Energy Facility Siting Council established under ORS 469.450.
+5 (9) “Department” means the State Department of Energy created under ORS 469.030.
+6 (10) “Director” means the Director of the State Department of Energy appointed under ORS
+7 469.040.
+8 (11) “Electric utility” means persons, regulated electrical companies, people’s utility districts,
+9 joint operating agencies, electric cooperatives, municipalities or any combination thereof, engaged
+10 in or authorized to engage in the business of generating, supplying, transmitting or distributing
+11 electric energy.
+12 (12)(a) “Energy facility” means any of the following:
+13 (A) An electric power generating plant with a nominal electric generating capacity of 25 mega-
+14 watts or more, including but not limited to:
+15 (i) Thermal power;
+16 (ii) Combustion turbine power plant; or
+17 (iii) Solar thermal power plant.
+18 (B) A nuclear installation as defined in this section.
+19 (C) A high voltage transmission line of more than 10 miles in length with a capacity of 230,000
+20 volts or more to be constructed in more than one city or county in this state, but excluding:
+21 (i) Lines proposed for construction entirely within 500 feet of an existing corridor occupied by
+22 high voltage transmission lines with a capacity of 230,000 volts or more;
+23 (ii) Lines of 57,000 volts or more that are rebuilt and upgraded to 230,000 volts along the same
+24 right of way; and
+25 (iii) Associated transmission lines.
+26 (D) A solar photovoltaic power generation facility using more than:
+27 (i) 240 acres located on high-value farmland as defined in ORS 195.300;
+28 (ii) 2,560 acres located on land that is predominantly cultivated or that, if not cultivated, is
+29 predominantly composed of soils that are in capability classes I to IV, as specified by the National
+30 Cooperative Soil Survey operated by the Natural Resources Conservation Service of the United
+31 States Department of Agriculture; or
+32 (iii) 3,840 acres located on any other land.
+33 (E) A pipeline that is:
+34 (i) At least six inches in diameter, and five or more miles in length, used for the transportation
+35 of crude petroleum or a derivative thereof, liquefied natural gas, a geothermal energy form in a
+36 liquid state or other fossil energy resource, excluding a pipeline conveying natural or synthetic gas;
+37 (ii) At least 16 inches in diameter, and five or more miles in length, used for the transportation
+38 of natural or synthetic gas, but excluding:
+39 (I) A pipeline proposed for construction of which less than five miles of the pipeline is more than
+40 50 feet from a public road, as defined in ORS 368.001; or
+41 (II) A parallel or upgraded pipeline up to 24 inches in diameter that is constructed within the
+42 same right of way as an existing 16-inch or larger pipeline that has a site certificate, if all studies
+43 and necessary mitigation conducted for the existing site certificate meet or are updated to meet
+44 current site certificate standards; or
+45 (iii) At least 16 inches in diameter and five or more miles in length used to carry a geothermal
+[2]
+
+HB 3874
+1 energy form in a gaseous state but excluding a pipeline used to distribute heat within a geothermal
+2 heating district established under ORS chapter 523.
+3 (F) A synthetic fuel plant which converts a natural resource including, but not limited to, coal
+4 or oil to a gas, liquid or solid product intended to be used as a fuel and capable of being burned to
+5 produce the equivalent of two billion Btu of heat a day.
+6 (G) A plant which converts biomass to a gas, liquid or solid product, or combination of such
+7 products, intended to be used as a fuel and if any one of such products is capable of being burned
+8 to produce the equivalent of six billion Btu of heat a day.
+9 (H) A storage facility for liquefied natural gas constructed after September 29, 1991, that is de-
+10 signed to hold at least 70,000 gallons.
+11 (I) A surface facility related to an underground gas storage reservoir that, at design injection
+12 or withdrawal rates, will receive or deliver more than 50 million cubic feet of natural or synthetic
+13 gas per day, or require more than 4,000 horsepower of natural gas compression to operate, but ex-
+14 cluding:
+15 (i) The underground storage reservoir;
+16 (ii) The injection, withdrawal or monitoring wells and individual wellhead equipment; and
+17 (iii) An underground gas storage reservoir into which gas is injected solely for testing or res-
+18 ervoir maintenance purposes or to facilitate the secondary recovery of oil or other hydrocarbons.
+19 (J) An electric power generating plant with an average electric generating capacity of 50
+20 megawatts or more if the power is produced from geothermal [or wind] energy at a single energy
+21 facility or within a single energy generation area.
+22 (K) An electric power generating plant with an average electric generating capacity of
+23 100 megawatts or more if the power is produced from wind energy at a single energy facility
+24 or within a single energy generation area.
+25 (b) “Energy facility” does not include a hydroelectric facility or an energy facility under para-
+26 graph (a)(A)(iii) or (D) of this subsection that is established on the site of a decommissioned United
+27 States Air Force facility that has adequate transmission capacity to serve the energy facility.
+28 (13) “Energy generation area” means an area within which the effects of two or more small
+29 generating plants may accumulate so the small generating plants have effects of a magnitude similar
+30 to a single generating plant of 35 megawatts average electric generating capacity or more. An “en-
+31 ergy generation area” for facilities using a geothermal resource and covered by a unit agreement,
+32 as provided in ORS 522.405 to 522.545 or by federal law, shall be defined in that unit agreement. If
+33 no such unit agreement exists, an energy generation area for facilities using a geothermal resource
+34 shall be the area that is within two miles, measured from the electrical generating equipment of the
+35 facility, of an existing or proposed geothermal electric power generating plant, not including the site
+36 of any other such plant not owned or controlled by the same person.
+37 (14) “Extraordinary nuclear occurrence” means any event causing a discharge or dispersal of
+38 source material, special nuclear material or by-product material as those terms are defined in ORS
+39 453.605, from its intended place of confinement off-site, or causing radiation levels off-site, that the
+40 United States Nuclear Regulatory Commission or its successor determines to be substantial and to
+41 have resulted in or to be likely to result in substantial damages to persons or property off-site.
+42 (15) “Facility” means an energy facility together with any related or supporting facilities.
+43 (16) “Geothermal reservoir” means an aquifer or aquifers containing a common geothermal fluid.
+44 (17) “Local government” means a city or county.
+45 (18) “Nominal electric generating capacity” means the maximum net electric power output of
+[3]
+
+HB 3874
+1 an energy facility based on the average temperature, barometric pressure and relative humidity at
+2 the site during the times of the year when the facility is intended to operate.
+3 (19) “Nuclear incident” means any occurrence, including an extraordinary nuclear occurrence,
+4 that results in bodily injury, sickness, disease, death, loss of or damage to property or loss of use
+5 of property due to the radioactive, toxic, explosive or other hazardous properties of source material,
+6 special nuclear material or by-product material as those terms are defined in ORS 453.605.
+7 (20) “Nuclear installation” means any power reactor, nuclear fuel fabrication plant, nuclear fuel
+8 reprocessing plant, waste disposal facility for radioactive waste, and any facility handling that
+9 quantity of fissionable materials sufficient to form a critical mass. “Nuclear installation” does not
+10 include any such facilities that are part of a thermal power plant.
+11 (21) “Nuclear power plant” means an electrical or any other facility using nuclear energy with
+12 a nominal electric generating capacity of 25 megawatts or more, for generation and distribution of
+13 electricity, and associated transmission lines.
+14 (22) “Person” means an individual, partnership, joint venture, private or public corporation, as-
+15 sociation, firm, public service company, political subdivision, municipal corporation, government
+16 agency, people’s utility district, or any other entity, public or private, however organized.
+17 (23) “Project order” means the order, including any amendments, issued by the State Department
+18 of Energy under ORS 469.330.
+19 (24)(a) “Radioactive waste” includes all material which is discarded, unwanted or has no present
+20 lawful economic use, and contains mined or refined naturally occurring isotopes, accelerator
+21 produced isotopes and by-product material, source material or special nuclear material as those
+22 terms are defined in ORS 453.605.
+23 (b) “Radioactive waste” does not include:
+24 (A) Materials identified by the council by rule as presenting no significant danger to the public
+25 health and safety.
+26 (B) Uranium mine overburden or uranium mill tailings, mill wastes or mill by-product materials
+27 as those terms are defined in Title 42, United States Code, section 2014, on June 25, 1979.
+28 (25) “Related or supporting facilities” means any structure, proposed by the applicant, to be
+29 constructed or substantially modified in connection with the construction of an energy facility, in-
+30 cluding associated transmission lines, reservoirs, storage facilities, intake structures, road and rail
+31 access, pipelines, barge basins, office or public buildings, and commercial and industrial structures.
+32 “Related or supporting facilities” does not include geothermal or underground gas storage reser-
+33 voirs, production, injection or monitoring wells or wellhead equipment or pumps.
+34 (26) “Site” means any proposed location of an energy facility and related or supporting facilities.
+35 (27) “Site certificate” means the binding agreement between the State of Oregon and the appli-
+36 cant, authorizing the applicant to construct and operate a facility on an approved site, incorporating
+37 all conditions imposed by the council on the applicant.
+38 (28) “Thermal power plant” means an electrical facility using any source of thermal energy with
+39 a nominal electric generating capacity of 25 megawatts or more, for generation and distribution of
+40 electricity, and associated transmission lines, including but not limited to a nuclear-fueled,
+41 geothermal-fueled or fossil-fueled power plant, but not including a portable power plant the principal
+42 use of which is to supply power in emergencies. “Thermal power plant” includes a nuclear-fueled
+43 thermal power plant that has ceased to operate.
+44 (29) “Transportation” means the transport within the borders of the State of Oregon of radio-
+45 active material destined for or derived from any location.
+[4]
+
+HB 3874
+1 (30) “Underground gas storage reservoir” means any subsurface sand, strata, formation, aquifer,
+2 cavern or void, whether natural or artificially created, suitable for the injection, storage and with-
+3 drawal of natural gas or other gaseous substances. “Underground gas storage reservoir” includes a
+4 pool as defined in ORS 520.005.
+5 (31) “Utility” includes:
+6 (a) A person, a regulated electrical company, a people’s utility district, a joint operating agency,
+7 an electric cooperative, municipality or any combination thereof, engaged in or authorized to engage
+8 in the business of generating, transmitting or distributing electric energy;
+9 (b) A person or public agency generating electric energy from an energy facility for its own
+10 consumption; and
+11 (c) A person engaged in this state in the transmission or distribution of natural or synthetic gas.
+12 (32) “Waste disposal facility” means a geographical site in or upon which radioactive waste is
+13 held or placed but does not include a site at which radioactive waste used or generated pursuant
+14 to a license granted under ORS 453.635 is stored temporarily, a site of a thermal power plant used
+15 for the temporary storage of radioactive waste from that plant for which a site certificate has been
+16 issued pursuant to this chapter or a site used for temporary storage of radioactive waste from a
+17 reactor operated by a college, university or graduate center for research purposes and not con-
+18 nected to the Northwest Power Grid. As used in this subsection, “temporary storage” includes
+19 storage of radioactive waste on the site of a nuclear-fueled thermal power plant for which a site
+20 certificate has been issued until a permanent storage site is available by the federal government.
+21 SECTION 2. ORS 469.320, as amended by section 2, chapter 25, Oregon Laws 2024, and section
+22 9, chapter 51, Oregon Laws 2024, is amended to read:
+23 469.320. (1) Except as provided in subsections (2) and (5) of this section, no facility shall be
+24 constructed or expanded unless a site certificate has been issued for the site thereof in the manner
+25 provided in ORS 469.300 to 469.563, 469.590 to 469.619, 469.930 and 469.992. No facility shall be
+26 constructed or operated except in conformity with the requirements of ORS 469.300 to 469.563,
+27 469.590 to 469.619, 469.930 and 469.992.
+28 (2) A site certificate is not required for:
+29 (a) An energy facility for which no site certificate has been issued that, on August 2, 1993, had
+30 operable electric generating equipment for a modification that uses the same fuel type and increases
+31 electric generating capacity, if:
+32 (A) The site is not enlarged; and
+33 (B) The ability of the energy facility to use fuel for electricity production under peak steady
+34 state operating conditions is not more than 200 million Btu per hour greater than it was on August
+35 2, 1993, or the energy facility expansion is called for in the short-term plan of action of an energy
+36 resource plan that has been acknowledged by the Public Utility Commission of Oregon.
+37 (b) Construction or expansion of any interstate natural gas pipeline or associated underground
+38 natural gas storage facility authorized by and subject to the continuing regulation of the Federal
+39 Energy Regulatory Commission or successor agency.
+40 (c) An energy facility, except coal and nuclear power plants, if the energy facility:
+41 (A) Sequentially produces electrical energy and useful thermal energy from the same fuel source;
+42 and
+43 (B) Under average annual operating conditions, has a nominal electric generating capacity:
+44 (i) Of less than 50 megawatts and the fuel chargeable to power heat rate value is not greater
+45 than 6,000 Btu per kilowatt hour;
+[5]
+
+HB 3874
+1 (ii) Of 50 megawatts or more and the fuel chargeable to power heat rate value is not greater
+2 than 5,500 Btu per kilowatt hour; or
+3 (iii) Specified by the Energy Facility Siting Council by rule based on the council’s determination
+4 relating to emissions of the energy facility.
+5 (d) Temporary storage, at the site of a nuclear-fueled thermal power plant for which a site cer-
+6 tificate has been issued by the State of Oregon, of radioactive waste from the plant.
+7 (e) An energy facility as defined in ORS 469.300 (12)(a)(G), if the plant also produces a secondary
+8 fuel used on site for the production of heat or electricity, if the output of the primary fuel is less
+9 than six billion Btu of heat a day.
+10 (f) An energy facility as defined in ORS 469.300 (12)(a)(G), if the facility:
+11 (A) Exclusively uses biomass, including but not limited to grain, whey, potatoes, oilseeds, waste
+12 vegetable oil or cellulosic biomass, as the source of material for conversion to a liquid fuel;
+13 (B) Has received local land use approval under the applicable acknowledged comprehensive plan
+14 and land use regulations of the affected local government and the facility complies with any state-
+15 wide planning goals or rules of the Land Conservation and Development Commission that are di-
+16 rectly applicable to the facility;
+17 (C) Requires no new electric transmission lines or gas or petroleum product pipelines that would
+18 require a site certificate under subsection (1) of this section;
+19 (D) Produces synthetic fuel, at least 90 percent of which is used in an industrial or refueling
+20 facility located within one mile of the facility or is transported from the facility by rail or barge;
+21 and
+22 (E) Emits less than 118 pounds of carbon dioxide per million Btu from fossil fuel used for con-
+23 version energy.
+24 (g) A standby generation facility, if the facility complies with all of the following:
+25 (A) The facility has received local land use approval under the applicable acknowledged com-
+26 prehensive plan and land use regulations of the affected local government and the facility complies
+27 with all statewide planning goals and applicable rules of the Land Conservation and Development
+28 Commission;
+29 (B) The standby generators have been approved by the Department of Environmental Quality
+30 as having complied with all applicable air and water quality requirements. For an applicant that
+31 proposes to provide the physical facilities for the installation of standby generators, the requirement
+32 of this subparagraph may be met by agreeing to require such a term in the lease contract for the
+33 facility; and
+34 (C) The standby generators are:
+35 (i) Electrically incapable of being interconnected to the transmission grid. For an applicant that
+36 proposes to provide the physical facilities for the installation of standby generators under this sub-
+37 subparagraph, the requirement of this sub-subparagraph may be met by agreeing to require such a
+38 term in the lease contract for the facility; or
+39 (ii) Electrically capable of being interconnected to the grid but are dispatched to the grid by a
+40 local transmission and distribution grid operator or balancing authority to support grid reliability,
+41 are operated consistent with 40 C.F.R. 63.6640(f), as in effect on March 27, 2024, and are exclusively
+42 using renewable fuels, including renewable diesel, renewable natural gas or renewable hydrogen, if
+43 such fuels are available and if their use does not violate the warranty or certification of the gen-
+44 erator.
+45 (3) The Energy Facility Siting Council may review and, if necessary, revise the fuel chargeable
+[6]
+
+HB 3874
+1 to power heat rate value set forth in subsection (2)(c)(B) of this section. In making its determination,
+2 the council shall ensure that the fuel chargeable to power heat rate value for facilities set forth in
+3 subsection (2)(c)(B) of this section remains significantly lower than the fuel chargeable to power
+4 heat rate value for the best available, commercially viable thermal power plant technology at the
+5 time of the revision.
+6 (4)(a)(A) Any person who proposes to construct or enlarge an energy facility and who claims an
+7 exemption under subsection (2)(a), (c) or (f) of this section from the requirement to obtain a site
+8 certificate shall request the Energy Facility Siting Council to determine whether the proposed fa-
+9 cility qualifies for the claimed exemption.
+10 (B) The council may not require a person who operates or proposes to construct or enlarge an
+11 energy facility to request that the council determine whether the proposed facility qualifies for ex-
+12 emption under subsection (2)(g) of this section.
+13 (b) The council shall make its determination within 60 days after the request for exemption is
+14 filed. An appeal from the council’s determination on a request for exemption shall be made under
+15 ORS 469.403, except that the scope of review by the Supreme Court shall be the same as a review
+16 by a circuit court under ORS 183.484. The record on review by the Supreme Court shall be the re-
+17 cord established in the council proceeding on the exemption.
+18 (5) Notwithstanding subsection (1) of this section, a separate site certificate shall not be re-
+19 quired for:
+20 (a) Transmission lines, battery energy storage systems, storage facilities, pipelines or similar
+21 related or supporting facilities, if such related or supporting facilities are addressed in and are
+22 subject to a site certificate for another energy facility;
+23 (b) Expansion within the site or within the energy generation area of a facility for which a site
+24 certificate has been issued, if the existing site certificate has been amended to authorize expansion;
+25 or
+26 (c) Expansion, either within the site or outside the site, of an existing council certified surface
+27 facility related to an underground gas storage reservoir, if the existing site certificate is amended
+28 to authorize expansion.
+29 (6) If the substantial loss of the steam host causes a facility exempt under subsection (2)(c) of
+30 this section to substantially fail to meet the exemption requirements under subsection (2)(c) of this
+31 section, the electric generating facility shall cease to operate one year after the substantial loss of
+32 the steam host unless an application for a site certificate has been filed in accordance with the
+33 provisions of ORS 469.300 to 469.563.
+34 (7) As used in this section:
+35 (a) “Standby generation facility” means an electric power generating facility, including standby
+36 generators and the physical structures necessary to install and connect standby generators, that
+37 provides temporary electric power:
+38 (A) In the event of a power outage and that is electrically incapable of being interconnected
+39 with the transmission grid; or
+40 (B) Consistent with 40 C.F.R. 63.6640(f), as in effect on March 27, 2024.
+41 (b) “Total energy output” means the sum of useful thermal energy output and useful electrical
+42 energy output.
+43 (c) “Useful thermal energy” means the verifiable thermal energy used in any viable industrial
+44 or commercial process, heating or cooling application.
+45 (8)(a) If the developer of a facility elects, or the governing body of the local government after
+[7]
+
+HB 3874
+1 consulting with the developer elects, to defer regulatory authority to the Energy Facility Siting
+2 Council, the developer of a facility shall obtain a site certificate, in the manner provided in ORS
+3 469.300 to 469.563, 469.590 to 469.619, 469.930 and 469.992, for a facility that, notwithstanding the
+4 definition of “energy facility” in ORS 469.300, is:
+5 (A) An electric power generating plant with an average electric generating capacity of less than
+6 [50] 100 megawatts produced from wind energy at a single energy facility or within a single energy
+7 generation area;
+8 (B) An associated transmission line;
+9 (C) A battery energy storage system; or
+10 (D) A solar photovoltaic power generation facility that is not an energy facility as defined in
+11 ORS 469.300 (12)(a)(D).
+12 (b) An election by a developer or a local government under this subsection is final.
+13 (c) An election by a local government under this subsection is not a land use decision as defined
+14 in ORS 197.015.
+15 (d) A local government may not make an election under this subsection after a permit applica-
+16 tion has been submitted under ORS 215.416 or 227.175.
+17 SECTION 3. ORS 215.446 is amended to read:
+18 215.446. (1) As used in this section:
+19 (a) “Average electric generating capacity” has the meaning given that term in ORS 469.300.
+20 (b) “Energy generation area” has the meaning given that term in ORS 469.300.
+21 (c) “Renewable energy facility” means:
+22 (A) A solar photovoltaic power generation facility using:
+23 (i) More than 100 acres but not more than 240 acres located on high-value farmland as defined
+24 in ORS 195.300;
+25 (ii) More than 100 acres but not more than 2,560 acres located on land that is predominantly
+26 cultivated or that, if not cultivated, is predominantly composed of soils that are in capability classes
+27 I to IV, as specified by the National Cooperative Soil Survey operated by the Natural Resources
+28 Conservation Service of the United States Department of Agriculture; or
+29 (iii) More than 320 acres but not more than 3,840 acres located on any other land.
+30 (B) An electric power generating plant with an average electric generating capacity of at least
+31 35 megawatts but less than 50 megawatts if the power is produced from geothermal [or wind] energy
+32 at a single plant or within a single energy generation area.
+33 (C) An electric power generating plant with an average electric generating capacity of
+34 at least 35 megawatts but less than 100 megawatts if the power is produced from wind energy
+35 at a single energy facility or within a single energy generation area.
+36 (2) An application for a land use permit to establish a renewable energy facility must be made
+37 under ORS 215.416. An applicant must demonstrate to the satisfaction of the county that the
+38 renewable energy facility meets the standards under subsection (3) of this section.
+39 (3) In order to issue a permit, the county shall require that the applicant:
+40 (a)(A) Consult with the State Department of Fish and Wildlife, prior to submitting a final appli-
+41 cation to the county, regarding fish and wildlife habitat impacts and any mitigation plan that is
+42 necessary;
+43 (B) Conduct a habitat assessment of the proposed development site;
+44 (C) Develop a mitigation plan to address significant fish and wildlife habitat impacts consistent
+45 with the administrative rules adopted by the State Fish and Wildlife Commission for the purposes
+[8]
+
+HB 3874
+1 of implementing ORS 496.012; and
+2 (D) Follow administrative rules adopted by the State Fish and Wildlife Commission and rules
+3 adopted by the Land Conservation and Development Commission to implement the Oregon Sage-
+4 Grouse Action Plan and Executive Order 15-18.
+5 (b) Demonstrate that the construction and operation of the renewable energy facility, taking into
+6 account mitigation, will not result in significant adverse impacts to historic, cultural and
+7 archaeological resources that are:
+8 (A) Listed on the National Register of Historic Places under the National Historic Preservation
+9 Act (P.L. 89-665, 54 U.S.C. 300101 et seq.);
+10 (B) Inventoried in a local comprehensive plan; or
+11 (C) Evaluated as a significant or important archaeological object or archaeological site, as those
+12 terms are defined in ORS 358.905.
+13 (c) Demonstrate that the site for a renewable energy facility, taking into account mitigation, can
+14 be restored adequately to a useful, nonhazardous condition following permanent cessation of con-
+15 struction or operation of the facility and that the applicant has a reasonable likelihood of obtaining
+16 financial assurances in a form and amount satisfactory to the county to secure restoration of the
+17 site to a useful, nonhazardous condition.
+18 (d) Meet the general and specific standards for a renewable energy facility adopted by the En-
+19 ergy Facility Siting Council under ORS 469.470 (2) and 469.501 that the county determines are ap-
+20 plicable.
+21 (e) Provide the financial assurances described in paragraph (c) of this subsection in the form and
+22 at the time specified by the county.
+23 (f) For a renewable energy facility that is a solar photovoltaic power generation facility using
+24 the number of acres described in subsection (4) of this section, provide a decommissioning plan to
+25 accomplish the restoration of the site to a useful, nonhazardous condition as described in paragraph
+26 (c) of this subsection. A decommissioning plan provided under this paragraph must include bonding
+27 or other security as the financial assurances described in paragraph (c) of this subsection.
+28 (4) The requirements in subsection (3)(f) of this section apply to a solar photovoltaic power
+29 generation facility using:
+30 (a) More than 160 acres but not more than 240 acres located on high-value farmland as defined
+31 in ORS 195.300;
+32 (b) More than 1,280 acres but not more than 2,560 acres located on land that is predominantly
+33 cultivated or that, if not cultivated, is predominantly composed of soils that are in capability classes
+34 I to IV, as specified by the National Cooperative Soil Survey operated by the Natural Resources
+35 Conservation Service of the United States Department of Agriculture; or
+36 (c) More than 1,920 acres but not more than 3,840 acres located on any other land.
+37 (5) Upon receipt of a reasonable cost estimate from the state agency or tribe, the applicant and
+38 county may jointly enter into a cost reimbursement agreement administered by the county with:
+39 (a) The State Department of Fish and Wildlife to receive comments under subsection (3)(a) of
+40 this section.
+41 (b) The State Historic Preservation Officer or any affected federally recognized Indian tribe to
+42 receive comments under subsection (3)(b) of this section.
+43 (c) The State Department of Energy to receive comments under subsection (3)(c) and (d) of this
+44 section as well as comments regarding other matters as the county may require.
+45 (6) A county that receives an application for a permit under this section shall, upon receipt of
+[9]
+
+HB 3874
+1 the application, provide notice to persons listed in subsection (7) of this section. The notice must
+2 include, at a minimum:
+3 (a) A description of the proposed renewable energy facility;
+4 (b) A description of the lots or parcels subject to the permit application;
+5 (c) The dates, times and locations where public comments or public testimony on the permit
+6 application can be submitted; and
+7 (d) The contact information for the governing body of the county and the applicant.
+8 (7) The notice required under subsection (6) of this section must be delivered to:
+9 (a) The State Department of Fish and Wildlife;
+10 (b) The State Department of Energy;
+11 (c) The State Historic Preservation Officer;
+12 (d) The Oregon Department of Aviation;
+13 (e) The United States Department of Defense; and
+14 (f) Federally recognized Indian tribes that may be affected by the application.
+15
+[10]

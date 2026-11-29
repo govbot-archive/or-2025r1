@@ -1,0 +1,93 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 2512
+Introduced and printed pursuant to House Rule 12.00. Presession filed (at the request of House Interim Committee
+on Education for Representative Courtney Neron)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: The Act tells the ODE to develop and maintain a data system for the education
+workforce in the state. (Flesch Readability Score: 62.8).
+Directs the Department of Education, in conjunction with various education stakeholders, to
+develop, administer and maintain a statewide data system for the education workforce in this state.
+1 A BILL FOR AN ACT
+2 Relating to educator workforce data solutions.
+3 Be It Enacted by the People of the State of Oregon:
+4 SECTION 1. (1) As used in this section:
+5 (a) “Education workforce” means licensed and classified staff who are:
+6 (A) Employed by a public education provider; or
+7 (B) Under contract to provide services to a public education provider.
+8 (b) “Public education provider” means:
+9 (A) A school district;
+10 (B) A public charter school;
+11 (C) An education service district;
+12 (D) A long term care or treatment facility, as described in ORS 343.961;
+13 (E) The Youth Corrections Education Program;
+14 (F) The Juvenile Detention Education Program; or
+15 (G) The Oregon School for the Deaf.
+16 (2) The Department of Education shall, in conjunction with the Teacher Standards and
+17 Practices Commission, education service districts, school districts, approved educator prep-
+18 aration programs and a representative of the statewide longitudinal data system, develop,
+19 administer and maintain a statewide data system for the education workforce in this state.
+20 (3) The statewide data system must allow the department to assign unique identifiers to
+21 each individual who is a member of the education workforce. The identifier may not use any
+22 personally identifiable information, except for alignment purposes in data processing. Any
+23 personally identifiable information that is collected must be linked in a secure data location
+24 so that data sets can be matched based on the personally identifiable information when the
+25 identifier is included.
+26 (4) In addition to subsection (3) of this section, the statewide data system must allow the
+27 following uses:
+28 (a) Identifying school district hiring needs by content area and geographic location;
+29 (b) Providing information, by content area, about graduates of educator preparation
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 983
+
+HB 2512
+1 programs and persons who complete nontraditional pathways to licensure;
+2 (c) Identifying educator mobility, attrition and retention patterns;
+3 (d) Determining educator longevity and possible factors that affect longevity;
+4 (e) Evaluating school climate and culture from the educator’s perspective based on the
+5 surveys administered as provided by ORS 342.676;
+6 (f) Evaluating pay in relation to local economic data from the most recent American
+7 Community Survey from the United States Census Bureau; and
+8 (g) Studying education workforce trends and needs in this state in a manner that:
+9 (A) Includes a review of:
+10 (i) The satisfaction of persons who complete educator preparation programs in this state;
+11 (ii) Employer satisfaction with the availability and skills of the education workforce in
+12 this state; and
+13 (iii) Hiring and retention trends of the education workforce in this state; and
+14 (B) Is sortable by school district, geographic location, school, grade level, teacher char-
+15 acteristics and educator preparation program of this state.
+16 (5) In addition to any requirements described in subsections (3) and (4) of this section,
+17 the statewide data system must:
+18 (a) Provide complete data integration and interoperability with other state data systems,
+19 including longitudinal data under ORS 342.443.
+20 (b) Ensure all underlying data is validated, accurate and secure and complies with privacy
+21 laws.
+22 (c) Offer a user-friendly interface with comprehensive educator workforce metrics that
+23 enable users to deliver actionable insights.
+24 (d) Provide advanced analytics capabilities to support strategic decision-making and
+25 long-term planning for all user groups.
+26 (e) Offer tailored reporting features that respond to the specific needs of distinct user
+27 groups, including district leaders, policymakers and researchers.
+28 (f) Perform efficiently and be scalable to accommodate growing data volumes and varying
+29 loads with minimal downtime.
+30 (g) Provide comprehensive training and documentation resources to ensure all user
+31 groups can efficiently and effectively understand and utilize the system.
+32 (h) Include a robust mechanism for soliciting and incorporating user feedback to con-
+33 tinuously enhance the system for all user groups.
+34 (6) The department shall make the information described in subsection (4) of this section
+35 publicly available through a visually appealing interactive data visualization tool that is ac-
+36 cessible on the department’s website home page.
+37
+[2]
