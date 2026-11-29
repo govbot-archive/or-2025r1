@@ -300,6 +300,7 @@
     "division_id": "ocd-division/country:us/state:or"
   },
   "_processing": {
-    "logs_latest_update": "2026-11-29T16:36:15Z"
+    "logs_latest_update": "2026-11-29T16:36:15Z",
+    "text_extraction_latest_update": "2026-11-29T18:06:18.943329Z"
   }
 }
