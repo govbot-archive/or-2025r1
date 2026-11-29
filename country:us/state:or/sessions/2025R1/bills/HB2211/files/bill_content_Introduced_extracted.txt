@@ -1,0 +1,779 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 2211
+Introduced and printed pursuant to House Rule 12.00. Presession filed (at the request of House Interim Committee
+on Behavioral Health and Health Care for Representative Rob Nosse)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: The Act makes changes to laws about certain dental care providers. (Flesch Readability
+Score: 64.9).
+Defines a “dental subcontractor.” Directs the Oregon Health Authority to adopt requirements
+for a dental subcontractor that contracts with a coordinated care organization.
+Takes effect on the 91st day following adjournment sine die.
+1 A BILL FOR AN ACT
+2 Relating to dental subcontractors; creating new provisions; amending ORS 413.614, 413.650, 414.025,
+3 414.430, 414.572 and 679.540; and prescribing an effective date.
+4 Be It Enacted by the People of the State of Oregon:
+5 SECTION 1. ORS 414.025, as amended by section 5, chapter 18, Oregon Laws 2024, is amended
+6 to read:
+7 414.025. As used in this chapter and ORS chapters 411 and 413, unless the context or a specially
+8 applicable statutory definition requires otherwise:
+9 (1)(a) “Alternative payment methodology” means a payment other than a fee-for-services pay-
+10 ment, used by coordinated care organizations as compensation for the provision of integrated and
+11 coordinated health care and services.
+12 (b) “Alternative payment methodology” includes, but is not limited to:
+13 (A) Shared savings arrangements;
+14 (B) Bundled payments; and
+15 (C) Payments based on episodes.
+16 (2) “Behavioral health assessment” means an evaluation by a behavioral health clinician, in
+17 person or using telemedicine, to determine a patient’s need for immediate crisis stabilization.
+18 (3) “Behavioral health clinician” means:
+19 (a) A licensed psychiatrist;
+20 (b) A licensed psychologist;
+21 (c) A licensed nurse practitioner with a specialty in psychiatric mental health;
+22 (d) A licensed clinical social worker;
+23 (e) A licensed professional counselor or licensed marriage and family therapist;
+24 (f) A certified clinical social work associate;
+25 (g) An intern or resident who is working under a board-approved supervisory contract in a
+26 clinical mental health field; or
+27 (h) Any other clinician whose authorized scope of practice includes mental health diagnosis and
+28 treatment.
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 2563
+
+HB 2211
+1 (4) “Behavioral health crisis” means a disruption in an individual’s mental or emotional stability
+2 or functioning resulting in an urgent need for immediate outpatient treatment in an emergency de-
+3 partment or admission to a hospital to prevent a serious deterioration in the individual’s mental or
+4 physical health.
+5 (5) “Behavioral health home” means a mental health disorder or substance use disorder treat-
+6 ment organization, as defined by the Oregon Health Authority by rule, that provides integrated
+7 health care to individuals whose primary diagnoses are mental health disorders or substance use
+8 disorders.
+9 (6) “Category of aid” means assistance provided by the Oregon Supplemental Income Program,
+10 aid granted under ORS 411.877 to 411.896 and 412.001 to 412.069 or federal Supplemental Security
+11 Income payments.
+12 (7) “Community health worker” means an individual who meets qualification criteria adopted
+13 by the authority under ORS 414.665 and who:
+14 (a) Has expertise or experience in public health;
+15 (b) Works in an urban or rural community, either for pay or as a volunteer in association with
+16 a local health care system;
+17 (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experi-
+18 ences with the residents of the community the worker serves;
+19 (d) Assists members of the community to improve their health and increases the capacity of the
+20 community to meet the health care needs of its residents and achieve wellness;
+21 (e) Provides health education and information that is culturally appropriate to the individuals
+22 being served;
+23 (f) Assists community residents in receiving the care they need;
+24 (g) May give peer counseling and guidance on health behaviors; and
+25 (h) May provide direct services such as first aid or blood pressure screening.
+26 (8) “Coordinated care organization” means an organization meeting criteria adopted by the
+27 Oregon Health Authority under ORS 414.572.
+28 (9) “Dental subcontractor” means a prepaid managed care health services organization
+29 that enters into a noncomprehensive risk contract with a coordinated care organization or
+30 the Oregon Health Authority to provide dental services to medical assistance recipients.
+31 [(9)] (10) “Dually eligible for Medicare and Medicaid” means, with respect to eligibility for en-
+32 rollment in a coordinated care organization, that an individual is eligible for health services funded
+33 by Title XIX of the Social Security Act and is:
+34 (a) Eligible for or enrolled in Part A of Title XVIII of the Social Security Act; or
+35 (b) Enrolled in Part B of Title XVIII of the Social Security Act.
+36 [(10)(a)] (11)(a) “Family support specialist” means an individual who meets qualification criteria
+37 adopted by the authority under ORS 414.665 and who provides supportive services to and has expe-
+38 rience parenting a child who:
+39 (A) Is a current or former consumer of mental health or addiction treatment; or
+40 (B) Is facing or has faced difficulties in accessing education, health and wellness services due
+41 to a mental health or behavioral health barrier.
+42 (b) A “family support specialist” may be a peer wellness specialist or a peer support specialist.
+43 [(11)] (12) “Global budget” means a total amount established prospectively by the Oregon Health
+44 Authority to be paid to a coordinated care organization for the delivery of, management of, access
+45 to and quality of the health care delivered to members of the coordinated care organization.
+[2]
+
+HB 2211
+1 [(12)] (13) “Health insurance exchange” or “exchange” means an American Health Benefit Ex-
+2 change described in 42 U.S.C. 18031, 18032, 18033 and 18041.
+3 [(13)] (14) “Health services” means at least so much of each of the following as are funded by
+4 the Legislative Assembly based upon the prioritized list of health services compiled by the Health
+5 Evidence Review Commission under ORS 414.690:
+6 (a) Services required by federal law to be included in the state’s medical assistance program in
+7 order for the program to qualify for federal funds;
+8 (b) Services provided by a physician as defined in ORS 677.010, a nurse practitioner licensed
+9 under ORS 678.375, a behavioral health clinician or other licensed practitioner within the scope of
+10 the practitioner’s practice as defined by state law, and ambulance services;
+11 (c) Prescription drugs;
+12 (d) Laboratory and X-ray services;
+13 (e) Medical equipment and supplies;
+14 (f) Mental health services;
+15 (g) Chemical dependency services;
+16 (h) Emergency dental services;
+17 (i) Nonemergency dental services;
+18 (j) Provider services, other than services described in paragraphs (a) to (i), (k), (L) and (m) of
+19 this subsection, defined by federal law that may be included in the state’s medical assistance pro-
+20 gram;
+21 (k) Emergency hospital services;
+22 (L) Outpatient hospital services; and
+23 (m) Inpatient hospital services.
+24 [(14)] (15) “Income” has the meaning given that term in ORS 411.704.
+25 [(15)(a)] (16)(a) “Integrated health care” means care provided to individuals and their families
+26 in a patient centered primary care home or behavioral health home by licensed primary care
+27 clinicians, behavioral health clinicians and other care team members, working together to address
+28 one or more of the following:
+29 (A) Mental illness.
+30 (B) Substance use disorders.
+31 (C) Health behaviors that contribute to chronic illness.
+32 (D) Life stressors and crises.
+33 (E) Developmental risks and conditions.
+34 (F) Stress-related physical symptoms.
+35 (G) Preventive care.
+36 (H) Ineffective patterns of health care utilization.
+37 (b) As used in this subsection, “other care team members” includes but is not limited to:
+38 (A) Qualified mental health professionals or qualified mental health associates meeting require-
+39 ments adopted by the Oregon Health Authority by rule;
+40 (B) Peer wellness specialists;
+41 (C) Peer support specialists;
+42 (D) Community health workers who have completed a state-certified training program;
+43 (E) Personal health navigators; or
+44 (F) Other qualified individuals approved by the Oregon Health Authority.
+45 [(16)] (17) “Investments and savings” means cash, securities as defined in ORS 59.015, negotiable
+[3]
+
+HB 2211
+1 instruments as defined in ORS 73.0104 and such similar investments or savings as the department
+2 or the authority may establish by rule that are available to the applicant or recipient to contribute
+3 toward meeting the needs of the applicant or recipient.
+4 [(17)] (18) “Medical assistance” means so much of the medical, mental health, preventive, sup-
+5 portive, palliative and remedial care and services as may be prescribed by the authority according
+6 to the standards established pursuant to ORS 414.065, including premium assistance under ORS
+7 414.115 and 414.117, payments made for services provided under an insurance or other contractual
+8 arrangement and money paid directly to the recipient for the purchase of health services and for
+9 services described in ORS 414.710.
+10 [(18)] (19) “Medical assistance” includes any care or services for any individual who is a patient
+11 in a medical institution or any care or services for any individual who has attained 65 years of age
+12 or is under 22 years of age, and who is a patient in a private or public institution for mental dis-
+13 eases. Except as provided in ORS 411.439 and 411.447, “medical assistance” does not include care
+14 or services for a resident of a nonmedical public institution.
+15 [(19)] (20) “Patient centered primary care home” means a health care team or clinic that is or-
+16 ganized in accordance with the standards established by the Oregon Health Authority under ORS
+17 414.655 and that incorporates the following core attributes:
+18 (a) Access to care;
+19 (b) Accountability to consumers and to the community;
+20 (c) Comprehensive whole person care;
+21 (d) Continuity of care;
+22 (e) Coordination and integration of care; and
+23 (f) Person and family centered care.
+24 [(20)] (21) “Peer support specialist” means any of the following individuals who meet qualifica-
+25 tion criteria adopted by the authority under ORS 414.665 and who provide supportive services to a
+26 current or former consumer of mental health or addiction treatment:
+27 (a) An individual who is a current or former consumer of mental health treatment; or
+28 (b) An individual who is in recovery, as defined by the Oregon Health Authority by rule, from
+29 an addiction disorder.
+30 [(21)] (22) “Peer wellness specialist” means an individual who meets qualification criteria
+31 adopted by the authority under ORS 414.665 and who is responsible for assessing mental health and
+32 substance use disorder service and support needs of a member of a coordinated care organization
+33 through community outreach, assisting members with access to available services and resources,
+34 addressing barriers to services and providing education and information about available resources
+35 for individuals with mental health or substance use disorders in order to reduce stigma and dis-
+36 crimination toward consumers of mental health and substance use disorder services and to assist the
+37 member in creating and maintaining recovery, health and wellness.
+38 [(22)] (23) “Person centered care” means care that:
+39 (a) Reflects the individual patient’s strengths and preferences;
+40 (b) Reflects the clinical needs of the patient as identified through an individualized assessment;
+41 and
+42 (c) Is based upon the patient’s goals and will assist the patient in achieving the goals.
+43 [(23)] (24) “Personal health navigator” means an individual who meets qualification criteria
+44 adopted by the authority under ORS 414.665 and who provides information, assistance, tools and
+45 support to enable a patient to make the best health care decisions in the patient’s particular cir-
+[4]
+
+HB 2211
+1 cumstances and in light of the patient’s needs, lifestyle, combination of conditions and desired out-
+2 comes.
+3 [(24)] (25) “Prepaid managed care health services organization” means a managed dental care,
+4 mental health or chemical dependency organization that contracts with the authority under ORS
+5 414.654 or with a coordinated care organization on a prepaid capitated basis to provide health ser-
+6 vices to medical assistance recipients.
+7 [(25)] (26) “Quality measure” means the health outcome and quality measures and benchmarks
+8 identified by the Health Plan Quality Metrics Committee and the metrics and scoring subcommittee
+9 in accordance with ORS 413.017 (4) and 413.022 and the quality metrics developed by the Behavioral
+10 Health Committee in accordance with ORS 413.017 (5).
+11 [(26)(a)] (27)(a) “Quality of life in general measure” means an assessment of the value, effec-
+12 tiveness or cost-effectiveness of a treatment that gives greater value to a year of life lived in perfect
+13 health than the value given to a year of life lived in less than perfect health.
+14 (b) “Quality of life in general measure” does not mean an assessment of the value, effectiveness
+15 or cost-effectiveness of a treatment during a clinical trial in which a study participant is asked to
+16 rate the participant’s physical function, pain, general health, vitality, social functions or other sim-
+17 ilar domains.
+18 [(27)] (28) “Resources” has the meaning given that term in ORS 411.704. For eligibility purposes,
+19 “resources” does not include charitable contributions raised by a community to assist with medical
+20 expenses.
+21 [(28)] (29) “Social determinants of health” means:
+22 (a) Nonmedical factors that influence health outcomes;
+23 (b) The conditions in which individuals are born, grow, work, live and age; and
+24 (c) The forces and systems that shape the conditions of daily life, such as economic policies and
+25 systems, development agendas, social norms, social policies, racism, climate change and political
+26 systems.
+27 [(29)] (30) “Tribal traditional health worker” means an individual who meets qualification cri-
+28 teria adopted by the authority under ORS 414.665 and who:
+29 (a) Has expertise or experience in public health;
+30 (b) Works in a tribal community or an urban Indian community, either for pay or as a volunteer
+31 in association with a local health care system;
+32 (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experi-
+33 ences with the residents of the community the worker serves;
+34 (d) Assists members of the community to improve their health, including physical, behavioral and
+35 oral health, and increases the capacity of the community to meet the health care needs of its resi-
+36 dents and achieve wellness;
+37 (e) Provides health education and information that is culturally appropriate to the individuals
+38 being served;
+39 (f) Assists community residents in receiving the care they need;
+40 (g) May give peer counseling and guidance on health behaviors; and
+41 (h) May provide direct services, such as tribal-based practices.
+42 [(30)(a)] (31)(a) “Youth support specialist” means an individual who meets qualification criteria
+43 adopted by the authority under ORS 414.665 and who, based on a similar life experience, provides
+44 supportive services to an individual who:
+45 (A) Is not older than 30 years of age; and
+[5]
+
+HB 2211
+1 (B)(i) Is a current or former consumer of mental health or addiction treatment; or
+2 (ii) Is facing or has faced difficulties in accessing education, health and wellness services due
+3 to a mental health or behavioral health barrier.
+4 (b) A “youth support specialist” may be a peer wellness specialist or a peer support specialist.
+5 SECTION 2. ORS 414.025, as amended by section 2, chapter 628, Oregon Laws 2021, and section
+6 6, chapter 18, Oregon Laws 2024, is amended to read:
+7 414.025. As used in this chapter and ORS chapters 411 and 413, unless the context or a specially
+8 applicable statutory definition requires otherwise:
+9 (1)(a) “Alternative payment methodology” means a payment other than a fee-for-services pay-
+10 ment, used by coordinated care organizations as compensation for the provision of integrated and
+11 coordinated health care and services.
+12 (b) “Alternative payment methodology” includes, but is not limited to:
+13 (A) Shared savings arrangements;
+14 (B) Bundled payments; and
+15 (C) Payments based on episodes.
+16 (2) “Behavioral health assessment” means an evaluation by a behavioral health clinician, in
+17 person or using telemedicine, to determine a patient’s need for immediate crisis stabilization.
+18 (3) “Behavioral health clinician” means:
+19 (a) A licensed psychiatrist;
+20 (b) A licensed psychologist;
+21 (c) A licensed nurse practitioner with a specialty in psychiatric mental health;
+22 (d) A licensed clinical social worker;
+23 (e) A licensed professional counselor or licensed marriage and family therapist;
+24 (f) A certified clinical social work associate;
+25 (g) An intern or resident who is working under a board-approved supervisory contract in a
+26 clinical mental health field; or
+27 (h) Any other clinician whose authorized scope of practice includes mental health diagnosis and
+28 treatment.
+29 (4) “Behavioral health crisis” means a disruption in an individual’s mental or emotional stability
+30 or functioning resulting in an urgent need for immediate outpatient treatment in an emergency de-
+31 partment or admission to a hospital to prevent a serious deterioration in the individual’s mental or
+32 physical health.
+33 (5) “Behavioral health home” means a mental health disorder or substance use disorder treat-
+34 ment organization, as defined by the Oregon Health Authority by rule, that provides integrated
+35 health care to individuals whose primary diagnoses are mental health disorders or substance use
+36 disorders.
+37 (6) “Category of aid” means assistance provided by the Oregon Supplemental Income Program,
+38 aid granted under ORS 411.877 to 411.896 and 412.001 to 412.069 or federal Supplemental Security
+39 Income payments.
+40 (7) “Community health worker” means an individual who meets qualification criteria adopted
+41 by the authority under ORS 414.665 and who:
+42 (a) Has expertise or experience in public health;
+43 (b) Works in an urban or rural community, either for pay or as a volunteer in association with
+44 a local health care system;
+45 (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experi-
+[6]
+
+HB 2211
+1 ences with the residents of the community the worker serves;
+2 (d) Assists members of the community to improve their health and increases the capacity of the
+3 community to meet the health care needs of its residents and achieve wellness;
+4 (e) Provides health education and information that is culturally appropriate to the individuals
+5 being served;
+6 (f) Assists community residents in receiving the care they need;
+7 (g) May give peer counseling and guidance on health behaviors; and
+8 (h) May provide direct services such as first aid or blood pressure screening.
+9 (8) “Coordinated care organization” means an organization meeting criteria adopted by the
+10 Oregon Health Authority under ORS 414.572.
+11 (9) “Dental subcontractor” means a prepaid managed care health services organization
+12 that enters into a noncomprehensive risk contract with a coordinated care organization or
+13 the Oregon Health Authority to provide dental services to medical assistance recipients.
+14 [(9)] (10) “Dually eligible for Medicare and Medicaid” means, with respect to eligibility for en-
+15 rollment in a coordinated care organization, that an individual is eligible for health services funded
+16 by Title XIX of the Social Security Act and is:
+17 (a) Eligible for or enrolled in Part A of Title XVIII of the Social Security Act; or
+18 (b) Enrolled in Part B of Title XVIII of the Social Security Act.
+19 [(10)(a)] (11)(a) “Family support specialist” means an individual who meets qualification criteria
+20 adopted by the authority under ORS 414.665 and who provides supportive services to and has expe-
+21 rience parenting a child who:
+22 (A) Is a current or former consumer of mental health or addiction treatment; or
+23 (B) Is facing or has faced difficulties in accessing education, health and wellness services due
+24 to a mental health or behavioral health barrier.
+25 (b) A “family support specialist” may be a peer wellness specialist or a peer support specialist.
+26 [(11)] (12) “Global budget” means a total amount established prospectively by the Oregon Health
+27 Authority to be paid to a coordinated care organization for the delivery of, management of, access
+28 to and quality of the health care delivered to members of the coordinated care organization.
+29 [(12)] (13) “Health insurance exchange” or “exchange” means an American Health Benefit Ex-
+30 change described in 42 U.S.C. 18031, 18032, 18033 and 18041.
+31 [(13)] (14) “Health services” means at least so much of each of the following as are funded by
+32 the Legislative Assembly based upon the prioritized list of health services compiled by the Health
+33 Evidence Review Commission under ORS 414.690:
+34 (a) Services required by federal law to be included in the state’s medical assistance program in
+35 order for the program to qualify for federal funds;
+36 (b) Services provided by a physician as defined in ORS 677.010, a nurse practitioner licensed
+37 under ORS 678.375, a behavioral health clinician or other licensed practitioner within the scope of
+38 the practitioner’s practice as defined by state law, and ambulance services;
+39 (c) Prescription drugs;
+40 (d) Laboratory and X-ray services;
+41 (e) Medical equipment and supplies;
+42 (f) Mental health services;
+43 (g) Chemical dependency services;
+44 (h) Emergency dental services;
+45 (i) Nonemergency dental services;
+[7]
+
+HB 2211
+1 (j) Provider services, other than services described in paragraphs (a) to (i), (k), (L) and (m) of
+2 this subsection, defined by federal law that may be included in the state’s medical assistance pro-
+3 gram;
+4 (k) Emergency hospital services;
+5 (L) Outpatient hospital services; and
+6 (m) Inpatient hospital services.
+7 [(14)] (15) “Income” has the meaning given that term in ORS 411.704.
+8 [(15)(a)] (16)(a) “Integrated health care” means care provided to individuals and their families
+9 in a patient centered primary care home or behavioral health home by licensed primary care
+10 clinicians, behavioral health clinicians and other care team members, working together to address
+11 one or more of the following:
+12 (A) Mental illness.
+13 (B) Substance use disorders.
+14 (C) Health behaviors that contribute to chronic illness.
+15 (D) Life stressors and crises.
+16 (E) Developmental risks and conditions.
+17 (F) Stress-related physical symptoms.
+18 (G) Preventive care.
+19 (H) Ineffective patterns of health care utilization.
+20 (b) As used in this subsection, “other care team members” includes but is not limited to:
+21 (A) Qualified mental health professionals or qualified mental health associates meeting require-
+22 ments adopted by the Oregon Health Authority by rule;
+23 (B) Peer wellness specialists;
+24 (C) Peer support specialists;
+25 (D) Community health workers who have completed a state-certified training program;
+26 (E) Personal health navigators; or
+27 (F) Other qualified individuals approved by the Oregon Health Authority.
+28 [(16)] (17) “Investments and savings” means cash, securities as defined in ORS 59.015, negotiable
+29 instruments as defined in ORS 73.0104 and such similar investments or savings as the department
+30 or the authority may establish by rule that are available to the applicant or recipient to contribute
+31 toward meeting the needs of the applicant or recipient.
+32 [(17)] (18) “Medical assistance” means so much of the medical, mental health, preventive, sup-
+33 portive, palliative and remedial care and services as may be prescribed by the authority according
+34 to the standards established pursuant to ORS 414.065, including premium assistance under ORS
+35 414.115 and 414.117, payments made for services provided under an insurance or other contractual
+36 arrangement and money paid directly to the recipient for the purchase of health services and for
+37 services described in ORS 414.710.
+38 [(18)] (19) “Medical assistance” includes any care or services for any individual who is a patient
+39 in a medical institution or any care or services for any individual who has attained 65 years of age
+40 or is under 22 years of age, and who is a patient in a private or public institution for mental dis-
+41 eases. Except as provided in ORS 411.439 and 411.447, “medical assistance” does not include care
+42 or services for a resident of a nonmedical public institution.
+43 [(19)] (20) “Mental health drug” means a type of legend drug, as defined in ORS 414.325, speci-
+44 fied by the Oregon Health Authority by rule, including but not limited to:
+45 (a) Therapeutic class 7 ataractics-tranquilizers; and
+[8]
+
+HB 2211
+1 (b) Therapeutic class 11 psychostimulants-antidepressants.
+2 [(20)] (21) “Patient centered primary care home” means a health care team or clinic that is or-
+3 ganized in accordance with the standards established by the Oregon Health Authority under ORS
+4 414.655 and that incorporates the following core attributes:
+5 (a) Access to care;
+6 (b) Accountability to consumers and to the community;
+7 (c) Comprehensive whole person care;
+8 (d) Continuity of care;
+9 (e) Coordination and integration of care; and
+10 (f) Person and family centered care.
+11 [(21)] (22) “Peer support specialist” means any of the following individuals who meet qualifica-
+12 tion criteria adopted by the authority under ORS 414.665 and who provide supportive services to a
+13 current or former consumer of mental health or addiction treatment:
+14 (a) An individual who is a current or former consumer of mental health treatment; or
+15 (b) An individual who is in recovery, as defined by the Oregon Health Authority by rule, from
+16 an addiction disorder.
+17 [(22)] (23) “Peer wellness specialist” means an individual who meets qualification criteria
+18 adopted by the authority under ORS 414.665 and who is responsible for assessing mental health and
+19 substance use disorder service and support needs of a member of a coordinated care organization
+20 through community outreach, assisting members with access to available services and resources,
+21 addressing barriers to services and providing education and information about available resources
+22 for individuals with mental health or substance use disorders in order to reduce stigma and dis-
+23 crimination toward consumers of mental health and substance use disorder services and to assist the
+24 member in creating and maintaining recovery, health and wellness.
+25 [(23)] (24) “Person centered care” means care that:
+26 (a) Reflects the individual patient’s strengths and preferences;
+27 (b) Reflects the clinical needs of the patient as identified through an individualized assessment;
+28 and
+29 (c) Is based upon the patient’s goals and will assist the patient in achieving the goals.
+30 [(24)] (25) “Personal health navigator” means an individual who meets qualification criteria
+31 adopted by the authority under ORS 414.665 and who provides information, assistance, tools and
+32 support to enable a patient to make the best health care decisions in the patient’s particular cir-
+33 cumstances and in light of the patient’s needs, lifestyle, combination of conditions and desired out-
+34 comes.
+35 [(25)] (26) “Prepaid managed care health services organization” means a managed dental care,
+36 mental health or chemical dependency organization that contracts with the authority under ORS
+37 414.654 or with a coordinated care organization on a prepaid capitated basis to provide health ser-
+38 vices to medical assistance recipients.
+39 [(26)] (27) “Quality measure” means the health outcome and quality measures and benchmarks
+40 identified by the Health Plan Quality Metrics Committee and the metrics and scoring subcommittee
+41 in accordance with ORS 413.017 (4) and 413.022 and the quality metrics developed by the Behavioral
+42 Health Committee in accordance with ORS 413.017 (5).
+43 [(27)(a)] (28)(a) “Quality of life in general measure” means an assessment of the value, effec-
+44 tiveness or cost-effectiveness of a treatment that gives greater value to a year of life lived in perfect
+45 health than the value given to a year of life lived in less than perfect health.
+[9]
+
+HB 2211
+1 (b) “Quality of life in general measure” does not mean an assessment of the value, effectiveness
+2 or cost-effectiveness of a treatment during a clinical trial in which a study participant is asked to
+3 rate the participant’s physical function, pain, general health, vitality, social functions or other sim-
+4 ilar domains.
+5 [(28)] (29) “Resources” has the meaning given that term in ORS 411.704. For eligibility purposes,
+6 “resources” does not include charitable contributions raised by a community to assist with medical
+7 expenses.
+8 [(29)] (30) “Social determinants of health” means:
+9 (a) Nonmedical factors that influence health outcomes;
+10 (b) The conditions in which individuals are born, grow, work, live and age; and
+11 (c) The forces and systems that shape the conditions of daily life, such as economic policies and
+12 systems, development agendas, social norms, social policies, racism, climate change and political
+13 systems.
+14 [(30)] (31) “Tribal traditional health worker” means an individual who meets qualification cri-
+15 teria adopted by the authority under ORS 414.665 and who:
+16 (a) Has expertise or experience in public health;
+17 (b) Works in a tribal community or an urban Indian community, either for pay or as a volunteer
+18 in association with a local health care system;
+19 (c) To the extent practicable, shares ethnicity, language, socioeconomic status and life experi-
+20 ences with the residents of the community the worker serves;
+21 (d) Assists members of the community to improve their health, including physical, behavioral and
+22 oral health, and increases the capacity of the community to meet the health care needs of its resi-
+23 dents and achieve wellness;
+24 (e) Provides health education and information that is culturally appropriate to the individuals
+25 being served;
+26 (f) Assists community residents in receiving the care they need;
+27 (g) May give peer counseling and guidance on health behaviors; and
+28 (h) May provide direct services, such as tribal-based practices.
+29 [(31)(a)] (32)(a) “Youth support specialist” means an individual who meets qualification criteria
+30 adopted by the authority under ORS 414.665 and who, based on a similar life experience, provides
+31 supportive services to an individual who:
+32 (A) Is not older than 30 years of age; and
+33 (B)(i) Is a current or former consumer of mental health or addiction treatment; or
+34 (ii) Is facing or has faced difficulties in accessing education, health and wellness services due
+35 to a mental health or behavioral health barrier.
+36 (b) A “youth support specialist” may be a peer wellness specialist or a peer support specialist.
+37 SECTION 3. ORS 414.572 is amended to read:
+38 414.572. (1) The Oregon Health Authority shall adopt by rule the qualification criteria and re-
+39 quirements for a coordinated care organization and shall integrate the criteria and requirements
+40 into each contract with a coordinated care organization. Coordinated care organizations may be
+41 local, community-based organizations or statewide organizations with community-based participation
+42 in governance or any combination of the two. Coordinated care organizations may contract with
+43 counties or with other public or private entities to provide services to members. The authority may
+44 not contract with only one statewide organization. A coordinated care organization may be a single
+45 corporate structure or a network of providers organized through contractual relationships. The cri-
+[10]
+
+HB 2211
+1 teria and requirements adopted by the authority under this section must include, but are not limited
+2 to, a requirement that the coordinated care organization:
+3 (a) Have demonstrated experience and a capacity for managing financial risk and establishing
+4 financial reserves.
+5 (b) Meet the following minimum financial requirements:
+6 (A) Maintain restricted reserves of $250,000 plus an amount equal to 50 percent of the coordi-
+7 nated care organization’s total actual or projected liabilities above $250,000.
+8 (B) Maintain capital or surplus of not less than $2,500,000 and any additional amounts necessary
+9 to ensure the solvency of the coordinated care organization, as specified by the authority by rules
+10 that are consistent with ORS 731.554 (6), 732.225, 732.230 and 750.045.
+11 (C) Expend a portion of the annual net income or reserves of the coordinated care organization
+12 that exceed the financial requirements specified in this paragraph on services designed to address
+13 health disparities and the social determinants of health consistent with the coordinated care
+14 organization’s community health improvement plan and transformation plan and the terms and con-
+15 ditions of the Medicaid demonstration project under section 1115 of the Social Security Act (42
+16 U.S.C. 1315).
+17 (c) Operate within a fixed global budget and other payment mechanisms described in subsection
+18 (6) of this section and spend on primary care, as defined by the authority by rule, at least 12 percent
+19 of the coordinated care organization’s total expenditures for physical and mental health care pro-
+20 vided to members, except for expenditures on prescription drugs, vision care and dental care.
+21 (d) Develop and implement alternative payment methodologies that are based on health care
+22 quality and improved health outcomes.
+23 (e) Coordinate the delivery of physical health care, behavioral health care, oral health care and
+24 covered long-term care services.
+25 (f) Engage community members and health care providers in improving the health of the com-
+26 munity and addressing regional, cultural, socioeconomic and racial disparities in health care that
+27 exist among the coordinated care organization’s members and in the coordinated care organization’s
+28 community.
+29 (2) In addition to the criteria and requirements specified in subsection (1) of this section, the
+30 authority must adopt by rule requirements for coordinated care organizations contracting with the
+31 authority so that:
+32 (a) Each member of the coordinated care organization receives integrated person centered care
+33 and services designed to provide choice, independence and dignity.
+34 (b) Each member has a consistent and stable relationship with a care team that is responsible
+35 for comprehensive care management and service delivery.
+36 (c) The supportive and therapeutic needs of each member are addressed in a holistic fashion,
+37 using patient centered primary care homes, behavioral health homes or other models that support
+38 patient centered primary care and behavioral health care and individualized care plans to the extent
+39 feasible.
+40 (d) Members receive comprehensive transitional care, including appropriate follow-up, when en-
+41 tering and leaving an acute care facility or a long term care setting.
+42 (e) Members are provided:
+43 (A) Assistance in navigating the health care delivery system;
+44 (B) Assistance in accessing community and social support services and statewide resources;
+45 (C) Meaningful language access as required by federal and state law including, but not limited
+[11]
+
+HB 2211
+1 to, 42 U.S.C. 18116, Title VI of the Civil Rights Act of 1964, Title VI Guidance issued by the United
+2 States Department of Justice and the National Standards for Culturally and Linguistically Appro-
+3 priate Services in Health and Health Care as issued by the United States Department of Health and
+4 Human Services; and
+5 (D) Qualified health care interpreters or certified health care interpreters listed on the health
+6 care interpreter registry, as those terms are defined in ORS 413.550.
+7 (f) Services and supports are geographically located as close to where members reside as possi-
+8 ble and are, if available, offered in nontraditional settings that are accessible to families, diverse
+9 communities and underserved populations.
+10 (g) Each coordinated care organization uses health information technology to link services and
+11 care providers across the continuum of care to the greatest extent practicable and if financially vi-
+12 able.
+13 (h) Each coordinated care organization complies with the safeguards for members described in
+14 ORS 414.605.
+15 (i) Each coordinated care organization convenes a community advisory council that meets the
+16 criteria specified in ORS 414.575.
+17 (j) Each coordinated care organization prioritizes working with members who have high health
+18 care needs, multiple chronic conditions or behavioral health conditions and involves those members
+19 in accessing and managing appropriate preventive, health, remedial and supportive care and ser-
+20 vices, including the services described in ORS 414.766, to reduce the use of avoidable emergency
+21 room visits and hospital admissions.
+22 (k) Members have a choice of providers within the coordinated care organization’s network and
+23 that providers participating in a coordinated care organization:
+24 (A) Work together to develop best practices for care and service delivery to reduce waste and
+25 improve the health and well-being of members.
+26 (B) Are educated about the integrated approach and how to access and communicate within the
+27 integrated system about a patient’s treatment plan and health history.
+28 (C) Emphasize prevention, healthy lifestyle choices, evidence-based practices, shared decision-
+29 making and communication.
+30 (D) Are permitted to participate in the networks of multiple coordinated care organizations.
+31 (E) Include providers of specialty care.
+32 (F) Are selected by coordinated care organizations using universal application and credentialing
+33 procedures and objective quality information and are removed if the providers fail to meet objective
+34 quality standards.
+35 (G) Work together to develop best practices for culturally and linguistically appropriate care
+36 and service delivery to reduce waste, reduce health disparities and improve the health and well-
+37 being of members.
+38 (L) Each coordinated care organization reports on outcome and quality measures adopted under
+39 ORS 413.022 and participates in the health care data reporting system established in ORS 442.372
+40 and 442.373.
+41 (m) Each coordinated care organization uses best practices in the management of finances,
+42 contracts, claims processing, payment functions and provider networks.
+43 (n) Each coordinated care organization participates in the learning collaborative described in
+44 ORS 413.259 (3).
+45 (o) Each coordinated care organization has a governing body that complies with ORS 414.584
+[12]
+
+HB 2211
+1 and that includes:
+2 (A) At least one member representing persons that share in the financial risk of the organiza-
+3 tion;
+4 (B) A representative of a dental [care organization] subcontractor selected by the coordinated
+5 care organization;
+6 (C) The major components of the health care delivery system;
+7 (D) At least two health care providers in active practice, including:
+8 (i) A physician licensed under ORS chapter 677 or a nurse practitioner licensed under ORS
+9 678.375, whose area of practice is primary care; and
+10 (ii) A behavioral health provider;
+11 (E) At least two members from the community at large, to ensure that the organization’s
+12 decision-making is consistent with the values of the members and the community; and
+13 (F) At least two members of the community advisory council, one of whom is or was within the
+14 previous six months a recipient of medical assistance and is at least 16 years of age or a parent,
+15 guardian or primary caregiver of an individual who is or was within the previous six months a re-
+16 cipient of medical assistance.
+17 (p) Each coordinated care organization’s governing body establishes standards for publicizing
+18 the activities of the coordinated care organization and the organization’s community advisory
+19 councils, as necessary, to keep the community informed.
+20 (q) Each coordinated care organization publishes on a website maintained by or on behalf of the
+21 coordinated care organization, in a manner determined by the authority, a document designed to
+22 educate members about best practices, care quality expectations, screening practices, treatment
+23 options and other support resources available for members who have mental illnesses or substance
+24 use disorders.
+25 (r) Each coordinated care organization works with the Tribal Advisory Council established in
+26 ORS 414.581 and has a dedicated tribal liaison, selected by the council, to:
+27 (A) Facilitate a resolution of any issues that arise between the coordinated care organization
+28 and a provider of Indian health services within the area served by the coordinated care organiza-
+29 tion;
+30 (B) Participate in the community health assessment and the development of the health im-
+31 provement plan;
+32 (C) Communicate regularly with the Tribal Advisory Council; and
+33 (D) Be available for training by the office within the authority that is responsible for tribal af-
+34 fairs, any federally recognized tribe in Oregon and the urban Indian health program that is located
+35 within the area served by the coordinated care organization and operated by an urban Indian or-
+36 ganization pursuant to 25 U.S.C. 1651.
+37 (3) The authority shall consider the participation of area agencies and other nonprofit agencies
+38 in the configuration of coordinated care organizations.
+39 (4) In selecting one or more coordinated care organizations to serve a geographic area, the au-
+40 thority shall:
+41 (a) For members and potential members, optimize access to care and choice of providers;
+42 (b) For providers, optimize choice in contracting with coordinated care organizations; and
+43 (c) Allow more than one coordinated care organization to serve the geographic area if necessary
+44 to optimize access and choice under this subsection.
+45 (5) [On or before July 1, 2014, each coordinated care organization must have a formal contractual
+[13]
+
+HB 2211
+1 relationship with any dental care organization that serves members of the coordinated care organiza-
+2 tion in the area where they reside.] The authority shall:
+3 (a) Adopt by rule the requirements for a dental subcontractor that contracts with a co-
+4 ordinated care organization; and
+5 (b) Incorporate the requirements adopted under this subsection into any contract entered
+6 into between the authority and a coordinated care organization under this section.
+7 (6) In addition to global budgets, the authority may employ other payment mechanisms to reim-
+8 burse coordinated care organizations for specified health services during limited periods of time if:
+9 (a) Global budgets remain the primary means of reimbursing coordinated care organizations for
+10 care and services provided to the coordinated care organization’s members;
+11 (b) The other payment mechanisms are consistent with the legislative intent expressed in ORS
+12 414.018 and the system design described in ORS 414.570 (1); and
+13 (c) The payment mechanisms are employed only for health-related social needs services, such
+14 as housing supports, nutritional assistance and climate-related assistance, approved for the demon-
+15 stration project under 42 U.S.C. 1315 by the Centers for Medicare and Medicaid Services.
+16 SECTION 4. ORS 413.614 is amended to read:
+17 413.614. (1) As used in this section:
+18 (a) “COFA citizen” means an individual who is a citizen of:
+19 (A) The Republic of the Marshall Islands;
+20 (B) The Federated States of Micronesia; or
+21 (C) The Republic of Palau.
+22 (b) [“Dental care organization” means a prepaid managed care health services organization, as
+23 defined in ORS 414.025, that provides dental care to members of a coordinated care organization.]
+24 “Dental subcontractor” has the meaning given that term in ORS 414.025.
+25 (c) “Income” means the modified adjusted gross income that is attributed to an individual in
+26 determining the individual’s eligibility for the medical assistance program.
+27 (2) The COFA Dental Program is established in the Oregon Health Authority. The purpose of
+28 the program is to provide oral health care to low-income citizens of the island nations in the Com-
+29 pact of Free Association who are residing in Oregon.
+30 (3) The authority shall contract with dental [care organizations] subcontractors throughout this
+31 state, and with individual oral health care providers in areas of this state that are not served by
+32 dental [care organizations] subcontractors, to provide oral health care to COFA citizens enrolled
+33 in the COFA Dental Program.
+34 (4) Enrollees in the COFA Dental Program shall receive the types and extent of oral health care
+35 services that the authority determines will be provided to medical assistance recipients in accord-
+36 ance with ORS 414.065, without any corresponding copayments, deductibles or cost sharing required.
+37 (5) An individual is eligible for the COFA Dental Program if the individual:
+38 (a) Is a resident of Oregon;
+39 (b) Is a COFA citizen;
+40 (c) Has income that is less than 138 percent of the federal poverty guidelines; and
+41 (d) Does not qualify for Medicaid under Title XIX of the Social Security Act or the Children’s
+42 Health Insurance Program under Title XXI of the Social Security Act.
+43 (6) The authority may use the application process described in ORS 411.400 for the COFA Dental
+44 Program. The authority shall provide culturally and linguistically appropriate assistance, in person
+45 and by telephone, to applicants for and enrollees in the program. The application process, forms and
+[14]
+
+HB 2211
+1 notices used in the COFA Dental Program must conform to the guidance adopted by the United
+2 States Department of Health and Human Services, in accordance with Title VI of the Civil Rights
+3 Act of 1964, regarding the prohibition against national origin discrimination affecting persons with
+4 limited English proficiency in federally funded programs.
+5 (7) The authority shall accept as verification of eligibility the attestation of an applicant for or
+6 enrollee in the COFA Dental Program that the applicant or enrollee meets the requirements of
+7 subsection (5) of this section.
+8 (8) The authority shall conduct a comprehensive community education and outreach campaign,
+9 working with stakeholder and community organizations, to facilitate applications for and enrollment
+10 in the COFA Dental Program.
+11 (9) The authority may not disclose personally identifying information about applicants for or
+12 enrollees in the COFA Dental Program except to the extent necessary to conduct outreach under
+13 subsection (8) of this section or to comply with federal or state laws.
+14 SECTION 5. ORS 413.650 is amended to read:
+15 413.650. (1) As used in this section:
+16 [(a) “Dental care organization” means a prepaid managed care health services organization, as
+17 defined in ORS 414.025, that provides dental care to members of a coordinated care organization.]
+18 [(b)] (a) “Dental subcontractor” and “medical assistance” [has] have the meaning given [that
+19 term] those terms in ORS 414.025.
+20 [(c)] (b) “Veteran” means an individual who is a veteran, as defined in ORS 408.225, except the
+21 individual may be discharged or released under honorable or other than honorable conditions.
+22 (2) The Veterans Dental Program is established in the Oregon Health Authority and shall be
+23 administered in collaboration with the Department of Consumer and Business Services. The purpose
+24 of the program is to provide oral health care to eligible veterans who are residing in Oregon.
+25 (3) The authority shall contract with dental [care organizations] subcontractors throughout this
+26 state and with individual oral health care providers in areas of this state that are not served by
+27 dental [care organizations] subcontractors to provide oral health care to veterans enrolled in the
+28 Veterans Dental Program.
+29 (4) Enrollees in the Veterans Dental Program shall receive the types and extent of oral health
+30 care services that the authority determines will be provided to medical assistance recipients in ac-
+31 cordance with ORS 414.065, without any corresponding copayments, deductibles or cost sharing re-
+32 quired.
+33 (5) An individual is eligible for the Veterans Dental Program if the individual:
+34 (a) Is a resident of Oregon;
+35 (b) Is ineligible for medical assistance;
+36 (c) Has income that is at or below 400 percent of the federal poverty guidelines; and
+37 (d) Is a veteran.
+38 (6) The authority shall:
+39 (a) Prescribe by rule a simple application process for the Veterans Dental Program.
+40 (b) Provide assistance, in person or by telephone, to applicants for and enrollees in the program.
+41 (c) Require and accept as verification of eligibility:
+42 (A) Documentation demonstrating that an applicant’s income is at or below 400 percent of the
+43 federal poverty guidelines.
+44 (B) An applicant’s federal DD Form 214 or 215.
+45 SECTION 6. ORS 414.430 is amended to read:
+[15]
+
+HB 2211
+1 414.430. (1) The Oregon Health Authority shall prescribe by rule appropriate time frames within
+2 which a pregnant medical assistance recipient whose medical assistance is reimbursed on a fee-for-
+3 service basis and who needs general or specialty dental care must have the opportunity to be seen,
+4 or referred for, and provided:
+5 (a) Emergency dental services;
+6 (b) Urgent dental services;
+7 (c) Routine dental services; and
+8 (d) An initial dental screening or examination.
+9 (2) The time frames prescribed by the authority for recipients whose medical assistance is re-
+10 imbursed on a fee-for-service basis shall be the same as or shorter than the time frames for pregnant
+11 recipients enrolled in coordinated care organizations [and dental care organizations] who receive
+12 dental services from dental subcontractors.
+13 SECTION 7. ORS 679.540 is amended to read:
+14 679.540. (1) As used in this section:
+15 (a) “Dental provider” means a licensed dentist, dental hygienist or other dental practitioner or
+16 a dental care team or clinic that provides the following core services:
+17 (A) Comprehensive dental care;
+18 (B) Basic preventive dental services;
+19 (C) Referral to dental specialists; and
+20 (D) Family centered dental care.
+21 (b) “Health worker” means “traditional health worker” as defined by the Oregon Health Au-
+22 thority by rule.
+23 (2) The Oregon Health Authority, in consultation with coordinated care organizations and dental
+24 [care organizations] subcontractors in this state, shall adopt rules and procedures for the training
+25 and certification of health workers to provide oral disease prevention services and for the re-
+26 imbursement of oral disease prevention services provided by certified health workers.
+27 (3) The rules adopted under subsection (2) of this section must prescribe the training required
+28 for certification, including instruction on:
+29 (a) The performance of dental risk assessments; and
+30 (b) The provision of oral disease prevention services.
+31 (4) The authority shall adopt rules requiring that a certified health worker:
+32 (a) Refer patients to dental providers; and
+33 (b) Recommend to patients, or to the parent or legal guardian of a patient, that the patient visit
+34 a dental provider at least once annually.
+35 SECTION 8. The amendments to ORS 414.572 by section 3 of this 2025 Act apply to con-
+36 tracts between a coordinated care organization and the Oregon Health Authority entered
+37 into, amended or renewed on or after the operative date specified in section 8 of this 2025
+38 Act.
+39 SECTION 9. (1) The amendments to ORS 414.572 by section 3 of this 2025 Act become
+40 operative on January 1, 2026.
+41 (2) The Oregon Health Authority may take any action before the operative date specified
+42 in subsection (1) of this section that is necessary to enable the authority to exercise, on and
+43 after the operative date specified in subsection (1) of this section, all of the duties, functions
+44 and powers conferred on the authority by the amendments to ORS 414.572 by section 3 of this
+45 2025 Act.
+[16]
+
+HB 2211
+1 SECTION 10. This 2025 Act takes effect on the 91st day after the date on which the 2025
+2 regular session of the Eighty-third Legislative Assembly adjourns sine die.
+3
+[17]

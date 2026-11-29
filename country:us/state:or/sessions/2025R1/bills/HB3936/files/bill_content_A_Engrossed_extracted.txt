@@ -1,0 +1,188 @@
+Title: 
+Official Title: 
+Source: versions - A-Engrossed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+A-Engrossed
+House Bill 3936
+Ordered by the House May 12
+Including House Amendments dated May 12
+Sponsored by Representative EDWARDS
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure. The statement includes a measure digest written in compliance with applicable readability standards.
+Digest: Bans the use of AI on state assets if the AI is developed or owned by a covered
+vendor. (Flesch Readability Score: 80.6).
+[Digest: Bans the use of AI on state assets if the AI is owned or developed by a foreign corporate
+entity. (Flesch Readability Score: 68.0).]
+Prohibits any hardware, software or service that uses artificial intelligence from being installed
+or downloaded onto or used or accessed by state information technology assets if the artificial in-
+telligence is developed or owned by a [corporate entity that is incorporated or registered under the
+laws of a foreign country] covered vendor. Provides for exceptions.
+1 A BILL FOR AN ACT
+2 Relating to the security of state assets; amending ORS 276A.340, 276A.344, 276A.346 and 276A.348.
+3 Be It Enacted by the People of the State of Oregon:
+4 SECTION 1. ORS 276A.340 is amended to read:
+5 276A.340. As used in ORS 276A.340 to 276A.344:
+6 (1) “Artificial intelligence” means a machine-based system that is capable, for a given set
+7 of human-defined objectives, of making predictions, recommendations or decisions influenc-
+8 ing real or virtual environments and uses machine- or human-based inputs to:
+9 (a) Perceive real or virtual environments;
+10 (b) Abstract the perceptions into models through analysis in an automated manner; and
+11 (c) Use model inference to formulate options for information or action.
+12 [(1)] (2) “Covered product” means:
+13 (a) Any form of hardware, software or service provided by a covered vendor.
+14 (b) Any hardware, software or service that uses artificial intelligence and the artificial
+15 intelligence is developed or owned by a covered vendor.
+16 [(2)] (3) “Covered vendor” means any of the following corporate entities, or any parent, subsid-
+17 iary, affiliate or successor entity of the following corporate entities:
+18 (a) Ant Group Co., Limited.
+19 (b) ByteDance Limited.
+20 (c) Huawei Technologies Company Limited.
+21 (d) Kaspersky Lab.
+22 (e) Tencent Holdings Limited.
+23 (f) ZTE Corporation.
+24 (g) Any other corporate entity designated a covered vendor by the State Chief Information Of-
+25 ficer under ORS 276A.344.
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 4745
+
+A-Eng. HB 3936
+1 [(3)] (4) “State agency” means any board, commission, department, division, office or other entity
+2 of state government, as defined in ORS 174.111, except that state government does not include the
+3 Secretary of State or State Treasurer.
+4 [(4)] (5) “State information technology asset” means any form of hardware, software or service
+5 for data processing, office automation or telecommunications used directly by a state agency or used
+6 to a significant extent by a contractor in the performance of a contract with a state agency.
+7 SECTION 2. ORS 276A.344 is amended to read:
+8 276A.344. (1) The State Chief Information Officer shall adopt:
+9 (a) Rules pertaining to the designation of a corporate entity as a covered vendor under ORS
+10 276A.340 [(2)(g)] (3)(g); and
+11 (b) Policies and standards for state agencies to implement the provisions of ORS 276A.342.
+12 (2) The rules adopted under this section must include:
+13 (a) The definition of “national security threat” for purposes of protecting state information
+14 technology assets;
+15 (b) Criteria and a process for determining when a corporate entity poses a national security
+16 threat; and
+17 (c) Criteria and a process for determining when a corporate entity no longer poses a national
+18 security threat.
+19 (3) The policies and standards adopted under this section must include:
+20 (a) The procedures for providing state agencies, the Secretary of State and the State Treasurer
+21 notice that a corporate entity is designated or no longer designated a covered vendor under ORS
+22 276A.340 [(2)(g)] (3)(g);
+23 (b) The time schedules for implementing the requirements under ORS 276A.342 with regard to
+24 a corporate entity that is designated a covered vendor by the State Chief Information Officer; and
+25 (c) The time schedules for incorporating the requirements under ORS 276A.342 into a state
+26 agency’s information security plans, standards or measures.
+27 SECTION 3. ORS 276A.346 is amended to read:
+28 276A.346. (1) As used in this section:
+29 (a) “Artificial intelligence” means a machine-based system that is capable, for a given
+30 set of human-defined objectives, of making predictions, recommendations or decisions influ-
+31 encing real or virtual environments and uses machine- or human-based inputs to:
+32 (A) Perceive real or virtual environments;
+33 (B) Abstract the perceptions into models through analysis in an automated manner; and
+34 (C) Use model inference to formulate options for information or action.
+35 [(a)] (b) “Covered product” means:
+36 (A) Any form of hardware, software or service provided by a covered vendor.
+37 (B) Any hardware, software or service that uses artificial intelligence and the artificial
+38 intelligence is developed or owned by a covered vendor.
+39 [(b)] (c) “Covered vendor” means any of the following corporate entities, or any parent, subsid-
+40 iary, affiliate or successor entity of the following corporate entities:
+41 (A) Ant Group Co., Limited.
+42 (B) ByteDance Limited.
+43 (C) Huawei Technologies Company Limited.
+44 (D) Kaspersky Lab.
+45 (E) Tencent Holdings Limited.
+[2]
+
+A-Eng. HB 3936
+1 (F) ZTE Corporation.
+2 [(c)] (d) “State information technology asset” means any form of hardware, software or service
+3 for data processing, office automation or telecommunications used directly by the office of the Sec-
+4 retary of State or used to a significant extent by a contractor in the performance of a contract with
+5 the office of the Secretary of State.
+6 (2) Except as provided in subsection (4) of this section, the Secretary of State shall:
+7 (a) Prohibit a covered product from being:
+8 (A) Installed or downloaded onto a state information technology asset; or
+9 (B) Used or accessed by a state information technology asset;
+10 (b) Remove any covered product that is installed or downloaded onto a state information tech-
+11 nology asset; and
+12 (c) Implement all measures necessary to prevent the:
+13 (A) Installation or download of a covered product onto a state information technology asset; or
+14 (B) Use or access of a covered product by a state information technology asset.
+15 (3) For any corporate entity that the State Chief Information Officer designates as a covered
+16 vendor under ORS 276A.344, the secretary may:
+17 (a) Prohibit a covered product from being:
+18 (A) Installed or downloaded onto a state information technology asset; or
+19 (B) Used or accessed by a state information technology asset;
+20 (b) Remove any covered product that is installed or downloaded onto a state information tech-
+21 nology asset; and
+22 (c) Implement all measures necessary to prevent the:
+23 (A) Installation or download of a covered product onto a state information technology asset; or
+24 (B) Use or access of a covered product by a state information technology asset.
+25 (4) If the secretary adopts risk mitigation standards and procedures related to the installation,
+26 download, use or access of a covered product, the secretary may, for investigatory, regulatory or
+27 law enforcement purposes, permit the:
+28 (a) Installation or download of the covered product onto a state information technology asset;
+29 or
+30 (b) Use or access of the covered product by a state information technology asset.
+31 SECTION 4. ORS 276A.348 is amended to read:
+32 276A.348. (1) As used in this section:
+33 (a) “Artificial intelligence” means a machine-based system that is capable, for a given
+34 set of human-defined objectives, of making predictions, recommendations or decisions influ-
+35 encing real or virtual environments and uses machine- or human-based inputs to:
+36 (A) Perceive real or virtual environments;
+37 (B) Abstract the perceptions into models through analysis in an automated manner; and
+38 (C) Use model inference to formulate options for information or action.
+39 [(a)] (b) “Covered product” means:
+40 (A) Any form of hardware, software or service provided by a covered vendor.
+41 (B) Any hardware, software or service that uses artificial intelligence and the artificial
+42 intelligence is developed or owned by a covered vendor.
+43 [(b)] (c) “Covered vendor” means any of the following corporate entities, or any parent, subsid-
+44 iary, affiliate or successor entity of the following corporate entities:
+45 (A) Ant Group Co., Limited.
+[3]
+
+A-Eng. HB 3936
+1 (B) ByteDance Limited.
+2 (C) Huawei Technologies Company Limited.
+3 (D) Kaspersky Lab.
+4 (E) Tencent Holdings Limited.
+5 (F) ZTE Corporation.
+6 [(c)] (d) “State information technology asset” means any form of hardware, software or service
+7 for data processing, office automation or telecommunications used directly by the office of the State
+8 Treasurer or used to a significant extent by a contractor in the performance of a contract with the
+9 office of the State Treasurer.
+10 (2) Except as provided in subsection (4) of this section, the State Treasurer shall:
+11 (a) Prohibit a covered product from being:
+12 (A) Installed or downloaded onto a state information technology asset; or
+13 (B) Used or accessed by a state information technology asset;
+14 (b) Remove any covered product that is installed or downloaded onto a state information tech-
+15 nology asset; and
+16 (c) Implement all measures necessary to prevent the:
+17 (A) Installation or download of a covered product onto a state information technology asset; or
+18 (B) Use or access of a covered product by a state information technology asset.
+19 (3) For any corporate entity that the State Chief Information Officer designates as a covered
+20 vendor under ORS 276A.344, the State Treasurer may:
+21 (a) Prohibit a covered product from being:
+22 (A) Installed or downloaded onto a state information technology asset; or
+23 (B) Used or accessed by a state information technology asset;
+24 (b) Remove any covered product that is installed or downloaded onto a state information tech-
+25 nology asset; and
+26 (c) Implement all measures necessary to prevent the:
+27 (A) Installation or download of a covered product onto a state information technology asset; or
+28 (B) Use or access of a covered product by a state information technology asset.
+29 (4) If the State Treasurer adopts risk mitigation standards and procedures related to the instal-
+30 lation, download, use or access of a covered product, the State Treasurer may, for investigatory,
+31 regulatory or law enforcement purposes, permit the:
+32 (a) Installation or download of the covered product onto a state information technology asset;
+33 or
+34 (b) Use or access of the covered product by a state information technology asset.
+35
+[4]
