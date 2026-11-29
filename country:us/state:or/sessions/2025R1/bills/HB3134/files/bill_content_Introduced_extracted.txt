@@ -1,0 +1,544 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 3134
+Sponsored by Representative NOSSE, Senator PATTERSON; Representative PHAM H, Senator REYNOLDS (Pre-
+session filed.)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: This Act tells insurers, PEBB, OEBB and CCOs to exempt some health care providers
+from prior authorization in some situations and makes rules about how to do so. Adds reporting
+rules for these insurers to DCBS and OHA. (Flesch Readability Score: 60.6).
+Creates a process that exempts certain health care providers from prior authorization require-
+ments under certain circumstances. Requires additional reporting to the Department of Consumer
+and Business Services and tells the department to make certain data publicly available. Applies
+these requirements to commercial health insurance, the Public Employees’ Benefit Board, the
+Oregon Educators Benefit Board and coordinated care organizations.
+1 A BILL FOR AN ACT
+2 Relating to prior authorization; creating new provisions; amending ORS 243.144, 243.877, 414.072,
+3 677.085, 731.236, 743B.250, 743B.423 and 743B.450; and prescribing an effective date.
+4 Be It Enacted by the People of the State of Oregon:
+5 SECTION 1. Section 2 of this 2025 Act is added to and made a part of the Insurance Code.
+6 SECTION 2. (1) As used in this section, “prior authorization” has the meaning given that
+7 term in ORS 743B.001.
+8 (2) An insurer shall exempt a health care provider from any requirement to obtain prior
+9 authorization for the reimbursement of a claim for a health care service covered under a
+10 policy or certificate of health insurance if the insurer has approved 80 percent of the
+11 provider’s requests for prior authorization for the health care service during the previous
+12 12-month period, whether in response to an initial request or as a result of an internal appeal
+13 or an external review. The insurer shall notify the health care provider in writing of the
+14 health care service to which the exemption applies and the duration of the exemption, which
+15 may be no less than 12 months.
+16 (3) An insurer may not require a health care provider to apply for or otherwise request
+17 an exemption to qualify for the exemption under subsection (2) of this section. A health care
+18 provider is entitled to an internal appeal and an external review of an insurer’s failure to
+19 provide an exemption.
+20 (4) An insurer may review and reconsider an exemption granted under subsection (2) of
+21 this section no more than once in any 12-month period. An insurer may revoke an exemption
+22 granted under subsection (2) of this section or, after 12 months, discontinue the exemption
+23 only if the insurer:
+24 (a) Determines that:
+25 (A) During the previous three-month period 80 percent of a health care provider’s claims
+26 for reimbursement of the service did not meet the insurer’s criteria for prior authorization;
+27 or
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 3683
+
+HB 3134
+1 (B) The last five of the health care provider’s claims for reimbursement of the service
+2 did not meet insurer’s criteria for prior authorization, if the health care provider filed five
+3 or fewer claims for reimbursement of the service during the previous three-month period;
+4 (b) Notifies the health care provider of the determination under paragraph (a) of this
+5 subsection and provides to the health care provider all of the information relied upon by the
+6 insurer in making the determination; and
+7 (c) Notifies the health care provider, in clear and understandable language, how to re-
+8 quest an internal appeal and an external review of this determination.
+9 (5) An insurer is responsible for the costs associated with an internal appeal or external
+10 review pursuant to this section.
+11 (6) A determination to deny, revoke or discontinue an exemption under this section must
+12 be made or reviewed by an individual who is licensed in this state and authorized to provide
+13 the service within the scope of the provider’s license.
+14 (7) An exemption granted under this section remains in effect until the 30th day after the
+15 insurer notifies the health care provider of the determination to revoke the exemption or,
+16 if the health care provider appealed the decision, until the fifth day after the revocation is
+17 upheld on appeal.
+18 (8) An insurer may not deny or reduce payment for a health care service exempted from
+19 prior authorization requirements under this section, including a service performed or
+20 supervised by a health care provider other than the provider who ordered the service, unless
+21 the provider who provides the service:
+22 (a) Knowingly and materially misrepresented the health care service in the request for
+23 payment submitted to the insurer with the intent to deceive or obtain unlawful payment; or
+24 (b) Failed to perform the health care service to meet professional standards.
+25 SECTION 3. ORS 743B.250 is amended to read:
+26 743B.250. All insurers offering a health benefit plan in this state shall:
+27 (1) Provide to all enrollees directly or in the case of a group policy to the employer or other
+28 policyholder for distribution to enrollees, to all applicants, and to prospective applicants upon re-
+29 quest, the following information:
+30 (a) The insurer’s written policy on the rights of enrollees, including the right:
+31 (A) To participate in decision making regarding the enrollee’s health care.
+32 (B) To be treated with respect and with recognition of the enrollee’s dignity and need for pri-
+33 vacy.
+34 (C) To have grievances handled in accordance with this section.
+35 (D) To be provided with the information described in this section.
+36 (b) An explanation of the procedures described in subsection (2) of this section for making cov-
+37 erage determinations and resolving grievances. The explanation must be culturally and linguistically
+38 appropriate, as prescribed by the Department of Consumer and Business Services by rule, and must
+39 include:
+40 (A) The procedures for requesting an expedited response to an internal appeal under subsection
+41 (2)(d) of this section or for requesting an expedited external review of an adverse benefit determi-
+42 nation;
+43 (B) A statement that if an insurer does not comply with the decision of an independent review
+44 organization under ORS 743B.256, the enrollee may sue the insurer under ORS 743B.258;
+45 (C) The procedure to obtain assistance available from the insurer, if any, and from the Depart-
+[2]
+
+HB 3134
+1 ment of Consumer and Business Services in filing grievances; and
+2 (D) A description of the process for filing a complaint with the department.
+3 (c) A summary of benefits and an explanation of coverage in a form and manner prescribed by
+4 the department by rule.
+5 (d) A summary of the insurer’s policies on prescription drugs, including:
+6 (A) Cost-sharing differentials;
+7 (B) Restrictions on coverage;
+8 (C) Prescription drug formularies;
+9 (D) Procedures by which a provider with prescribing authority may prescribe clinically appro-
+10 priate drugs not included on the formulary;
+11 (E) Procedures for the coverage of clinically appropriate prescription drugs not included on the
+12 formulary; and
+13 (F) A summary of the criteria for determining whether a drug is experimental or investigational.
+14 (e) A list of network providers and how the enrollee can obtain current information about the
+15 availability of providers and how to access and schedule services with providers, including clinic
+16 and hospital networks. The list must be available online and upon request in printed format.
+17 (f) Notice of the enrollee’s right to select a primary care provider and specialty care providers.
+18 (g) How to obtain referrals for specialty care in accordance with ORS 743B.227.
+19 (h) Restrictions on services obtained outside of the insurer’s network or service area.
+20 (i) The availability of continuity of care as required by ORS 743B.225.
+21 (j) Procedures for accessing after-hours care and emergency services as required by ORS
+22 743A.012.
+23 (k) Cost-sharing requirements and other charges to enrollees.
+24 (L) Procedures, if any, for changing providers.
+25 (m) Procedures, if any, by which enrollees may participate in the development of the insurer’s
+26 corporate policies.
+27 (n) A summary of how the insurer makes decisions regarding coverage and payment for treat-
+28 ment or services, including a general description of any prior authorization and utilization review
+29 requirements that affect coverage or payment.
+30 (o) Disclosure of any risk-sharing arrangement the insurer has with physicians or other provid-
+31 ers.
+32 (p) A summary of the insurer’s procedures for protecting the confidentiality of medical records
+33 and other enrollee information and the requirement under ORS 743B.555 that a carrier or third
+34 party administrator send communications containing protected health information only to the
+35 enrollee who is the subject of the protected health information.
+36 (q) An explanation of assistance provided to non-English-speaking enrollees.
+37 (r) Notice of the information available from the department that is filed by insurers as required
+38 under ORS 743B.200, 743B.202 and 743B.423.
+39 (2) Establish procedures, in accordance with requirements adopted by the department, for mak-
+40 ing coverage determinations and resolving grievances that provide for all of the following:
+41 (a) Timely notice of adverse benefit determinations.
+42 (b) A method for recording all grievances, including the nature of the grievance and significant
+43 action taken.
+44 (c) Written decisions.
+45 (d) An expedited response to a request for an internal appeal that accommodates the clinical
+[3]
+
+HB 3134
+1 urgency of the situation.
+2 (e) At least one but not more than two levels of internal appeal for group health benefit plans
+3 and one level of internal appeal for individual health benefit plans and for any denial of an exception
+4 to a prescription drug formulary. If an insurer provides:
+5 (A) Two levels of internal appeal, a person who was involved in the consideration of the initial
+6 denial or the first level of internal appeal may not be involved in the second level of internal appeal;
+7 and
+8 (B) No more than one level of internal appeal, a person who was involved in the consideration
+9 of the initial denial may not be involved in the internal appeal.
+10 (f)(A) An external review that meets the requirements of ORS 743B.252, 743B.254 and 743B.255,
+11 after the enrollee has exhausted internal appeals or after the enrollee has been deemed to have
+12 exhausted internal appeals.
+13 (B) An enrollee shall be deemed to have exhausted internal appeals if an insurer fails to strictly
+14 comply with this section and federal requirements for internal appeals.
+15 (g) The opportunity for the enrollee to receive continued coverage of an approved and ongoing
+16 course of treatment under the health benefit plan pending the conclusion of the internal appeal
+17 process.
+18 (h) The opportunity for the enrollee or any authorized representative chosen by the enrollee to:
+19 (A) Submit for consideration by the insurer any written comments, documents, records and other
+20 materials relating to the adverse benefit determination; and
+21 (B) Receive from the insurer, upon request and free of charge, reasonable access to and copies
+22 of all documents, records and other information relevant to the adverse benefit determination.
+23 (3) Establish procedures for notifying affected enrollees of:
+24 (a) A change in or termination of any benefit; and
+25 (b)(A) The termination of a primary care delivery office or site; and
+26 (B) Assistance available to enrollees in selecting a new primary care delivery office or site.
+27 (4) Provide the information described in subsection (2) of this section and ORS 743B.254 at each
+28 level of internal appeal to an enrollee who is notified of an adverse benefit determination or to an
+29 enrollee who files a grievance.
+30 (5) Upon the request of an enrollee, applicant or prospective applicant, provide:
+31 (a) The insurer’s annual report on grievances and internal appeals submitted to the department
+32 under subsection (8) of this section.
+33 (b) A description of the insurer’s efforts, if any, to monitor and improve the quality of health
+34 services.
+35 (c) Information about the insurer’s procedures for credentialing network providers.
+36 (6) In addition to the requirements in ORS 743B.423 and 743B.602, provide, upon the request of
+37 an enrollee, a written summary of information that the insurer may consider in its utilization review
+38 of a particular condition or disease, to the extent the insurer maintains such criteria. This sub-
+39 section does not require an insurer to advise an enrollee how the insurer would cover or treat that
+40 particular enrollee’s disease or condition. Utilization review criteria that are proprietary shall be
+41 subject to oral disclosure only.
+42 (7) Maintain for a period of at least six years written records that document all grievances de-
+43 scribed in ORS 743B.001 (8)(a) and make the written records available for examination by the de-
+44 partment or by an enrollee or authorized representative of an enrollee with respect to a grievance
+45 made by the enrollee. The written records must include but are not limited to the following:
+[4]
+
+HB 3134
+1 (a) Notices and claims associated with each grievance.
+2 (b) A general description of the reason for the grievance.
+3 (c) The date the grievance was received by the insurer.
+4 (d) The date of the internal appeal or the date of any internal appeal meeting held concerning
+5 the appeal.
+6 (e) The result of the internal appeal at each level of appeal.
+7 (f) The name of the covered person for whom the grievance was submitted.
+8 (8) Provide to the department, in the format prescribed by the department, an annual summary
+9 of the insurer’s aggregate data regarding:
+10 (a) Grievances;
+11 (b) Internal appeals;
+12 (c) Requests for external review; [and]
+13 (d) The following information about requests for prior authorization received by the insurer:
+14 (A) The number of requests received and the number of days it took to approve or deny the
+15 request;
+16 (B) The number of requests that were initially denied and the reasons for the denials, including,
+17 but not limited to, lack of medical necessity or failure to provide additional clinical information re-
+18 quested by the insurer;
+19 (C) The number of requests that were initially approved; and
+20 (D) The number of denials that were reversed by internal appeals or external reviews[.];
+21 (e) The number of appeals from the revocation or denial of a prior authorization ex-
+22 emption as described in section 2 of this 2025 Act;
+23 (f) The number of appeals from the revocation, denial or discontinuation of prior au-
+24 thorization exemptions, as described in section 2 of this 2025 Act, that were granted; and
+25 (g) The time between an appeal from a revocation or denial of a prior authorization ex-
+26 emption, as described in section 2 of this 2025 Act, and the approval or denial of the appeal.
+27 (9) Allow the exercise of any rights described in this section or ORS 743B.252 or 743B.255 by
+28 an authorized representative.
+29 (10) Procedures adopted under subsection (2) of this section for health benefit plans other than
+30 grandfathered health plans must be consistent with 42 U.S.C. 300-gg-19 and rules adopted by the
+31 United States Department of Health and Human Services implementing 42 U.S.C. 300-gg-19.
+32 (11) An adverse benefit determination under subsection (2)(a) of this section that is provided to
+33 an enrollee in a health benefit plan other than a grandfathered health plan must:
+34 (a) Be provided in a culturally and linguistically appropriate manner;
+35 (b) Be consistent with federal requirements regarding the manner and content for notices of
+36 benefit determinations and federal requirements for the full and fair review of adverse benefit de-
+37 terminations; and
+38 (c) Include the information required by subsection (4) of this section and:
+39 (A) Information sufficient to identify the claim involved, the date of services, the health care
+40 provider and, if applicable, the claim amount;
+41 (B) A statement describing the availability, upon request, of the information described in sub-
+42 section (12) of this section;
+43 (C) The specific reason for the adverse benefit determination, a reference to the specific plan
+44 provisions on which the determination is based, the denial code and the meaning of the denial code
+45 and a description of the standard that was used to make the determination, if any;
+[5]
+
+HB 3134
+1 (D) A description of available internal appeals and external reviews, including expedited appeals
+2 and reviews, and instructions on how to initiate an appeal or review; and
+3 (E) Contact information for the office of consumer assistance within the Department of Con-
+4 sumer and Business Services.
+5 (12) Upon the request of an enrollee, an insurer that makes an adverse benefit determination
+6 with respect to the enrollee under a health benefit plan other than a grandfathered health plan must
+7 provide the enrollee with the diagnosis code, the meaning of the diagnosis code, the treatment code
+8 and the meaning of the treatment code that are associated with the adverse benefit determination.
+9 (13) An adverse benefit determination issued to an enrollee following the final level of internal
+10 appeals by an insurer under a health benefit plan other than a grandfathered health plan must, in
+11 addition to the requirements under subsection (11) of this section, include:
+12 (a) An explanation and discussion of the decision to uphold the initial adverse benefit determi-
+13 nation; and
+14 (b) An authorization form, or other document that complies with state and federal privacy laws
+15 and is approved by the department, with which an enrollee that requests an external review under
+16 ORS 743B.255 may authorize the insurer and the enrollee’s treating health care provider to disclose
+17 medical records or other protected health information pertinent to the external review.
+18 (14) The department shall compile and make publicly available the information described
+19 in subsection (8) of this section.
+20 SECTION 4. ORS 743B.450 is amended to read:
+21 743B.450. (1) Except as provided in this subsection, when a claim under a health benefit plan is
+22 submitted to an insurer by a provider on behalf of an enrollee, the insurer shall pay a clean claim
+23 or deny the claim not later than 30 days after the date on which the insurer receives the claim. If
+24 an insurer requires additional information before payment of a claim, not later than 30 days after
+25 the date on which the insurer receives the claim, the insurer shall notify the enrollee and the pro-
+26 vider in writing and give the enrollee and the provider an explanation of the additional information
+27 needed to process the claim. The insurer shall pay a clean claim or deny the claim not later than
+28 30 days after the date on which the insurer receives the additional information.
+29 (2) A contract between an insurer and a provider may not include a provision governing pay-
+30 ment of claims that limits the rights and remedies available to a provider under this section and
+31 ORS 743B.452 or has the effect of relieving either party of its obligations under this section and
+32 ORS 743B.452.
+33 (3) An insurer may pay a claim using a credit card or electronic funds transfer payment method
+34 that imposes on the provider a fee or similar charge to process the payment if:
+35 (a) The insurer notifies the provider, in advance, of the fee or other charges associated with the
+36 use of the credit card or electronic funds transfer payment method;
+37 (b) The insurer offers the provider an alternative payment method that does not impose fees or
+38 similar charges on the provider; and
+39 (c) The provider or a designee of the provider elects to accept a payment of the claim using the
+40 payment method.
+41 (4) An insurer shall establish a method of communicating to providers the procedures and in-
+42 formation necessary to complete claim forms. The procedures and information must be reasonably
+43 accessible to providers.
+44 (5) This section does not create an assignment of payment to a provider.
+45 (6) Each insurer shall report to the Director of the Department of Consumer and Business Ser-
+[6]
+
+HB 3134
+1 vices on its compliance under this section according to requirements established by the director.
+2 (7) The director shall adopt by rule a definition of “clean claim” and shall consider the definition
+3 of “clean claim” used by the federal Department of Health and Human Services for the payment of
+4 Medicare claims.
+5 (8) The Department of Consumer and Business Services shall compile and make publicly
+6 available the information described in subsection (6) of this section.
+7 SECTION 5. ORS 731.236 is amended to read:
+8 731.236. (1) The Director of the Department of Consumer and Business Services shall enforce the
+9 provisions of the Insurance Code for the public good, and shall execute the duties imposed by the
+10 code.
+11 (2) The director has the powers and authority expressly conferred by or reasonably implied from
+12 the provisions of the Insurance Code.
+13 (3) The director may conduct such examinations and investigations of insurance matters, in ad-
+14 dition to examinations and investigations expressly authorized, as the director considers proper to
+15 determine whether any person has violated any provision of the Insurance Code or to secure infor-
+16 mation useful in the lawful administration of any such provision. The cost of such additional exam-
+17 inations and investigations shall be borne by the state.
+18 (4) The director may enforce the adjudication of health insurance benefits and claims in
+19 this state by actions including but not limited to examining and investigating health insur-
+20 ance matters:
+21 (a) Brought forward by assignees of insurance benefit rights who file claims with insur-
+22 ers operating within this state; and
+23 (b) Arising out of the claims administration activities of health care clearinghouses op-
+24 erating within this state.
+25 [(4)] (5) The director has such additional powers and duties as may be provided by other laws
+26 of this state.
+27 SECTION 6. ORS 677.085, as amended by section 122, chapter 73, Oregon Laws 2024, is
+28 amended to read:
+29 677.085. A person is practicing medicine if the person does one or more of the following:
+30 (1) Advertise, hold out to the public or represent in any manner that the person is authorized
+31 to practice medicine in this state.
+32 (2) For compensation directly or indirectly received or to be received, offer or undertake to
+33 prescribe, give or administer any drug or medicine for the use of any other person.
+34 (3) Offer or undertake to perform any surgical operation upon any person.
+35 (4) Offer or undertake to diagnose, cure or treat in any manner, or by any means, methods, de-
+36 vices or instrumentalities, any disease, illness, pain, wound, fracture, infirmity, deformity, defect or
+37 abnormal physical or mental condition of any person.
+38 (5) Except as provided in ORS 677.060, append the letters “M.D.,” “D.O.” or “P.A.” to the
+39 person’s name, or use the words “Doctor,” “Physician,” “Surgeon,” “Physician Associate,” or any
+40 abbreviation or combination thereof, or any letters or words of similar import in connection with
+41 the person’s name, or any trade name in which the person is interested, in the conduct of any oc-
+42 cupation or profession pertaining to the diagnosis or treatment of human diseases or conditions
+43 mentioned in this section.
+44 (6) Render a determination of medical necessity or a decision affecting the diagnosis or
+45 treatment of a patient, including but not limited to participating in a utilization review on
+[7]
+
+HB 3134
+1 behalf of an insurer.
+2 SECTION 7. ORS 743B.423 is amended to read:
+3 743B.423. (1) All insurers offering a health benefit plan in this state that provide utilization re-
+4 view or have utilization review provided on their behalf shall file an annual summary with the De-
+5 partment of Consumer and Business Services that describes all utilization review policies, including
+6 delegated utilization review functions, and documents the insurer’s procedures for monitoring of
+7 utilization review activities.
+8 (2) All utilization review activities conducted pursuant to subsection (1) of this section shall
+9 comply with the following:
+10 (a) In addition to the requirements of ORS 743B.602, in establishing utilization review, the
+11 insurer must use clinical review criteria that are evidence-based and continuously updated based
+12 on new evidence and research, and take into account new developments in treatment.
+13 (b) The insurer must adjudicate claims for reimbursement in accordance with ORS 743B.450
+14 based on the information submitted by the provider and may not require the provider to resubmit
+15 the information.
+16 (c) The criteria and the process used in the utilization review and the method of development
+17 of the criteria must be made available for review to contracting providers.
+18 (d) The insurer must have a website where:
+19 (A) The following information is clearly posted:
+20 (i) All requirements for requesting coverage of a treatment, drug, device or diagnostic or labo-
+21 ratory test that is subject to utilization review, including the specific documentation required for a
+22 request to be considered complete.
+23 (ii) A list of the specific treatments, drugs, devices or diagnostic or laboratory tests that are
+24 subject to utilization review.
+25 (B) A provider can make a secure electronic submission, meeting industry standards for privacy,
+26 of a request for coverage of a treatment, drug, device or diagnostic or laboratory test that is subject
+27 to utilization review, along with needed forms and documents, and receive an electronic acknowl-
+28 edgement of receipt of the request.
+29 (e) If the insurer deems as incomplete a request made for coverage of a treatment, drug, device
+30 or diagnostic or laboratory test that is subject to utilization review, the insurer must inform the
+31 provider of the specific information needed for the request to be considered complete.
+32 (f) The insurer must use a physician licensed under ORS 677.100 to 677.228 to make all final
+33 recommendations regarding coverage of a treatment, drug, device or diagnostic or laboratory test
+34 that is subject to utilization review and to consult as needed.
+35 (g) The insurer must give a provider notice in writing of a denial of a request for coverage of
+36 a treatment, drug, device or diagnostic or laboratory test that is subject to utilization review. The
+37 notice must be written in plain language, be understandable to providers and patients, and include
+38 the specific reason for the denial based on evidence-based, peer-reviewed literature. If the denial is
+39 based on terms in a policy or certificate of insurance, the denial must cite the specific language in
+40 the policy or certificate.
+41 (h) The insurer must make available to any provider who has had a request for treatment or
+42 payment for services denied as not medically necessary or as experimental shall be provided an
+43 opportunity for a timely appeal before an appropriate medical consultant or peer review committee.
+44 (i) Except as provided in paragraph (j) of this subsection, an insurer must issue a determination
+45 on a provider’s or an enrollee’s request for coverage of a nonemergency treatment, drug, device or
+[8]
+
+HB 3134
+1 diagnostic or laboratory test that is subject to utilization review within a reasonable period of time
+2 appropriate to the medical circumstances but no later than two business days after receipt of the
+3 request, and qualified health care personnel must be available for same-day telephone responses to
+4 inquiries concerning certification of continued length of stay.
+5 (j) If the insurer requires additional information from an enrollee or a provider to make a de-
+6 termination on a request for coverage of a treatment, drug, device or diagnostic or laboratory test
+7 that is subject to utilization review, no later than two business days after receipt of the request, the
+8 insurer shall notify the enrollee and the provider in writing of the additional information needed to
+9 make the determination. The insurer shall issue the determination by the later of:
+10 (A) Two business days after receipt of a response from the provider or enrollee to the request
+11 for additional information; or
+12 (B) Fifteen days after the date of the request for additional information.
+13 (k) If a change in a drug formulary or other change in coverage impacts the coverage of any
+14 enrollee’s treatment plan and the enrollee has been stabilized on the treatment plan for at least 90
+15 days, the insurer must continue to provide coverage of the treatment until utilization review and
+16 all internal appeals and external reviews are completed.
+17 (L) The insurer may not alter utilization review requirements, or initiate or implement new
+18 utilization review requirements, without giving a 60-day advance notice to all participating provid-
+19 ers.
+20 (m) In addition to the requirements of ORS 743B.420, an approved request for coverage of a
+21 treatment, other than a prescription drug, shall be binding on the insurer for a period ending on the
+22 later of the following:
+23 (A) The reasonable duration of the treatment based on clinical standards; or
+24 (B) [Sixty days] Twelve months after the date that the treatment begins following approval of
+25 prior authorization.
+26 (n) Except as provided in paragraph (o) of this subsection, an approved request for coverage of
+27 a prescription drug shall be binding on the insurer for one year from the date that the treatment
+28 begins following approval of the request [if the drug:]
+29 [(A) Is prescribed as a maintenance therapy that is expected to last at least 12 months based on
+30 medical or scientific evidence;]
+31 [(B) Continues to be prescribed throughout the 12-month period; and]
+32 [(C)(i) Is prescribed for a condition that is within the scope of use for the drug as approved by the
+33 United States Food and Drug Administration; or]
+34 [(ii) Has been proven to be a safe and effective form of treatment for the enrollee’s medical condi-
+35 tion based on clinical practice guidelines developed from peer-reviewed medical literature].
+36 (o) Paragraph (n) of this subsection does not apply if:
+37 (A) A therapeutic equivalent of the prescription drug or a generic alternative to the prescription
+38 drug is or becomes available as a substitute for the drug for which prior authorization is requested
+39 or was approved; or
+40 (B) A biologic product is or becomes available that is determined by the United States Food and
+41 Drug Administration to be interchangeable with the drug for which prior authorization is requested
+42 or approved.
+43 (p) Notwithstanding paragraphs (m), (n) and (o) of this subsection, an approved request
+44 for coverage for a prescription drug or treatment of a degenerative disease or condition shall
+45 be binding on the insurer until either the disease or condition is cured or the death of the
+[9]
+
+HB 3134
+1 patient occurs.
+2 [(p)] (q) Paragraphs (k), (m) and (n) of this subsection do not require an insurer to reimburse the
+3 cost of care for a patient who is no longer enrolled in the health benefit plan offered by the insurer.
+4 SECTION 8. ORS 243.144, as amended by section 9, chapter 17, Oregon Laws 2024, is amended
+5 to read:
+6 243.144. Benefit plans offered by the Public Employees’ Benefit Board that reimburse the cost
+7 of medical and other health services and supplies must comply with the requirements for health
+8 benefit plan coverage described in:
+9 (1) ORS 743A.058;
+10 (2) ORS 743A.140;
+11 (3) ORS 743A.141;
+12 (4) ORS 743B.256;
+13 (5) ORS 743B.287 (4);
+14 (6) ORS 743B.420;
+15 (7) ORS 743B.423;
+16 (8) ORS 743B.601;
+17 (9) ORS 743B.602;
+18 [(9)] (10) ORS 743B.810;
+19 [(10)] (11) ORS 743A.325; [and]
+20 [(11)] (12) ORS 743A.051 (2)(c)[.];
+21 (13) 743B.250; and
+22 (14) Section 2 of this 2025 Act.
+23 SECTION 9. ORS 243.144, as amended by sections 9 and 10, chapter 17, Oregon Laws 2024, is
+24 amended to read:
+25 243.144. Benefit plans offered by the Public Employees’ Benefit Board that reimburse the cost
+26 of medical and other health services and supplies must comply with the requirements for health
+27 benefit plan coverage described in:
+28 (1) ORS 743A.058;
+29 (2) ORS 743A.140;
+30 (3) ORS 743A.141;
+31 (4) ORS 743B.256;
+32 (5) ORS 743B.287 (4);
+33 (6) ORS 743B.420;
+34 (7) ORS 743B.423;
+35 (8) ORS 743B.601;
+36 (9) ORS 743B.602;
+37 [(9)] (10) ORS 743B.810; [and]
+38 [(10)] (11) ORS 743A.325[.];
+39 (12) ORS 743B.250; and
+40 (13) Section 2 of this 2025 Act.
+41 SECTION 10. ORS 243.877, as amended by section 11, chapter 17, Oregon Laws 2024, is
+42 amended to read:
+43 243.877. Benefit plans offered by the Oregon Educators Benefit Board that reimburse the cost
+44 of medical and other health services and supplies must comply with the requirements for health
+45 benefit plan coverage described in:
+[10]
+
+HB 3134
+1 (1) ORS 743A.058;
+2 (2) ORS 743A.140;
+3 (3) ORS 743A.141;
+4 (4) ORS 743B.256;
+5 (5) ORS 743B.287 (4);
+6 (6) ORS 743B.420;
+7 (7) ORS 743B.423;
+8 (8) ORS 743B.601;
+9 (9) ORS 743B.602;
+10 [(9)] (10) ORS 743B.810;
+11 [(10)] (11) ORS 743A.325; [and]
+12 [(11)] (12) ORS 743A.051 (2)(c)[.];
+13 (13) ORS 743B.250; and
+14 (14) Section 2 of this 2025 Act.
+15 SECTION 11. ORS 243.877, as amended by sections 11 and 12, chapter 17, Oregon Laws 2024,
+16 is amended to read:
+17 243.877. Benefit plans offered by the Oregon Educators Benefit Board that reimburse the cost
+18 of medical and other health services and supplies must comply with the requirements for health
+19 benefit plan coverage described in:
+20 (1) ORS 743A.058;
+21 (2) ORS 743A.140;
+22 (3) ORS 743A.141;
+23 (4) ORS 743B.256;
+24 (5) ORS 743B.287 (4);
+25 (6) ORS 743B.420;
+26 (7) ORS 743B.423;
+27 (8) ORS 743B.601;
+28 (9) ORS 743B.602;
+29 [(9)] (10) ORS 743B.810; [and]
+30 [(10)] (11) ORS 743A.325[.];
+31 (12) ORS 743B.250; and
+32 (13) Section 2 of this 2025 Act.
+33 SECTION 12. ORS 414.072 is amended to read:
+34 414.072. (1) As used in this section[,]:
+35 (a) “Coordinated care organization” has the meaning given that term in ORS 414.025.
+36 (b) “Prior authorization” has the meaning given the term in ORS 743B.001.
+37 (2) The Oregon Health Authority shall compile and annually post to the authority’s website a
+38 report of the following information, in the aggregate, that was reported to the authority by coordi-
+39 nated care organizations regarding requests for prior authorization received by coordinated care
+40 organizations or risk-bearing entities acting for or in concert with coordinated care organizations:
+41 (a) The number of requests received;
+42 (b) The number of requests that were initially denied and the reasons for the denials, including,
+43 but not limited to, lack of medical necessity or incomplete requests; [and]
+44 (c) The number of denials that were reversed on an appeal[.]; and
+45 (d) The number of days it took to approve or deny a request.
+[11]
+
+HB 3134
+1 (3) Notwithstanding ORS 414.325, coordinated care organizations or risk-bearing entities
+2 acting for or in concert with coordinated care organizations shall comply with the prior au-
+3 thorization exemption requirements described in section 2 of this 2025 Act.
+4 SECTION 13. This 2025 Act takes effect on the 91st day after the date on which the 2025
+5 regular session of the Eighty-third Legislative Assembly adjourns sine die.
+6
+[12]
