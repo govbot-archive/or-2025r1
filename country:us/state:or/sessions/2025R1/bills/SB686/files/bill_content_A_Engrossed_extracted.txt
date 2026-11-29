@@ -1,0 +1,557 @@
+Title: 
+Official Title: 
+Source: versions - A-Engrossed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+A-Engrossed
+Senate Bill 686
+Ordered by the Senate June 6
+Including Senate Amendments dated June 6
+Sponsored by Senator PHAM K, Representative WALTERS, Senators GELSER BLOUIN, FREDERICK, GOLDEN,
+GORSEK, MANNING JR, REYNOLDS; Senators ANDERSON, CAMPOS, JAMA, PATTERSON, Representatives
+BOWMAN, CHAICHI, GAMBA (Presession filed.)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure. The statement includes a measure digest written in compliance with applicable readability standards.
+Digest: Makes online platforms pay online news providers and a group for civic informa-
+tion. Creates a group for civic information to give grants. (Flesch Readability Score: 61.0).
+[Digest: Makes online platforms choose to pay online news providers or donate to a group for civic
+information. Creates a group for civic information to give grants. (Flesch Readability Score: 63.4).]
+Requires online platforms to pay moneys to digital journalism providers [or donate to] and the
+Oregon Civic Information Consortium. Allows an online platform to use an arbitration process to
+determine the percentage of an online platform’s advertising revenue to be remitted to digital
+journalism providers.
+[Prohibits an online platform from retaliating against digital journalism providers.] Requires on-
+line platforms to report annually certain information about compensation paid to digital journalism
+providers.
+Establishes the Oregon Civic Information Consortium [to advance research and innovation in
+media and technology. Directs that each public university shall participate in the consortium]. Directs
+the consortium to award grants for applicants that seek to improve civic information.
+1 A BILL FOR AN ACT
+2 Relating to civic information.
+3 Be It Enacted by the People of the State of Oregon:
+4 SECTION 1. As used in sections 1 to 9 of this 2025 Act:
+5 (1) “Access” means to acquire, crawl or index content.
+6 (2) “Advertising revenue” means revenue generated through the sale of digital advertis-
+7 ing impressions that are served to customers in this state through an online platform, re-
+8 gardless of whether those impressions are served on Internet websites or accessed through
+9 online or mobile applications.
+10 (3)(a) “Covered platform” means an online platform that at any point during a 12-month
+11 period:
+12 (A) Has at least 50 million monthly active users or subscribers in the United States on
+13 the online platform; and
+14 (B) Is owned or controlled by a person with:
+15 (i) Net annual sales or a market capitalization in the United States that is greater than
+16 $550 billion, adjusted annually for inflation since 2025 based on the Consumer Price Index for
+17 All Urban Consumers, West Region (All Items), as published by the Bureau of Labor Statis-
+18 tics of the United States Department of Labor; or
+19 (ii) At least 1 billion worldwide monthly active users on the online platform.
+20 (b) “Covered platform” does not mean:
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 1981
+
+A-Eng. SB 686
+1 (A) An organization exempt from federal income taxation under section 501(c)(3) of the
+2 Internal Revenue Code, as amended.
+3 (B) A business that earns at least 50 percent of its annual revenue, as calculated at the
+4 level of the ultimate corporate parent, from the manufacturing and sales to consumers of
+5 company-branded devices and hardware.
+6 (4) “Digital journalism provider” means a publisher or eligible broadcaster that discloses
+7 its ownership to the public.
+8 (5) “Editorial content” means content that is subject to an editorial process for error
+9 correction and clarification, including a transparent process for reporting errors or com-
+10 plaints to the publication.
+11 (6) “Eligible broadcaster” means a person that:
+12 (a) Holds or operates under a license issued by the Federal Communications Commission
+13 under subchapter III, chapter 5, Title 47 of the United States Code, and has held or operated
+14 under the license for the previous two years;
+15 (b) Engages professionals to create, edit, produce and distribute original content con-
+16 cerning local, regional, national or international matters of public interest through activities,
+17 including conducting interviews, observing current events, analyzing documents and other
+18 information or fact-checking through multiple firsthand or secondhand news sources;
+19 (c) Updates its content on at least a weekly basis; and
+20 (d) Uses an editorial process for error correction and clarification, including a transpar-
+21 ent process for reporting errors or complaints to the station.
+22 (7) “Freelancer” means a natural person, or an organization composed of no more than
+23 one natural person, hired or retained as a bona fide independent contractor by a digital
+24 journalism provider to perform the functions described in subsection (8)(b) of this section for
+25 the primary purpose of producing content for an Oregon audience.
+26 (8) “News journalist” means a natural person who is:
+27 (a) Employed for an average of at least 30 hours per week during a calendar quarter as
+28 an employee of a digital journalism provider; and
+29 (b) Responsible for gathering, developing, preparing, directing the recording of, produc-
+30 ing, collecting, photographing, recording, writing, editing, reporting, designing, presenting
+31 or publishing original news or information that concerns local, regional, national or inter-
+32 national matters of public interest.
+33 (9) “Online platform” means an Internet website, online or mobile application, digital
+34 assistant or online service that:
+35 (a) Accesses news articles, works of journalism or other content, or portions thereof,
+36 generated, created, produced or owned by a digital journalism provider; and
+37 (b) Aggregates, displays, provides, distributes or directs users to content described in
+38 paragraph (a) of this subsection.
+39 (10) “Publisher” means a person that publishes a qualifying publication.
+40 (11) “Qualified arbitrator” means an arbitration organization that has arbitration rules
+41 and procedures established for at least one year prior to the initiation of the arbitration.
+42 (12) “Qualifying publication” means an Internet website, online or mobile application or
+43 other digital service that:
+44 (a) Provides information to an Oregon audience and has provided information to an
+45 Oregon audience for the previous two years;
+[2]
+
+A-Eng. SB 686
+1 (b) Performs a public information function comparable to that traditionally served by
+2 newspapers and other periodical news publications;
+3 (c) Engages professionals to create, edit, produce and distribute original content or ori-
+4 ginal content for which a valid license has been obtained concerning local, regional, national
+5 or international matters of public interest through activities, including conducting inter-
+6 views, observing current events, analyzing documents and other information or fact-checking
+7 through multiple firsthand or secondhand news sources;
+8 (d) Updates its content on at least a weekly basis;
+9 (e) Has an editorial process for error correction and clarification, including a transparent
+10 process for reporting errors or complaints to the publication;
+11 (f) Meets one of the following criteria:
+12 (A) Generated at least $100,000 in annual revenue from its editorial content in the pre-
+13 vious calendar year;
+14 (B) Had an International Standard Serial Number assigned to an affiliated periodical be-
+15 fore January 1, 2025; or
+16 (C) Is owned or controlled by an organization exempt from federal income taxation under
+17 section 501(c)(3) of the Internal Revenue Code, as amended;
+18 (g) Has at least 51 percent of its editorial content consisting of information about topics
+19 of current local, regional, national or international public interest; and
+20 (h) Is not controlled or wholly or partially owned by one of the following:
+21 (A) An entity that is a foreign power or an agent of a foreign power, as defined in 50
+22 U.S.C. 1801;
+23 (B) An entity that is designated as a foreign terrorist organization pursuant to 8 U.S.C.
+24 1189;
+25 (C) An entity that is a terrorist organization, as defined in 8 U.S.C. 1182;
+26 (D) An entity that is designated as a specially designated global terrorist organization
+27 under federal Executive Order 13224;
+28 (E) An entity that is an affiliate of an entity described in subparagraph (A), (B), (C) or
+29 (D) of this paragraph; or
+30 (F) An entity that has been convicted of violating, or attempting to violate, 18 U.S.C.
+31 2331, 2332b or 2339A.
+32 (13) “Representative” means a labor organization designated as the exclusive bargaining
+33 representative of news journalists or support staff for the purposes of collective bargaining
+34 in accordance with applicable state or federal law.
+35 (14) “Support staff” means a natural person who performs nonexecutive functions, such
+36 as payroll, human resources, fundraising and grant support, advertising and sales, commu-
+37 nity events and partnerships, technical support, sanitation or security.
+38 SECTION 2. (1) A covered platform shall elect and carry out one of the following re-
+39 quirements:
+40 (a) For a covered platform with:
+41 (A) Six billion or more worldwide monthly active users, pay at least $104 million annually
+42 to compensate digital journalism providers for accessing the Internet websites of the pro-
+43 viders primarily for an Oregon audience; or
+44 (B) Less than 6 billion worldwide monthly active users, pay at least $18 million annually
+45 to compensate digital journalism providers for accessing the Internet websites of the pro-
+[3]
+
+A-Eng. SB 686
+1 viders primarily for an Oregon audience; or
+2 (b) Participate in a final arbitration process under section 5 of this 2025 Act and, within
+3 30 days of the award, fully pay 90 percent of the arbitration award, if any, to the adminis-
+4 trator engaged pursuant to section 3 (1) of this 2025 Act, and 10 percent of the arbitration
+5 award to the Oregon Civic Information Consortium established under section 10 of this 2025
+6 Act.
+7 (2) The amount to be paid under subsection (1)(a)(A) or (B) of this section shall be ad-
+8 justed annually for inflation since 2025 based on the Consumer Price Index for All Urban
+9 Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the
+10 United States Department of Labor. Ten percent of the amount paid under subsection
+11 (1)(a)(A) or (B) of this section shall be distributed annually to the Oregon Civic Information
+12 Consortium established under section 10 of this 2025 Act. The remaining 90 percent of the
+13 amount paid under subsection (1)(a)(A) or (B) of this section shall be distributed annually to
+14 digital journalism providers as follows:
+15 (a) No less than one percent of the amount shall be paid to digital journalism providers
+16 that would receive less than $25,000 under paragraph (b) of this subsection to be distributed
+17 annually proportionally by the number of news journalists and, subject to section 6 (1)(b)(B)
+18 of this 2025 Act, freelancers who, in the previous calendar year, were employed by each dig-
+19 ital journalism provider for the primary purpose of producing content for an Oregon audience
+20 among those digital journalism providers, in addition to the amount those providers would
+21 receive pursuant to paragraph (b) of this subsection; and
+22 (b) The amount remaining after payment under paragraph (a) of this subsection shall be
+23 distributed proportionally by the number of news journalists who, in the previous calendar
+24 year, were employed by each digital journalism provider for the primary purpose of producing
+25 content for an Oregon audience.
+26 SECTION 3. (1)(a) A covered platform shall make distributions pursuant to section 2 of
+27 this 2025 Act by engaging an approved claims administrator to distribute the annual pay-
+28 ments to digital journalism providers.
+29 (b) In selecting an approved claims administrator, the covered platform shall ensure that
+30 the administrator is well qualified to perform the distribution and has administered multiple
+31 settlements in this state that comply with complex civil litigation class action settlement
+32 guidelines in at least three state or federal courts in this state.
+33 (c) The costs of the claims administrator shall be paid in addition to the amounts paid
+34 under section 2 of this 2025 Act.
+35 (2) An administrator distributing payments pursuant to subsection (1) of this section
+36 shall:
+37 (a) Prepare an annual statement of account related to the distribution activities, certified
+38 by a certified public accountant;
+39 (b) Identify a point of contact for digital journalism provider inquiries with timely re-
+40 dress;
+41 (c) Establish policies to resolve disputes, guard against fraud and abuse and ensure that
+42 any indistributable funds are reallocated among participating digital journalism providers
+43 after a reasonable holding period pursuant to section 2 of this 2025 Act; and
+44 (d) Publish on the administrator’s website an annual report detailing nonconfidential op-
+45 erations of the fund, including the digital journalism providers that received compensation
+[4]
+
+A-Eng. SB 686
+1 and the amounts paid. The administrator shall provide the report to the covered platform
+2 and the covered platform shall also publish the report on the covered platform’s website.
+3 (3) A covered platform shall identify a point of contact for electronic mail or other elec-
+4 tronically communicated digital journalism provider inquiries. A digital journalism provider
+5 that wishes to receive an annual payment pursuant to section 2 (1)(a) of this 2025 Act shall
+6 submit notice to the point of contact. The notice shall include, at a minimum, the name of
+7 the digital journalism provider, the number of news journalists and freelancers employed or
+8 claimed pursuant to section 6 of this 2025 Act and a contact person for the digital journalism
+9 provider. The covered platform may institute reasonable measures to verify that the notice
+10 was sent by an actual representative of the digital journalism provider.
+11 (4) A final arbitration award under section 5 of this 2025 Act to a jointly participating
+12 group of digital journalism providers shall be distributed proportionally by the number of
+13 news journalists and, subject to section 6 (1)(b)(B) of this 2025 Act, freelancers, who, in the
+14 previous calendar year, were employed by each participating provider for the primary pur-
+15 pose of producing content for an Oregon audience.
+16 (5)(a) The amount of any compensation received by a digital journalism provider through
+17 a commercial agreement for access to content by the covered platform that was offset pur-
+18 suant to section 5 (7)(c)(C) of this 2025 Act shall be deducted from its allocation accordingly.
+19 (b) A digital journalism provider may request payment under this section, or a grant
+20 under section 12 of this 2025 Act, but not both.
+21 (6)(a) A digital journalism provider that disagrees with the determination of its eligibility
+22 or the amount of compensation awarded may seek a review of the determination as follows:
+23 (A) The digital journalism provider shall seek redress through the dispute resolution
+24 process established pursuant to subsection (2)(c) of this section.
+25 (B) If the digital journalism provider disagrees with the result of the dispute resolution
+26 process, the digital journalism provider may initiate an arbitration of the dispute by a qual-
+27 ified arbitrator.
+28 (b) Any challenge pursuant to paragraph (a) of this subsection shall be made within 10
+29 days of receiving notice of the eligibility decision or compensation determination to be chal-
+30 lenged.
+31 (c) In an arbitration pursuant to paragraph (a) of this subsection, the claims adminis-
+32 trator or covered platform, as applicable, shall pay the costs of the qualified arbitrator.
+33 (7) A digital journalism provider may not be denied compensation under this section on
+34 the basis that the provider publishes or broadcasts, in whole or in part, in a language other
+35 than English.
+36 SECTION 4. (1) A covered platform shall compile and post on the covered platform’s
+37 website a list of digital journalism providers that the platform accessed for an Oregon audi-
+38 ence during the preceding 12 months.
+39 (2) A covered platform shall provide a list described under subsection (1) of this section
+40 to any digital journalism provider upon request within three days after the request is sub-
+41 mitted and shall establish a designated electronic mail address to which a request may be
+42 submitted.
+43 (3) A digital journalism provider may not be excluded from a list described under sub-
+44 section (1) of this section or the arbitration under section 5 of this 2025 Act on the basis that
+45 the provider publishes or broadcasts, in whole or in part, in a language other than English.
+[5]
+
+A-Eng. SB 686
+1 SECTION 5. (1)(a) In an arbitration initiated pursuant to section 2 (1)(b) of this 2025 Act,
+2 the arbitrator shall determine the percentage of the covered platform’s advertising revenue
+3 to be remitted to participating digital journalism providers on an annual basis pursuant to
+4 this section.
+5 (b) Digital journalism providers shall jointly participate in a final offer arbitration pro-
+6 cess with a covered platform described under this section to determine a single percentage
+7 of the covered platform’s advertising revenue from which the distributions described under
+8 section 3 (4) of this 2025 Act will be allotted. Covered platforms may not participate jointly
+9 in a final offer arbitration process.
+10 (c) Within 30 days after a covered platform posts the list of digital journalism providers
+11 pursuant to section 4 (1) of this 2025 Act, by a majority vote, participating digital journalism
+12 providers shall establish rules and procedures to govern decision-making regarding the arbi-
+13 tration proposal or any settlement reached pursuant to subsection (3) of this section. Each
+14 digital journalism provider shall be entitled to one vote on any matter submitted to a vote
+15 of the members.
+16 (d) The covered platform or digital journalism providers may initiate a final offer arbi-
+17 tration with a qualified arbitrator for an arbitration panel to determine the percentage of the
+18 covered platform’s advertising revenue remitted to the participating digital journalism pro-
+19 viders.
+20 (2) Nothing in this section shall be interpreted as preventing a digital journalism provider
+21 from being individually represented in the joint arbitration process in subsection (1) of this
+22 section.
+23 (3) Prior to the commencement of the final offer arbitration, there shall be 60 days of
+24 mediation between the covered platforms and digital journalism providers to reach a settle-
+25 ment. If no agreement is reached, the final offer arbitration shall commence 10 days after
+26 the conclusion of the mediation period. If an agreement is reached through mediation, the
+27 arbitrator may approve the agreement, in which case the group will not proceed to arbi-
+28 tration.
+29 (4) The arbitration procedure authorized by this section shall be decided by a panel of
+30 three arbitrators affiliated with the qualified arbitrator under the rules of the arbitrator
+31 except to the extent they conflict with this section.
+32 (5) The covered platform and the digital journalism providers shall each pay one-half of
+33 the costs of administering the arbitration proceeding, including arbitrator compensation,
+34 expenses and administrative fees. The costs for the digital journalism providers shall be de-
+35 ducted from the amount awarded before the calculation in section 3 (4) of this 2025 Act.
+36 (6) During a final offer arbitration proceeding under this section, all of the following shall
+37 apply:
+38 (a)(A)(i) Digital journalism providers and the covered platform may demand the pro-
+39 duction of business records that are relevant to the single percentage of a covered platform’s
+40 advertising revenue to be awarded to participating digital journalism providers and that are
+41 nonprivileged, reasonably necessary and reasonably accessible without undue expense.
+42 (ii) A covered platform seeking the production of business records of a digital journalism
+43 provider that qualifies for a distribution pursuant to section 2 (1)(b) of this 2025 Act shall
+44 be limited to one request for documents and information, and the covered platform request-
+45 ing the information shall, within 10 days, reimburse the provider for the reasonable costs of
+[6]
+
+A-Eng. SB 686
+1 production, including reasonable attorney fees.
+2 (B) Documents and information described in subparagraph (A) of this paragraph shall be
+3 exchanged not later than 30 days after the date the demand is filed.
+4 (b) Digital journalism providers and the covered platform shall each submit a final offer
+5 proposal for the remuneration that the digital journalism providers should receive, on an
+6 annual basis, from the covered platform for access to the Internet websites or other digital
+7 services of the digital journalism providers for an Oregon audience based on the value that
+8 access provides to the platform. The final offer proposals shall include backup materials
+9 sufficient to permit the other party to replicate the proffered valuation.
+10 (c) A final offer proposal pursuant to this section may not address whether or how the
+11 covered platform or any digital journalism provider displays, ranks, distributes, suppresses,
+12 promotes, throttles, labels, filters or curates the content of the digital journalism providers
+13 or any other person.
+14 (7)(a) Not later than 60 days after the date arbitration proceedings begin pursuant to
+15 subsection (3) of this section, the arbitration panel shall determine which of the parties’ final
+16 offer proposals to accept pursuant to subsection (6)(b) of this section. The arbitration panel
+17 shall accept one of the two offers without modification.
+18 (b) In making a determination pursuant to paragraph (a) of this subsection, the arbi-
+19 tration panel shall:
+20 (A) Refrain from considering any value conferred upon any digital journalism provider
+21 by the covered platform for distributing or aggregating its content, other than monetary
+22 compensation agreed to by the digital journalism provider in a written commercial agree-
+23 ment with the platform, as an offset to the value created by that digital journalism provider,
+24 unless the covered platform does not automatically access and extract information from a
+25 digital journalism provider’s Internet website.
+26 (B) Consider past incremental revenue contributions as a guide to the future incremental
+27 revenue contribution by any digital journalism provider.
+28 (C) Consider the pricing, terms and conditions of any available, comparable commercial
+29 agreements between parties granting access to digital content, including pricing, terms and
+30 conditions relating to price, duration, territory and the value of data generated directly or
+31 indirectly by the content, accounting for any material disparities in negotiating power be-
+32 tween the parties to those commercial agreements.
+33 (D) If submitted with a final offer proposal, consider the digital journalism provider’s
+34 previous compliance with section 6 of this 2025 Act, if applicable.
+35 (E) Issue a standard binding arbitration award of the percentage of the covered
+36 platform’s advertising revenue remitted to participating digital journalism providers.
+37 (c) Within 15 days of accepting a final offer proposal, the arbitration panel shall issue an
+38 order setting forth the final amount that the covered platform shall pay. The order shall:
+39 (A) Set forth the amount of the final offer accepted by the arbitration panel.
+40 (B) Require the covered platform to pay the final offer amount on an annual basis.
+41 (C)(i) If applicable, authorize the covered platform to reduce the total payment by the
+42 total amount of all commercial agreements the covered platform has with any participating
+43 digital journalism provider that participated in the arbitration for the covered period.
+44 (ii) To receive an offset under this subparagraph, the covered platform shall provide to
+45 the arbitration panel copies of all of the commercial agreements for which it seeks an offset.
+[7]
+
+A-Eng. SB 686
+1 (iii) The covered platform may offset its annual payment for a payment made pursuant
+2 to a commercial agreement only by the amount actually paid under that agreement each
+3 year.
+4 (D) Include the date of the order.
+5 (d) Any party to the arbitration proceeding may elect to appeal the decision of the arbi-
+6 tration panel on the grounds of a procedural irregularity.
+7 (8) If the covered platform and digital journalism providers reach a settlement in lieu of
+8 arbitration, the settlement does not waive a digital journalism provider’s obligations under
+9 section 6 of this 2025 Act.
+10 (9) No less than one percent of each arbitration award shall be paid to digital journalism
+11 providers that would receive less than $25,000, to be distributed annually proportionally by
+12 the number of news journalists and, subject to section 6 (1)(b)(B) of this 2025 Act, freelancers
+13 who, in the previous calendar year, were employed by each digital journalism provider for the
+14 primary purpose of producing content for an Oregon audience among those digital journalism
+15 providers, in addition to the amount those providers would receive under subsection (7)(a)
+16 of this section.
+17 (10)(a) Any party to the proceeding may elect to reinitiate the arbitration process on a
+18 date no fewer than 24 months from the date of the arbitration order.
+19 (b) The order shall remain in effect until the issuance of a superseding order.
+20 SECTION 6. (1)(a) Except as provided in paragraph (b) of this subsection, a digital
+21 journalism provider shall spend at least 70 percent of funds received under sections 1 to 7
+22 of this 2025 Act on news journalists and support staff employed by the digital journalism
+23 provider.
+24 (b)(A) A digital journalism provider with five or fewer employees shall spend at least 50
+25 percent of funds received pursuant to sections 1 to 7 of this 2025 Act on news journalists and
+26 support staff employed by the digital journalism provider.
+27 (B) For the purpose of calculating an allocation from a covered platform pursuant to
+28 section 2 (1)(a) and (2) of this 2025 Act and section 3 (4) of this 2025 Act, or for establishing
+29 a digital journalism provider’s minimum allocation to news journalists and support staff
+30 pursuant to this section, a digital journalism provider with five or fewer employees may elect
+31 to count dollars spent on the equivalent functions performed by news journalists as follows:
+32 (i) The digital journalism provider shall employ at least one news journalist for the pri-
+33 mary purpose of producing content for an Oregon audience.
+34 (ii) A digital journalism provider may elect to count each $40,000 spent by the provider
+35 in the previous calendar year to compensate freelancers performing the functions described
+36 in section 1 (8)(b) of this 2025 Act as employing the equivalent of one news journalist, up to
+37 a maximum of $160,000 or the equivalent of four news journalists, with those amounts ad-
+38 justed annually for inflation since 2025 based on the Consumer Price Index for All Urban
+39 Consumers, West Region (All Items), as published by the Bureau of Labor Statistics of the
+40 United States Department of Labor. In no instance may the total number of news journalists
+41 and freelancers claimed pursuant to this subparagraph exceed the number of natural persons
+42 compensated by the digital journalism provider.
+43 (2) No later than 30 days after the end of an arbitration proceeding described in section
+44 5 of this 2025 Act, reaching a settlement in lieu of an arbitration proceeding or receiving a
+45 payment pursuant to section 2 (1)(a) and (2) of this 2025 Act, the digital journalism provider
+[8]
+
+A-Eng. SB 686
+1 shall provide notification in writing of its plan to comply with subsection (1) of this section
+2 to the news journalists and support staff employed by the digital journalism provider and any
+3 representatives of those news journalists or support staff.
+4 (3) The digital journalism provider’s plan to comply with subsection (1) of this section
+5 shall include a good faith estimate of the number of news journalists and support staff, re-
+6 spectively, if any, expected to be hired, details regarding proposed compensation adjustments,
+7 if any, and a disclosure if either hiring or compensation adjustments are not expected.
+8 SECTION 7. (1) No later than one year after the end of an arbitration proceeding de-
+9 scribed in section 5 of this 2025 Act, reaching a settlement in lieu of an arbitration pro-
+10 ceeding or receiving a payment pursuant to section 2 (1)(a) and (2) of this 2025 Act, and each
+11 year thereafter, a digital journalism provider shall compile a report that includes the fol-
+12 lowing:
+13 (a) An attestation as to whether the digital journalism provider has complied with section
+14 6 (1) of this 2025 Act;
+15 (b) The text of the digital journalism provider’s plan to comply with section 6 (1) of this
+16 2025 Act;
+17 (c) The total number of payments received from covered platforms under sections 1 to 7
+18 of this 2025 Act;
+19 (d) The name of each covered platform paying the digital journalism provider a payment
+20 under sections 1 to 7 of this 2025 Act and a description of how the digital journalism provider
+21 spent the payment, including any amount of payments under sections 1 to 7 of this 2025 Act
+22 remaining unspent; and
+23 (e) The total number of news journalists and support staff, respectively, employed by the
+24 digital journalism provider, including the number of news journalists and support staff hired
+25 or terminated, respectively, during the previous year.
+26 (2) No later than one year after the end of an arbitration proceeding described in section
+27 5 of this 2025 Act, reaching a settlement in lieu of an arbitration proceeding or receiving a
+28 payment pursuant to section 2 (1)(a) and (2) of this 2025 Act, and each year thereafter, the
+29 digital journalism provider shall publish a copy of the report described in subsection (1) of
+30 this section online in a text-searchable format and provide a copy to the news journalists and
+31 support staff employed by the digital journalism provider, to any representatives of those
+32 news journalists or support staff and to the covered platforms making payments under
+33 sections 1 to 7 of this 2025 Act to the digital journalism provider.
+34 (3) If a digital journalism provider fails to comply with this section, a covered platform
+35 may withhold payments under sections 1 to 7 of this 2025 Act until the digital journalism
+36 provider has provided a copy of the report to the covered platform and has published a copy
+37 of the report online pursuant to subsection (2) of this section.
+38 SECTION 8. (1) Nothing in sections 1 to 7 of this 2025 Act shall be construed as amending
+39 or repealing the ability of a digital journalism provider or a covered platform to avail itself
+40 of an existing remedy at law.
+41 (2) A digital journalism provider may seek and obtain injunctive relief to compel compli-
+42 ance with sections 1 to 7 of this 2025 Act, and court costs and reasonable attorney fees shall
+43 be awarded to a prevailing provider.
+44 SECTION 9. Sections 1 to 7 of this 2025 Act do not:
+45 (1) Modify, impair, expand or in any way alter rights pertaining to Title 17 of the United
+[9]
+
+A-Eng. SB 686
+1 States Code or the Lanham Act (15 U.S.C. 1051 et seq.); or
+2 (2) Abridge or impair rights otherwise reserved by news journalists, support staff or their
+3 representatives according to applicable law or existing collective bargaining agreements.
+4 SECTION 10. (1)(a) There is established as a nonprofit corporation the Oregon Civic In-
+5 formation Consortium. The purpose of the consortium is to support Oregon news content
+6 providers, journalism, news, public information projects and public interest initiatives that
+7 address Oregonians’ civic information needs by providing grants from proceeds generated
+8 pursuant to section 2 of this 2025 Act.
+9 (b) The University of Oregon shall house and provide back-office support to the consor-
+10 tium. The consortium shall be a collaborative effort among Oregon journalistic publications,
+11 news outlets, member universities and nonprofit and community organizations related to the
+12 purpose of sections 1 to 7 of this 2025 Act.
+13 (2) The consortium shall have a board of directors. The board shall set strategic priorities
+14 and metrics to guide the consortium’s grant programs and other initiatives. The board shall
+15 consist of 13 members appointed by the Governor and subject to confirmation by the Senate
+16 in the manner prescribed in ORS 171.562 and 171.565, as follows:
+17 (a) Five members employed in the news media industry or Oregon journalistic publica-
+18 tions;
+19 (b) Three members representing nonprofit or community organizations;
+20 (c) One member representing a labor union for working journalists;
+21 (d) One member from a society of professional journalism;
+22 (e) One member representing the digital technology sector;
+23 (f) One member representing the University of Oregon; and
+24 (g) One member representing another public university in this state.
+25 (3) The term of office of each member described in subsection (2) of this section is four
+26 years. Before the expiration of the term of a member, the Governor shall appoint a successor
+27 whose term begins on January 1 of the following year. A member may be reappointed. If
+28 there is a vacancy for any cause, the Governor shall make an appointment to become im-
+29 mediately effective for the unexpired term.
+30 (4) The board shall select one of its members as chairperson and another as vice chair-
+31 person for such terms and with such duties and powers as the board considers necessary for
+32 performance of the functions of those offices.
+33 (5) A majority of members of the board constitutes a quorum for the transaction of
+34 business.
+35 (6) The board shall meet at times and places specified by the chairperson or by a majority
+36 of the members of the board.
+37 (7) The board shall hold public hearings annually in different geographical regions of this
+38 state. The public hearings shall provide a forum for the board to report on how the public
+39 funds that the consortium receives are spent and to gather public input on what the
+40 consortium’s mission should be and whether the consortium is meeting its mission. Public
+41 input shall be used to assess whether the consortium’s grant-making metrics or process for
+42 issuing grants needs to be changed.
+43 (8) Members of the board are not entitled to compensation, but may be reimbursed for
+44 actual and necessary travel and other expenses incurred by them in the performance of their
+45 official duties in the manner and amounts provided for in ORS 292.495. Claims for expenses
+[10]
+
+A-Eng. SB 686
+1 shall be paid out of such funds as may be available to the board.
+2 (9) On or before September 1 of each year, the board shall submit a report on the activ-
+3 ities of the consortium in the manner provided by ORS 192.245, and may include recommen-
+4 dations for legislation, regulations or policies, to the Governor and the interim committees
+5 of the Legislative Assembly related to higher education. The report must include, at a mini-
+6 mum:
+7 (a) A list of all grant applicants and approved grant applicants;
+8 (b) The grant amounts of approved grant applicants;
+9 (c) The amount of matching funds and types of in-kind contributions provided to ap-
+10 proved grant applicants; and
+11 (d) A status report on the activities funded by an approved grant applicant.
+12 SECTION 11. (1) The Oregon Civic Information Consortium board of directors described
+13 under section 10 of this 2025 Act shall appoint and employ an executive director and fix the
+14 executive director’s compensation and conditions of employment. The executive director
+15 shall be the chief executive, administrative and operational officer of the consortium and
+16 shall direct and supervise the administrative affairs and the general management of the
+17 consortium. The executive director shall oversee the consortium’s day-to-day operations,
+18 which includes working with the board to meet the consortium’s goals and grant-making
+19 requirements, hiring and managing program officers and administrative staff pursuant to
+20 subsection (2) of this section, acting as spokesperson for the consortium’s work and raising
+21 funds from external sources. The executive director shall attend all meetings of the board.
+22 (2)(a) The executive director shall employ one or more program officers who are experi-
+23 enced practitioners with a strong understanding of the local journalism field, community-
+24 based organizations, and fiscal and grants management. The executive director shall strive
+25 to appoint program officers that represent this state’s racial, ethnic, gender and geographic
+26 diversity within any limits allowed under law. The program officers shall manage the grant-
+27 making process, in accordance with the consortium’s goals. The grant-making process shall
+28 include soliciting, recommending and processing grant proposals, working with grantees to
+29 ensure work on grant project ideas and directing public engagement and evaluation efforts.
+30 (b) The executive director shall employ administrative staff to provide operational sup-
+31 port for the consortium, including office management, support for the executive director and
+32 program officers, coordination among member universities, payment to grantees, human
+33 resources and logistics.
+34 SECTION 12. (1) The Oregon Civic Information Consortium established under section 10
+35 of this 2025 Act shall establish criteria for making grants. The consortium shall make avail-
+36 able on the consortium’s website the grant-making criteria and other relevant documents.
+37 (2) The consortium shall provide grants for projects that achieve the following goals:
+38 (a) Serve the public interest, improve civic information and increase availability of local
+39 news content in this state.
+40 (b) Enhance the quality and availability of timely, reliable local news supporting local
+41 reporting and investigative journalism, with attention to underserved areas and meeting the
+42 information needs of low-income and racial and ethnic communities, through culturally spe-
+43 cific and multilingual content and other means.
+44 (c) Develop stronger journalism networks through shared practices and partnerships,
+45 support training of journalism students and working professionals and support job creation
+[11]
+
+A-Eng. SB 686
+1 and career advancement opportunities related to local journalism.
+2 (d) Other related goals to be determined by the consortium’s board of directors.
+3 (3) A grant issued by the consortium shall be in the form of a grant agreement. A grant
+4 agreement shall include a provision establishing a set of metrics for assessing the goals
+5 contained in the agreement to ensure evaluation of a grantee project on how well those goals
+6 are being met and any other relevant accountability measures. The set of metrics shall be
+7 established by the consortium’s board of directors in coordination with the consortium’s
+8 executive director and program officers. The agreement shall include the expectations stated
+9 between the consortium and the grantee, which shall include, but not be limited to, a state-
+10 ment that:
+11 (a) The grantee shall be independent from the influence of the state, a member university
+12 and any other grantor or contributor of funds or outside source; and
+13 (b) Any grantor or other contributor of funds to the grantee shall acknowledge in writing
+14 the grantor’s or contributor’s understanding that the grant or donation does not entitle the
+15 grantor or contributor to dictate or influence the content of any work the grantee produces
+16 or may produce.
+17
+[12]

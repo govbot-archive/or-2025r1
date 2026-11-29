@@ -1,0 +1,619 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 2238
+Sponsored by Representative NOSSE (Presession filed.)
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: The Act makes changes to Oregon’s CCO model. (Flesch Readability Score: 71.8).
+Extends the term of a contract entered into between the Oregon Health Authority and a coor-
+dinated care organization to 10 years and allows the authority to reevaluate a contract after the
+initial five years. Imposes new restrictions on the authority’s ability to amend coordinated care or-
+ganization contracts. Requires that certain conditions be met before a new or existing coordinated
+care organization may serve an area that is already served by one or more coordinated care or-
+ganizations. Directs the authority to study barriers to a coordinated care organization’s ability to
+operate within a global budget. Directs the authority to establish a minimum medical loss ratio for
+coordinated care organizations. Applies health outcome and quality measure requirements to fee-
+for-service medical assistance providers.
+Declares an emergency, effective on passage.
+1 A BILL FOR AN ACT
+2 Relating to coordinated care organizations; creating new provisions; amending ORS 413.011, 413.017,
+3 413.022, 414.590, 414.609, 414.611 and 414.769; and declaring an emergency.
+4 Whereas Oregonians will benefit from the stability associated with longer base contracts for
+5 coordinated care organizations that are changed less frequently; and
+6 Whereas stakeholders in the coordinated care organization model value existing local relation-
+7 ships and wish to build upon them; now, therefore,
+8 Be It Enacted by the People of the State of Oregon:
+9
+10 COORDINATED CARE ORGANIZATION CONTRACTS
+11
+12 SECTION 1. ORS 414.590 is amended to read:
+13 414.590. (1) As used in this section:
+14 (a) “Benefit period” means a period of time, shorter than the [five-year] 10-year contract term,
+15 for which specific terms and conditions in a contract between a coordinated care organization and
+16 the Oregon Health Authority are in effect.
+17 (b) “Good standing” means the status of a coordinated care organization if:
+18 (A) The coordinated care organization has met the minimum financial requirements un-
+19 der ORS 414.572 (1)(b);
+20 (B) The coordinated care organization has not materially breached its contract with the
+21 authority under this section; and
+22 (C) The authority has not determined that the health or welfare of the members of the
+23 coordinated care organization is in jeopardy.
+24 [(b)] (c) “Renew” means [an agreement by a coordinated care organization to amend the terms or
+25 conditions of an existing contract for the next benefit period] an agreement between a coordinated
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 1538
+
+HB 2238
+1 care organization and the authority to enter into a contract for a new 10-year term.
+2 (2) A contract entered into between the authority and a coordinated care organization under
+3 ORS 414.572 (1):
+4 (a) Shall be for a term of [five] 10 years;
+5 (b) Except as provided in subsection [(4)] (5) of this section, may not be amended more than once
+6 in each 12-month period; and
+7 (c) May be terminated or not renewed by the authority [if a coordinated care organization fails
+8 to meet outcome and quality measures specified in the contract or is otherwise in breach of the
+9 contract.]:
+10 (A) If the authority determines that the health or welfare of the members of the coor-
+11 dinated care organization is in jeopardy;
+12 (B) If, within the current term of the contract and for reasons within the control of the
+13 coordinated care organization, the coordinated care organization:
+14 (i) Fails to meet outcome and quality measures specified in the contract;
+15 (ii) Fails to meet the minimum financial requirements under ORS 414.572 (1)(b); or
+16 (iii) Is in material breach of the contract; or
+17 (C) As provided in subsection (4) of this section.
+18 [(3) This section does not prohibit the authority from allowing a coordinated care organization a
+19 reasonable amount of time in which to cure any failure to meet outcome and quality measures specified
+20 in the contract prior to the termination of the contract.]
+21 (3)(a) No later than 15 months before the expiration of a contract entered into between
+22 the authority and a coordinated care organization, the authority and the coordinated care
+23 organization shall provide notice, in the form and manner prescribed by the authority, of the
+24 intent of the authority or the coordinated care organization to renew or not renew the con-
+25 tract.
+26 (b) If the authority provides notice of intent not to renew a contract under this sub-
+27 section, the authority shall provide:
+28 (A) Written notice, at least six months before the expiration of the contract term, of the
+29 reasons for the decision;
+30 (B) A reasonable amount of time for the coordinated care organization to cure any fail-
+31 ure to meet outcome and quality measures specified in the contract; and
+32 (C) An opportunity for a contested case hearing under ORS chapter 183.
+33 (4)(a) After the initial five years of a contract term, the authority may reevaluate a
+34 contract entered into between the authority and a coordinated care organization if the co-
+35 ordinated care organization is not in good standing.
+36 (b) As part of a reevaluation under this subsection, the authority shall develop a cor-
+37 rective action plan that provides the coordinated care organization at least six months to
+38 cure the reason that the coordinated care organization is not in good standing;
+39 (c) If a coordinated care organization fails to cure the reason that the coordinated care
+40 organization is not in good standing, the authority may:
+41 (A) Modify the coordinated care organization’s service area if another coordinated care
+42 organization has requested entry into the service area and a service area entry assessment
+43 has been conducted in accordance with section 3 of this 2025 Act; or
+44 (B) Terminate the contract between the authority and the coordinated care organization
+45 and provide the coordinated care organization written notice of the reasons for the termi-
+[2]
+
+HB 2238
+1 nation.
+2 [(4)] (5) A contract entered into between the authority and a coordinated care organization may
+3 be amended:
+4 (a) More than once in each 12-month period if:
+5 (A) The authority and the coordinated care organization mutually agree to amend the contract;
+6 or
+7 (B) Amendments are necessitated by changes in federal or state law.
+8 (b) Once within the first eight months of the effective date of the contract if needed to adjust
+9 the global budget of a coordinated care organization, retroactive to the beginning of the calendar
+10 year, to take into account changes in the membership of the coordinated care organization or the
+11 health status of the coordinated care organization’s members.
+12 [(5) Except as provided in subsection (8) of this section, the authority must give a coordinated care
+13 organization at least 60 days’ advance notice of any amendments the authority proposes to existing
+14 contracts between the authority and the coordinated care organization.]
+15 (6) The process for amending contracts under this section must be transparent and must
+16 include:
+17 (a) An analysis of the impact of the amendments on the Oregon Integrated and Coordi-
+18 nated Health Care Delivery System established by ORS 414.570;
+19 (b) Except as provided in subsection (10) of this section, 45 days’ notice to a coordinated
+20 care organization and the opportunity for the coordinated care organization to comment on
+21 the proposed changes; and
+22 (c) The date on which the proposed changes are scheduled to take effect.
+23 (7) The authority shall issue the final draft of any guidance on a proposed change to the
+24 terms and conditions of a contract entered into between the authority and a coordinated care
+25 organization no less than 60 days before the date on which the proposed change takes effect.
+26 [(6)] (8) Except as provided in subsection [(4)(b)] (5)(b) of this section, an amendment to a con-
+27 tract may apply retroactively only if:
+28 (a) The amendment does not result in a claim by the authority for the recovery of amounts paid
+29 by the authority to the coordinated care organization prior to the date of the amendment; or
+30 (b) The Centers for Medicare and Medicaid Services notifies the authority, in writing, that the
+31 amendment is a condition for approval of the contract by the Centers for Medicare and Medicaid
+32 Services.
+33 [(7)] (9) If an amendment to a contract under subsection [(6)(b)] (8)(b) of this section or other
+34 circumstances arise that result in a claim by the authority for the recovery of amounts previously
+35 paid to a coordinated care organization by the authority, the authority shall ensure that the recov-
+36 ery does not have a material adverse effect on the coordinated care organization’s ability to main-
+37 tain the required minimum amounts of risk-based capital.
+38 [(8)] (10) No later than 134 days prior to the end of a benefit period, the authority shall provide
+39 to each coordinated care organization notice of the proposed changes to the terms and conditions
+40 of a contract, as will be submitted to the Centers for Medicare and Medicaid Services for approval,
+41 for the next benefit period.
+42 [(9)] (11) A coordinated care organization must notify the authority of the coordinated care
+43 organization’s refusal to [renew] amend a contract with the authority to include the changes
+44 proposed under subsection (10) of this section no later than 14 days after the authority provides
+45 the notice described in subsection [(8)] (10) of this section. Except as provided in subsections [(10)]
+[3]
+
+HB 2238
+1 (12) and [(11)] (13) of this section, a refusal to [renew] amend terminates the contract at the end
+2 of the benefit period.
+3 [(10)] (12) The authority may require a contract to remain in force into the next benefit period
+4 and be amended as proposed by the authority until 90 days after the coordinated care organization
+5 has, in accordance with criteria prescribed by the authority:
+6 (a) Notified each of its members and contracted providers of the termination of the contract;
+7 (b) Provided to the authority a plan to transition its members to another coordinated care or-
+8 ganization; and
+9 (c) Provided to the authority a plan for closing out its coordinated care organization business.
+10 [(11)] (13) The authority may waive compliance with the deadlines in subsections [(9)] (11) and
+11 [(10)] (12) of this section if the Director of the Oregon Health Authority finds that the waiver of the
+12 deadlines is consistent with the effective and efficient administration of the medical assistance pro-
+13 gram and the protection of medical assistance recipients.
+14
+15 SERVICE AREA CHANGE
+16
+17 SECTION 2. Section 3 of this 2025 Act is added to and made a part of ORS chapter 414.
+18 SECTION 3. (1) After the initial five years of a contract entered into between the Oregon
+19 Health Authority and a coordinated care organization, the coordinated care organization may
+20 request permission from the authority to expand into a new service area that is already
+21 served by one or more coordinated care organizations. The authority shall approve the re-
+22 quest if the authority determines that:
+23 (a) The coordinated care organizations serving the area have failed to meet quality
+24 measures relating to access to care for at least five of the last 20 quarters;
+25 (b) The coordinated care organizations serving the area have failed to meet the network
+26 adequacy standards prescribed by ORS 414.609; or
+27 (c) The authority determines that adding another coordinated care organization to an
+28 existing service area is in the best interest of the service area’s members and issues a
+29 written report explaining the reasons for the determination.
+30 (2) If one of the conditions under subsection (1) of this section is met, the authority shall
+31 conduct a service area entry assessment to determine whether to allow a new or existing
+32 coordinated care organization to begin serving the area. The service area entry assessment
+33 must:
+34 (a) Be a public process;
+35 (b) Be initiated at least 280 days before a new or existing coordinated care organization
+36 is allowed to begin serving an area that is already served by one or more coordinated care
+37 organizations; and
+38 (c) Include input from the coordinated care organizations serving the area and their
+39 community advisory councils.
+40 (3) In conducting a service area entry assessment under this section, the authority shall
+41 consider whether:
+42 (a) The service area includes more than 50,000 members;
+43 (b) The coordinated care organizations serving the area are in good standing, as defined
+44 in ORS 414.590; and
+45 (c) Members in the service area are likely to work or receive care in an adjoining region.
+[4]
+
+HB 2238
+1 (4) The authority shall collect from coordinated care organizations that request entry
+2 into a service area a fee for conducting a service area entry assessment in an amount rea-
+3 sonably calculated to cover the costs to the authority of administering the assessment.
+4 SECTION 4. ORS 414.609, as amended by section 10, chapter 70, Oregon Laws 2024, is amended
+5 to read:
+6 414.609. [(1)] A coordinated care organization that contracts with the Oregon Health Authority
+7 must maintain a network of providers, including but not limited to addiction treatment providers,
+8 sufficient in numbers and areas of practice and geographically distributed in a manner to ensure
+9 that the health services provided under the contract are reasonably accessible to members.
+10 [(2) A member may transfer from one organization to another organization no more than once
+11 during each enrollment period.]
+12
+13 GLOBAL BUDGETS
+14
+15 SECTION 5. The Oregon Health Authority shall study the barriers to the ability of a co-
+16 ordinated care organization, as defined in ORS 414.025, to operate within a global budget, as
+17 defined in ORS 414.025. The authority shall submit a report in the manner provided by ORS
+18 192.245, and may include recommendations for legislation to address the barriers, to the in-
+19 terim committees of the Legislative Assembly related to health no later than December 15,
+20 2026.
+21 SECTION 6. Section 5 of this 2025 Act is repealed on January 2, 2027.
+22
+23 MINIMUM MEDICAL LOSS RATIO
+24
+25 SECTION 7. Section 8 of this 2025 Act is added to and made a part of ORS chapter 414.
+26 SECTION 8. (1) As used in this section, “medical loss ratio” means total incurred medical
+27 costs, divided by total medical-related revenues.
+28 (2) The Oregon Health Authority shall establish a minimum medical loss ratio for coor-
+29 dinated care organizations that is consistent with the federally established minimum medical
+30 loss ratio under 42 C.F.R. 438.8.
+31
+32 FEE-FOR-SERVICE PROVIDER METRICS
+33
+34 SECTION 9. ORS 413.011 is amended to read:
+35 413.011. (1) The duties of the Oregon Health Policy Board are to:
+36 (a) Be the policy-making and oversight body for the Oregon Health Authority established in ORS
+37 413.032 and all of the authority’s departmental divisions.
+38 (b) Develop and submit a plan to the Legislative Assembly to provide and fund access to af-
+39 fordable, quality health care for all Oregonians.
+40 (c) Develop a program to provide health insurance premium assistance to all low and moderate
+41 income individuals who are legal residents of Oregon.
+42 (d) Publish health outcome and quality measure data collected by the Oregon Health Authority
+43 at aggregate levels that do not disclose information otherwise protected by law. The information
+44 published must report, for each coordinated care organization, all fee-for-service medical assist-
+45 ance providers and each health benefit plan sold through the health insurance exchange or offered
+[5]
+
+HB 2238
+1 by the Oregon Educators Benefit Board or the Public Employees’ Benefit Board:
+2 (A) Quality measures;
+3 (B) Costs;
+4 (C) Health outcomes; and
+5 (D) Other information that is necessary for members of the public to evaluate the value of health
+6 services delivered by each coordinated care organization, fee-for-service medical assistance pro-
+7 vider and [by each] health benefit plan.
+8 (e) Establish evidence-based clinical standards and practice guidelines that may be used by
+9 providers.
+10 (f) Approve and monitor community-centered health initiatives described in ORS 413.032 (1)(h)
+11 that are consistent with public health goals, strategies, programs and performance standards
+12 adopted by the Oregon Health Policy Board to improve the health of all Oregonians, and to regu-
+13 larly report to the Legislative Assembly on the accomplishments and needed changes to the initi-
+14 atives.
+15 (g) Establish cost containment mechanisms to reduce health care costs.
+16 (h) Ensure that Oregon’s health care workforce is sufficient in numbers and training to meet the
+17 demand that will be created by the expansion in health coverage, health care system transforma-
+18 tions, an increasingly diverse population and an aging workforce.
+19 (i) Work with the Oregon congressional delegation to advance the adoption of changes in federal
+20 law or policy to promote Oregon’s comprehensive health reform plan.
+21 (j) Establish a health benefit package in accordance with ORS 741.340 to be used as the baseline
+22 for all health benefit plans offered through the health insurance exchange.
+23 (k) Investigate and report annually to the Legislative Assembly on the feasibility and advis-
+24 ability of future changes to the health insurance market in Oregon, including but not limited to the
+25 following:
+26 (A) A requirement for every resident to have health insurance coverage.
+27 (B) A payroll tax as a means to encourage employers to continue providing health insurance to
+28 their employees.
+29 (L) Meet cost-containment goals by structuring reimbursement rates to reward comprehensive
+30 management of diseases, quality outcomes and the efficient use of resources by promoting cost-
+31 effective procedures, services and programs including, without limitation, preventive health, dental
+32 and primary care services, web-based office visits, telephone consultations and telemedicine consul-
+33 tations.
+34 (m) Oversee the expenditure of moneys from the Health Care Provider Incentive Fund to support
+35 grants to primary care providers and rural health practitioners, to increase the number of primary
+36 care educators and to support efforts to create and develop career ladder opportunities.
+37 (n) Work with the Public Health Benefit Purchasers Committee, administrators of the medical
+38 assistance program and the Department of Corrections to identify uniform contracting standards for
+39 health benefit plans that achieve maximum quality and cost outcomes and align the contracting
+40 standards for all state programs to the greatest extent practicable.
+41 (o) Work with the Health Information Technology Oversight Council to foster health information
+42 technology systems and practices that promote the Oregon Integrated and Coordinated Health Care
+43 Delivery System established by ORS 414.570 and align health information technology systems and
+44 practices across this state.
+45 (2) The Oregon Health Policy Board is authorized to:
+[6]
+
+HB 2238
+1 (a) Subject to the approval of the Governor, organize and reorganize the authority as the board
+2 considers necessary to properly conduct the work of the authority.
+3 (b) Submit directly to the Legislative Counsel, no later than October 1 of each even-numbered
+4 year, requests for measures necessary to provide statutory authorization to carry out any of the
+5 board’s duties or to implement any of the board’s recommendations. The measures may be filed prior
+6 to the beginning of the legislative session in accordance with the rules of the House of Represen-
+7 tatives and the Senate.
+8 (3) If the board or the authority is unable to perform, in whole or in part, any of the duties
+9 described in ORS 413.006 to 413.042 and 741.340 without federal approval, the authority is authorized
+10 to request, in accordance with ORS 413.072, waivers or other approval necessary to perform those
+11 duties. The authority shall implement any portions of those duties not requiring legislative authority
+12 or federal approval, to the extent practicable.
+13 (4) The enumeration of duties, functions and powers in this section is not intended to be exclu-
+14 sive nor to limit the duties, functions and powers imposed on the board by ORS 413.006 to 413.042
+15 and 741.340 and by other statutes.
+16 (5) The board shall consult with the Department of Consumer and Business Services in com-
+17 pleting the tasks set forth in subsection (1)(j) and (k)(A) of this section.
+18 SECTION 10. ORS 413.017 is amended to read:
+19 413.017. (1) The Oregon Health Policy Board shall establish the committees described in sub-
+20 sections (2) to (5) of this section.
+21 (2)(a) The Public Health Benefit Purchasers Committee shall include individuals who purchase
+22 health care for the following:
+23 (A) The Public Employees’ Benefit Board.
+24 (B) The Oregon Educators Benefit Board.
+25 (C) Trustees of the Public Employees Retirement System.
+26 (D) A city government.
+27 (E) A county government.
+28 (F) A special district.
+29 (G) Any private nonprofit organization that receives the majority of its funding from the state
+30 and requests to participate on the committee.
+31 (b) The Public Health Benefit Purchasers Committee shall:
+32 (A) Identify and make specific recommendations to achieve uniformity across all public health
+33 benefit plan designs based on the best available clinical evidence, recognized best practices for
+34 health promotion and disease management, demonstrated cost-effectiveness and shared demographics
+35 among the enrollees within the pools covered by the benefit plans.
+36 (B) Develop an action plan for ongoing collaboration to implement the benefit design alignment
+37 described in subparagraph (A) of this paragraph and shall leverage purchasing to achieve benefit
+38 uniformity if practicable.
+39 (C) Continuously review and report to the Oregon Health Policy Board on the committee’s
+40 progress in aligning benefits while minimizing the cost shift to individual purchasers of insurance
+41 without shifting costs to the private sector or the health insurance exchange.
+42 (c) The Oregon Health Policy Board shall work with the Public Health Benefit Purchasers
+43 Committee to identify uniform provisions for state and local public contracts for health benefit plans
+44 that achieve maximum quality and cost outcomes. The board shall collaborate with the committee
+45 to develop steps to implement joint contract provisions. The committee shall identify a schedule for
+[7]
+
+HB 2238
+1 the implementation of contract changes. The process for implementation of joint contract provisions
+2 must include a review process to protect against unintended cost shifts to enrollees or agencies.
+3 (3)(a) The Health Care Workforce Committee shall include individuals who have the collective
+4 expertise, knowledge and experience in a broad range of health professions, health care education
+5 and health care workforce development initiatives.
+6 (b) The Health Care Workforce Committee shall coordinate efforts to recruit and educate health
+7 care professionals and retain a quality workforce to meet the demand that will be created by the
+8 expansion in health care coverage, system transformations and an increasingly diverse population.
+9 (c) The Health Care Workforce Committee shall conduct an inventory of all grants and other
+10 state resources available for addressing the need to expand the health care workforce to meet the
+11 needs of Oregonians for health care.
+12 (4)(a) The Health Plan Quality Metrics Committee shall include the following members appointed
+13 by the Oregon Health Policy Board:
+14 (A) An individual representing the Oregon Health Authority;
+15 (B) An individual representing the Oregon Educators Benefit Board;
+16 (C) An individual representing the Public Employees’ Benefit Board;
+17 (D) An individual representing the Department of Consumer and Business Services;
+18 (E) Two health care providers;
+19 (F) One individual representing hospitals;
+20 (G) One individual representing insurers, large employers or multiple employer welfare ar-
+21 rangements;
+22 (H) Two individuals representing health care consumers;
+23 (I) Two individuals representing coordinated care organizations;
+24 (J) One individual with expertise in health care research;
+25 (K) One individual with expertise in health care quality measures; and
+26 (L) One individual with expertise in mental health and addiction services.
+27 (b) The committee shall work collaboratively with the Oregon Educators Benefit Board, the
+28 Public Employees’ Benefit Board, the authority and the department to adopt health outcome and
+29 quality measures that are focused on specific goals and provide value to the state, employers,
+30 insurers, health care providers and consumers. The committee shall be the single body to align
+31 health outcome and quality measures used in this state with the requirements of health care data
+32 reporting to ensure that the measures and requirements are coordinated, evidence-based and focused
+33 on a long term statewide vision.
+34 (c) The committee shall use a public process that includes an opportunity for public comment
+35 to identify health outcome and quality measures. The health outcome and quality measures identified
+36 by the committee, as updated by the authority under paragraph (g) of this subsection, may be applied
+37 to services provided by coordinated care organizations or fee-for-service medical assistance
+38 providers or paid for by health benefit plans sold through the health insurance exchange or offered
+39 by the Oregon Educators Benefit Board or the Public Employees’ Benefit Board. The authority, the
+40 department, the Oregon Educators Benefit Board and the Public Employees’ Benefit Board are not
+41 required to adopt all of the health outcome and quality measures identified by the committee but
+42 may not adopt any health outcome and quality measures that are different from the measures iden-
+43 tified by the committee. The measures must take into account the health outcome and quality
+44 measures selected by the metrics and scoring subcommittee created in ORS 413.022 and the differ-
+45 ences in the populations served by coordinated care organizations and fee-for-service medical
+[8]
+
+HB 2238
+1 assistance providers [and] versus by commercial insurers.
+2 (d) In identifying health outcome and quality measures, the committee shall prioritize measures
+3 that:
+4 (A) Utilize existing state and national health outcome and quality measures, including measures
+5 adopted by the Centers for Medicare and Medicaid Services, that have been adopted or endorsed
+6 by other state or national organizations and have a relevant state or national benchmark;
+7 (B) Given the context in which each measure is applied, are not prone to random variations
+8 based on the size of the denominator;
+9 (C) Utilize existing data systems, to the extent practicable, for reporting the measures to mini-
+10 mize redundant reporting and undue burden on the state, health benefit plans and health care pro-
+11 viders;
+12 (D) Can be meaningfully adopted for a minimum of three years;
+13 (E) Use a common format in the collection of the data and facilitate the public reporting of the
+14 data; and
+15 (F) Can be reported in a timely manner and without significant delay so that the most current
+16 and actionable data is available.
+17 (e) The committee shall evaluate on a regular and ongoing basis the health outcome and quality
+18 measures identified under this section.
+19 (f) The committee may convene subcommittees to focus on gaining expertise in particular areas
+20 such as data collection, health care research and mental health and substance use disorders in order
+21 to aid the committee in the development of health outcome and quality measures. A subcommittee
+22 may include stakeholders and staff from the authority, the Department of Human Services, the De-
+23 partment of Consumer and Business Services, the Early Learning Council or any other agency staff
+24 with the appropriate expertise in the issues addressed by the subcommittee.
+25 (g) The authority shall update annually, if necessary, the health outcome and quality measures
+26 identified by the committee to utilize the latest sets of core quality measures published by the
+27 Centers for Medicare and Medicaid Services in accordance with 42 U.S.C. 1320b-9a and 1320b-9b.
+28 (h) This subsection does not prevent the authority, the Department of Consumer and Business
+29 Services, commercial insurers, the Public Employees’ Benefit Board or the Oregon Educators Benefit
+30 Board from establishing programs that provide financial incentives to providers for meeting specific
+31 health outcome and quality measures adopted by the committee.
+32 (5)(a) The Behavioral Health Committee shall include the following members appointed by the
+33 Director of the Oregon Health Authority:
+34 (A) The chairperson of the Health Plan Quality Metrics Committee;
+35 (B) The chairperson of the committee appointed by the board to address health equity, if any;
+36 (C) A behavioral health director for a coordinated care organization;
+37 (D) A representative of a community mental health program;
+38 (E) An individual with expertise in data analysis;
+39 (F) A member of the Consumer Advisory Council, established under ORS 430.073, that represents
+40 adults with mental illness;
+41 (G) A representative of the System of Care Advisory Council established in ORS 418.978;
+42 (H) A member of the Oversight and Accountability Council, described in ORS 430.389, who re-
+43 presents adults with addictions or co-occurring conditions;
+44 (I) One member representing a system of care, as defined in ORS 418.976;
+45 (J) One consumer representative;
+[9]
+
+HB 2238
+1 (K) One representative of a tribal government;
+2 (L) One representative of an organization that advocates on behalf of individuals with intellec-
+3 tual or developmental disabilities;
+4 (M) One representative of providers of behavioral health services;
+5 (N) The director of the division of the authority responsible for behavioral health services, as
+6 a nonvoting member;
+7 (O) The Director of the Alcohol and Drug Policy Commission appointed under ORS 430.220, as
+8 a nonvoting member;
+9 (P) The authority’s Medicaid director, as a nonvoting member;
+10 (Q) A representative of the Department of Human Services, as a nonvoting member; and
+11 (R) Any other member that the director deems appropriate.
+12 (b) The board may modify the membership of the committee as needed.
+13 (c) The division of the authority responsible for behavioral health services and the director of
+14 the division shall staff the committee.
+15 (d) The committee, in collaboration with the Health Plan Quality Metrics Committee, as needed,
+16 shall:
+17 (A) Establish quality metrics for behavioral health services provided by coordinated care or-
+18 ganizations, health care providers, counties and other government entities; and
+19 (B) Establish incentives to improve the quality of behavioral health services.
+20 (e) The quality metrics and incentives shall be designed to:
+21 (A) Improve timely access to behavioral health care;
+22 (B) Reduce hospitalizations;
+23 (C) Reduce overdoses;
+24 (D) Improve the integration of physical and behavioral health care; and
+25 (E) Ensure individuals are supported in the least restrictive environment that meets their be-
+26 havioral health needs.
+27 (6) Members of the committees described in subsections (2) to (5) of this section who are not
+28 members of the Oregon Health Policy Board may receive compensation in accordance with criteria
+29 prescribed by the authority by rule and shall be reimbursed from funds available to the board for
+30 actual and necessary travel and other expenses incurred by them by their attendance at committee
+31 meetings, in the manner and amount provided in ORS 292.495.
+32 SECTION 11. ORS 413.022 is amended to read:
+33 413.022. (1) As used in this section:
+34 (a) “Downstream health outcome and quality measures” means:
+35 (A) The sets of core quality measures for the Medicaid program that are published by the Cen-
+36 ters for Medicare and Medicaid Services in accordance with 42 U.S.C. 1320b-9a and 1320b-9b; and
+37 (B) If the sets of core quality measures for adults published by the Centers for Medicare and
+38 Medicaid Services do not include quality measures for oral health care for adults, quality measures
+39 of oral health care for adults adopted by the metrics and scoring subcommittee.
+40 (b) “Upstream health outcome and quality measures” means quality measures that focus on the
+41 social determinants of health.
+42 (2) There is created in the Health Plan Quality Metrics Committee a nine-member metrics and
+43 scoring subcommittee appointed by the Director of the Oregon Health Authority. The members of
+44 the subcommittee serve two-year terms and must include:
+45 (a) Three members at large;
+[10]
+
+HB 2238
+1 (b) Three individuals with expertise in health outcomes measures; and
+2 (c) Three representatives of coordinated care organizations.
+3 (3) The subcommittee shall use a public process in accordance with ORS 192.610 to 192.705 that
+4 includes an opportunity for public comment to select the downstream health outcome and quality
+5 measures and a minimum of four upstream health outcome and quality measures applicable to ser-
+6 vices provided by coordinated care organizations and fee-for-service medical assistance provid-
+7 ers.
+8 (4) The Oregon Health Authority shall incorporate these measures into coordinated care or-
+9 ganization contracts to hold the organizations accountable for performance and customer satisfac-
+10 tion requirements. The authority shall notify each coordinated care organization of any changes in
+11 the measures at least three months before the beginning of the contract period during which the
+12 new measures will be in place.
+13 (5) The subcommittee shall update the health outcome and quality measures annually, if neces-
+14 sary, to conform to the latest sets of core quality measures published by the Centers for Medicare
+15 and Medicaid Services.
+16 (6) All health outcome and quality measures must be consistent with the:
+17 (a) Terms and conditions of the demonstration project approved for this state by the Centers for
+18 Medicare and Medicaid Services under 42 U.S.C. 1315; and
+19 (b) Written quality strategies approved by the Centers for Medicare and Medicaid Services un-
+20 der 42 C.F.R. 438.340 and 457.1240.
+21 (7) The authority and the Oregon Health Policy Board shall evaluate on a regular and ongoing
+22 basis the outcome and quality measures selected by the subcommittee under this section for mem-
+23 bers in each coordinated care organization and for members statewide and for medical assistance
+24 recipients who are not enrolled in a coordinated care organization.
+25 (8) Members of the subcommittee who are not members of the Oregon Health Policy Board may
+26 receive compensation and the reimbursement of actual and necessary travel and other expenses in-
+27 curred by them in the performance of their official duties in accordance with criteria adopted by the
+28 authority by rule and shall be reimbursed from funds available to the authority in the manner and
+29 amount provided in ORS 292.495.
+30
+31 CONFORMING AMENDMENTS
+32
+33 SECTION 12. ORS 414.611 is amended to read:
+34 414.611. (1) The Oregon Health Authority may approve the transfer of 500 or more members from
+35 one coordinated care organization to another coordinated care organization if:
+36 (a) The members’ provider has contracted with the receiving organization and has stopped ac-
+37 cepting patients from or has terminated providing services to members of the transferring organ-
+38 ization; and
+39 (b) Members are offered the choice of remaining members of the transferring organization.
+40 (2) Members may not be transferred under this section until the authority has evaluated the
+41 receiving organization and determined that the organization meets criteria established by the au-
+42 thority by rule, including but not limited to criteria that ensure that the organization meets the
+43 requirements of ORS 414.609 [(1)].
+44 (3) The authority shall provide notice of a transfer under this section to members that will be
+45 affected by the transfer at least 90 days before the scheduled date of the transfer.
+[11]
+
+HB 2238
+1 (4)(a) The authority may not approve the transfer of members under this section if:
+2 (A) The transfer results from the termination of a provider’s contract with a coordinated care
+3 organization for just cause; and
+4 (B) The coordinated care organization has notified the authority that the provider’s contract
+5 was terminated for just cause.
+6 (b) A provider is entitled to a contested case hearing in accordance with ORS chapter 183, on
+7 an expedited basis, to dispute the denial of a transfer of members under this subsection.
+8 (c) As used in this subsection, “just cause” means that the contract was terminated for reasons
+9 related to quality of care, competency, fraud or other similar reasons prescribed by the authority
+10 by rule.
+11 (5) The provider and the organization shall be the parties to any contested case proceeding to
+12 determine whether the provider’s contract was terminated for just cause. The authority may award
+13 attorney fees and costs to the party prevailing in the proceeding, applying the factors in ORS 20.075.
+14 SECTION 13. ORS 414.769 is amended to read:
+15 414.769. (1) As used in this section, “gender-affirming treatment” means a procedure, service,
+16 drug, device or product that a physical or behavioral health care provider prescribes to treat an
+17 individual for incongruence between the individual’s gender identity and the individual’s sex as-
+18 signment at birth.
+19 (2) Notwithstanding ORS 414.065 and 414.690, medical assistance provided to a member of a co-
+20 ordinated care organization or a medical assistance recipient who is not enrolled in a coordinated
+21 care organization shall include gender-affirming treatment.
+22 (3) The Oregon Health Authority or a coordinated care organization may not:
+23 (a) Deny or limit gender-affirming treatment that is:
+24 (A) Medically necessary as determined by the physical or behavioral health care provider who
+25 prescribes the treatment; and
+26 (B) Prescribed in accordance with accepted standards of care.
+27 (b) Deny as a cosmetic service a medically necessary procedure prescribed by a physical or be-
+28 havioral health care provider as gender-affirming treatment, including but not limited to:
+29 (A) Tracheal shave;
+30 (B) Hair electrolysis;
+31 (C) Facial feminization surgery or other facial gender-affirming treatment;
+32 (D) Revisions to prior forms of gender-affirming treatment; and
+33 (E) Any combination of gender-affirming treatment procedures.
+34 (c) Deny or limit gender-affirming treatment unless a physical or behavioral health care provider
+35 with experience prescribing or delivering gender-affirming treatment has first reviewed and ap-
+36 proved the denial of or the limitation on the treatment.
+37 (4) A coordinated care organization must:
+38 (a) Contract with a network of gender-affirming treatment providers that is sufficient in numbers
+39 and geographic locations to meet the network adequacy standards prescribed by ORS 414.609 [(1)];
+40 and
+41 (b)(A) Ensure that gender-affirming treatment services are accessible to all of the coordinated
+42 care organization’s members without unreasonable delay; or
+43 (B) Ensure that all members have geographical access to non-contracting providers of gender-
+44 affirming treatment services without unreasonable delay.
+45 (5) The authority shall monitor coordinated care organization compliance with the requirements
+[12]
+
+HB 2238
+1 of this section and may adopt rules necessary to carry out the provisions of this section.
+2
+3 CAPTIONS
+4
+5 SECTION 14. The unit captions used in this 2025 Act are provided only for the conven-
+6 ience of the reader and do not become part of the statutory law of this state or express any
+7 legislative intent in the enactment of this 2025 Act.
+8
+9 APPLICABILITY
+10
+11 SECTION 15. Sections 3 and 8 of this 2025 Act and the amendments to ORS 414.590 and
+12 414.609 by sections 1 and 4 of this 2025 Act apply to contracts between a coordinated care
+13 organization and the Oregon Health Authority entered into, amended or renewed on or after
+14 the operative date specified in section 16 of this 2025 Act.
+15
+16 OPERATIVE DATE
+17
+18 SECTION 16. (1) Sections 3 and 8 of this 2025 Act and the amendments to ORS 414.590,
+19 414.609, 413.011, 413.017 and 413.022 by sections 1, 4 and 9 to 11 of this 2025 Act become op-
+20 erative on December 1, 2025.
+21 (2) The Oregon Health Authority may take any action before the operative date specified
+22 in subsection (1) of this section that is necessary to enable the authority to exercise, on and
+23 after the operative date specified in subsection (1) of this section, all of the duties, functions
+24 and powers conferred on the authority by sections 3 and 8 of this 2025 Act and the amend-
+25 ments to ORS 414.590, 414.609, 413.011, 413.017 and 413.022 by sections 1, 4 and 9 to 11 of this
+26 2025 Act.
+27
+28 EFFECTIVE DATE
+29
+30 SECTION 17. This 2025 Act being necessary for the immediate preservation of the public
+31 peace, health and safety, an emergency is declared to exist, and this 2025 Act takes effect
+32 on its passage.
+33
+[13]
