@@ -1,0 +1,285 @@
+Title: 
+Official Title: 
+Source: versions - Introduced
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+House Bill 3899
+Sponsored by Representatives CHOTZEN, PHAM H, Senator BROADMAN; Representatives DOBSON, FRAGALA,
+GOMBERG, MANNIX, SKARLATOS, SOSA, WALTERS, Senators CAMPOS, GOLDEN, PHAM K
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure as introduced. The statement includes a measure digest written in compliance with applicable readability
+standards.
+Digest: Changes some of the laws that apply to the use of personal data of consumers. (Flesch
+Readability Score: 67.5).
+Lowers the thresholds above which, in applicable circumstances, controllers are subject to reg-
+ulation in processing consumers’ personal data. Prohibits controllers from processing sensitive data
+for the purposes of targeted advertising or profiling a consumer in furtherance of decisions that
+produce legal effects or effects of similar significance. Prohibits a controller from selling sensitive
+data for any reason.
+1 A BILL FOR AN ACT
+2 Relating to requirements that apply to persons that process consumer personal data; amending ORS
+3 646A.572 and 646A.578.
+4 Be It Enacted by the People of the State of Oregon:
+5 SECTION 1. ORS 646A.572 is amended to read:
+6 646A.572. (1) ORS 646A.570 to 646A.589 apply to any person that conducts business in this state,
+7 or that provides products or services to residents of this state, and that during a calendar year,
+8 controls or processes:
+9 (a) The personal data of [100,000] 35,000 or more consumers, other than personal data controlled
+10 or processed solely for the purpose of completing a payment transaction; or
+11 (b) The personal data of [25,000] 10,000 or more consumers, while deriving [25] 20 percent or
+12 more of the person’s annual gross revenue from selling personal data.
+13 (2) ORS 646A.570 to 646A.589 do not apply to:
+14 (a) A public corporation, including the Oregon Health and Science University and the Oregon
+15 State Bar, or a public body, as defined in ORS 174.109;
+16 (b) Protected health information that a covered entity or business associate processes in ac-
+17 cordance with, or documents that a covered entity or business associate creates for the purpose of
+18 complying with, the Health Insurance Portability and Accountability Act of 1996, P.L. 104-191, and
+19 regulations promulgated under the Act, as in effect on January 1, 2024;
+20 (c) Information used only for public health activities and purposes described in 45 C.F.R. 164.512,
+21 as in effect on January 1, 2024;
+22 (d) Information that identifies a consumer in connection with:
+23 (A) Activities that are subject to the Federal Policy for the Protection of Human Subjects, cod-
+24 ified as 45 C.F.R. part 46 and in various other federal regulations, as in effect on January 1, 2024;
+25 (B) Research on human subjects undertaken in accordance with good clinical practice guidelines
+26 issued by the International Council for Harmonisation of Technical Requirements for Pharmaceu-
+27 ticals for Human Use;
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 4535
+
+HB 3899
+1 (C) Activities that are subject to the protections provided in 21 C.F.R. parts 50 and 56, as in
+2 effect on January 1, 2024; or
+3 (D) Research conducted in accordance with the requirements set forth in subparagraphs (A) to
+4 (C) of this paragraph or otherwise in accordance with applicable law;
+5 (e) Patient identifying information, as defined in 42 C.F.R. 2.11, as in effect on January 1, 2024,
+6 that is collected and processed in accordance with 42 C.F.R. part 2;
+7 (f) Patient safety work product, as defined in 42 C.F.R. 3.20, as in effect on January 1, 2024, that
+8 is created for purposes of improving patient safety under 42 C.F.R. part 3;
+9 (g) Information and documents created for the purposes of the Health Care Quality Improvement
+10 Act of 1986, 42 U.S.C. 11101 et seq., and implementing regulations, both as in effect on January 1,
+11 2024;
+12 (h) Information that originates from, or that is intermingled so as to be indistinguishable from,
+13 information described in paragraphs (b) to (g) of this subsection that a covered entity or business
+14 associate, or a program of a qualified service organization, as defined in 42 C.F.R. 2.11, as in effect
+15 on January 1, 2024, creates, collects, processes, uses or maintains in the same manner as is required
+16 under the laws, regulations and guidelines described in paragraphs (b) to (g) of this subsection;
+17 (i) Information processed or maintained solely in connection with, and for the purpose of, ena-
+18 bling:
+19 (A) An individual’s employment or application for employment;
+20 (B) An individual’s ownership of, or function as a director or officer of, a business entity;
+21 (C) An individual’s contractual relationship with a business entity;
+22 (D) An individual’s receipt of benefits from an employer, including benefits for the individual’s
+23 dependents or beneficiaries; or
+24 (E) Notice of an emergency to persons that an individual specifies;
+25 (j) Any activity that involves collecting, maintaining, disclosing, selling, communicating or using
+26 information for the purpose of evaluating a consumer’s creditworthiness, credit standing, credit ca-
+27 pacity, character, general reputation, personal characteristics or mode of living if done strictly in
+28 accordance with the provisions of the Fair Credit Reporting Act, 15 U.S.C. 1681 et seq., as in effect
+29 on January 1, 2024, by:
+30 (A) A consumer reporting agency, as defined in 15 U.S.C. 1681a(f), as in effect on January 1,
+31 2024;
+32 (B) A person who furnishes information to a consumer reporting agency under 15 U.S.C. 1681s-2,
+33 as in effect on January 1, 2024; or
+34 (C) A person who uses a consumer report as provided in 15 U.S.C. 1681b(a)(3);
+35 (k) Information collected, processed, sold or disclosed under and in accordance with the follow-
+36 ing federal laws, all as in effect on January 1, 2024:
+37 (A) The Gramm-Leach-Bliley Act, P.L. 106-102, and regulations adopted to implement that Act;
+38 (B) The Driver’s Privacy Protection Act of 1994, 18 U.S.C. 2721 et seq.;
+39 (C) The Family Educational Rights and Privacy Act, 20 U.S.C. 1232g and regulations adopted
+40 to implement that Act; and
+41 (D) The Airline Deregulation Act, P.L. 95-504, only to the extent that an air carrier collects
+42 information related to prices, routes or services and only to the extent that the provisions of the
+43 Airline Deregulation Act preempt ORS 646A.570 to 646A.589;
+44 (L) A financial institution, as defined in ORS 706.008, or a financial institution’s affiliate or
+45 subsidiary that is only and directly engaged in financial activities, as described in 12 U.S.C. 1843(k),
+[2]
+
+HB 3899
+1 as in effect on January 1, 2024;
+2 (m) Information that originates from, or is intermingled so as to be indistinguishable from, in-
+3 formation described in paragraph (k)(A) of this subsection and that a licensee, as defined in ORS
+4 725.010, collects, processes, uses or maintains in the same manner as is required under the laws and
+5 regulations specified in paragraph (k)(A) of this subsection;
+6 (n) An insurer, as defined in ORS 731.106, other than a person that, alone or in combination with
+7 another person, establishes and maintains a self-insurance program and that does not otherwise en-
+8 gage in the business of entering into policies of insurance;
+9 (o) An insurance producer, as defined in ORS 731.104;
+10 (p) An insurance consultant, as defined in ORS 744.602;
+11 (q) A person that holds a third party administrator license issued under ORS 744.710;
+12 (r) A nonprofit organization that is established to detect and prevent fraudulent acts in con-
+13 nection with insurance; and
+14 (s) Noncommercial activity of:
+15 (A) A publisher, editor, reporter or other person who is connected with or employed by a
+16 newspaper, magazine, periodical, newsletter, pamphlet, report or other publication in general circu-
+17 lation;
+18 (B) A radio or television station that holds a license issued by the Federal Communications
+19 Commission;
+20 (C) A nonprofit organization that provides programming to radio or television networks; or
+21 (D) An entity that provides an information service, including a press association or wire service.
+22 (3) ORS 646A.570 to 646A.589 do not prohibit a controller or processor from:
+23 (a) Complying with federal, state or local statutes, ordinances, rules or regulations;
+24 (b) Complying with a federal, state or local governmental inquiry, investigation, subpoena or
+25 summons related to a civil, criminal or administrative proceeding;
+26 (c) Cooperating with a law enforcement agency concerning conduct or activity that the con-
+27 troller or processor reasonably and in good faith believes may violate federal, state or local statutes,
+28 ordinances, rules or regulations;
+29 (d) Investigating, establishing, initiating or defending legal claims;
+30 (e) Preventing, detecting, protecting against or responding to, and investigating, reporting or
+31 prosecuting persons responsible for, security incidents, identity theft, fraud, harassment or mali-
+32 cious, deceptive or illegal activity or preserving the integrity or security of systems;
+33 (f) Identifying and repairing technical errors in a controller’s or processor’s information systems
+34 that impair existing or intended functionality;
+35 (g) Providing a product or service that a consumer specifically requests from the controller or
+36 processor or requests as the parent or guardian of a child on the child’s behalf or as the guardian
+37 or conservator of a person subject to a guardianship, conservatorship or other protective arrange-
+38 ment on the person’s behalf;
+39 (h) Negotiating, entering into or performing a contract with a consumer, including fulfilling the
+40 terms of a written warranty;
+41 (i) Protecting any person’s health and safety;
+42 (j) Effectuating a product recall;
+43 (k) Conducting internal research to develop, improve or repair products, services or technology;
+44 (L) Performing internal operations that are reasonably aligned with a consumer’s expectations,
+45 that the consumer may reasonably anticipate based on the consumer’s existing relationship with the
+[3]
+
+HB 3899
+1 controller or that are otherwise compatible with processing data for the purpose of providing a
+2 product or service the consumer specifically requested or for the purpose of performing a contract
+3 to which the consumer is a party; or
+4 (m) Assisting another controller or processor with any of the activities set forth in this sub-
+5 section.
+6 (4) ORS 646A.570 to 646A.589 do not apply to the extent that a controller’s or processor’s com-
+7 pliance with ORS 646A.570 to 646A.589 would violate an evidentiary privilege under the laws of this
+8 state. Notwithstanding the provisions of ORS 646A.570 to 646A.589, a controller or processor may
+9 provide personal data about a consumer in a privileged communication to a person that is covered
+10 by an evidentiary privilege under the laws of this state.
+11 (5) A controller may process personal data in accordance with subsection (3) of this section only
+12 to the extent that the processing is adequate and reasonably necessary for, relevant to, propor-
+13 tionate in relation to and limited to the purposes set forth in this section.
+14 (6) Collection, use and retention of personal data under subsection (3)(e) and (f) of this section
+15 must, where applicable, take into account the nature and purpose of the collection, use or retention.
+16 The personal data must be subject to reasonable administrative, technical and physical measures to
+17 protect the confidentiality, integrity and security of the personal data and reduce reasonably fore-
+18 seeable risks of harm to consumers from the collection, use or retention.
+19 (7) A controller that claims that the controller’s processing of personal data is exempt under
+20 subsection (3) of this section has the burden of demonstrating that the controller’s processing qual-
+21 ifies for the exemption and complies with the requirements of subsections (5) and (6) of this section.
+22 SECTION 2. ORS 646A.578, as amended by section 12, chapter 369, Oregon Laws 2023, is
+23 amended to read:
+24 646A.578. (1) A controller shall:
+25 (a) Specify in the privacy notice described in subsection (4) of this section the express purposes
+26 for which the controller is collecting and processing personal data;
+27 (b) Limit the controller’s collection of personal data to only the personal data that is adequate,
+28 relevant and reasonably necessary to serve the purposes the controller specified in paragraph (a)
+29 of this subsection;
+30 (c) Establish, implement and maintain for personal data the same safeguards described in ORS
+31 646A.622 that are required for protecting personal information, as defined in ORS 646A.602, such
+32 that the controller’s safeguards protect the confidentiality, integrity and accessibility of the personal
+33 data to the extent appropriate for the volume and nature of the personal data; and
+34 (d) Provide an effective means by which a consumer may revoke consent a consumer gave under
+35 ORS 646A.570 to 646A.589 to the controller’s processing of the consumer’s personal data. The means
+36 must be at least as easy as the means by which the consumer provided consent. Once the consumer
+37 revokes consent, the controller shall cease processing the personal data as soon as is practicable,
+38 but not later than 15 days after receiving the revocation.
+39 (2) A controller may not:
+40 (a) Process personal data for purposes that are not reasonably necessary for and compatible
+41 with the purposes the controller specified in subsection (1)(a) of this section, unless the controller
+42 obtains the consumer’s consent;
+43 (b) Process sensitive data about a consumer without first obtaining the consumer’s consent or,
+44 if the controller knows the consumer is a child, without processing the sensitive data in accordance
+45 with the Children’s Online Privacy Protection Act of 1998, 15 U.S.C. 6501 et seq. and the regulations,
+[4]
+
+HB 3899
+1 rules and guidance adopted under the Act, all as in effect on January 1, 2024;
+2 (c) Process a consumer’s personal data for the purposes of targeted advertising, of profiling the
+3 consumer in furtherance of decisions that produce legal effects or effects of similar significance or
+4 of selling the consumer’s personal data without the consumer’s consent if the controller has actual
+5 knowledge that, or willfully disregards whether, the consumer is at least 13 years of age and not
+6 older than 15 years of age; [or]
+7 (d) Process sensitive data for the purposes of targeted advertising or for the purpose of
+8 profiling a consumer in furtherance of decisions that produce legal effects or effects of sim-
+9 ilar significance, whether the controller has the consumer’s consent or not;
+10 (e) Sell sensitive data for any reason, with or without a consumer’s consent; or
+11 [(d)] (f) Discriminate against a consumer that exercises a right provided to the consumer under
+12 ORS 646A.570 to 646A.589 by means such as denying goods or services, charging different prices or
+13 rates for goods or services or providing a different level of quality or selection of goods or services
+14 to the consumer.
+15 (3) Subsections (1) and (2) of this section do not:
+16 (a) Require a controller to provide a good or service that requires personal data from a con-
+17 sumer that the controller does not collect or maintain; or
+18 (b) Prohibit a controller from offering a different price, rate, level of quality or selection of
+19 goods or services to a consumer, including an offer for no fee or charge, in connection with a
+20 consumer’s voluntary participation in a bona fide loyalty, rewards, premium features, discount or
+21 club card program.
+22 (4) A controller shall provide to consumers a reasonably accessible, clear and meaningful pri-
+23 vacy notice that:
+24 (a) Lists the categories of personal data, including the categories of sensitive data, that the
+25 controller processes;
+26 (b) Describes the controller’s purposes for processing the personal data;
+27 (c) Describes how a consumer may exercise the consumer’s rights under ORS 646A.570 to
+28 646A.589, including how a consumer may appeal a controller’s denial of a consumer’s request under
+29 ORS 646A.576;
+30 (d) Lists all categories of personal data, including the categories of sensitive data, that the
+31 controller shares with third parties;
+32 (e) States that the controller may not sell sensitive data for any reason and may not
+33 process sensitive data for the purposes of targeted advertising or for the purpose of profiling
+34 the consumer in furtherance of decisions that produce legal effects or effects of similar sig-
+35 nificance;
+36 [(e)] (f) Describes all categories of third parties with which the controller shares personal data
+37 at a level of detail that enables the consumer to understand what type of entity each third party is
+38 and, to the extent possible, how each third party may process personal data;
+39 [(f)] (g) Specifies an electronic mail address or other online method by which a consumer can
+40 contact the controller that the controller actively monitors;
+41 [(g)] (h) Identifies the controller, including any business name under which the controller reg-
+42 istered with the Secretary of State and any assumed business name that the controller uses in this
+43 state;
+44 [(h)] (i) Provides a clear and conspicuous description of any processing of personal data in which
+45 the controller engages for the purpose of targeted advertising or for the purpose of profiling the
+[5]
+
+HB 3899
+1 consumer in furtherance of decisions that produce legal effects or effects of similar significance, and
+2 a procedure by which the consumer may opt out of this type of processing; and
+3 [(i)] (j) Describes the method or methods the controller has established for a consumer to submit
+4 a request under ORS 646A.576 (1).
+5 (5) The method or methods described in subsection [(4)(i)] (4)(j) of this section for submitting a
+6 consumer’s request to a controller must:
+7 (a) Take into account:
+8 (A) Ways in which consumers normally interact with the controller;
+9 (B) A need for security and reliability in communications related to the request; and
+10 (C) The controller’s ability to authenticate the identity of the consumer that makes the request;
+11 (b) Provide a clear and conspicuous link to a webpage where the consumer or an authorized
+12 agent may opt out from a controller’s processing of the consumer’s personal data as described in
+13 ORS 646A.574 (1)(d) or, solely if the controller does not have a capacity needed for linking to a
+14 webpage, provide another method the consumer can use to opt out; and
+15 (c) Allow a consumer or authorized agent to send a signal to the controller that indicates the
+16 consumer’s preference to opt out of the sale of personal data or targeted advertising under ORS
+17 646A.574 (1)(d) by means of a platform, technology or mechanism that:
+18 (A) Does not unfairly disadvantage another controller;
+19 (B) Does not use a default setting but instead requires the consumer or authorized agent to
+20 make an affirmative, voluntary and unambiguous choice to opt out;
+21 (C) Is consumer friendly and easy for an average consumer to use;
+22 (D) Is as consistent as possible with similar platforms, technologies or mechanisms required
+23 under federal or state laws or regulations; and
+24 (E) Enables the controller to accurately determine whether the consumer is a resident of this
+25 state and has made a legitimate request under ORS 646A.576 to opt out as described in ORS
+26 646A.574 (1)(d).
+27 (6) If a consumer or authorized agent uses a method described in subsection (5) of this section
+28 to opt out of a controller’s processing of the consumer’s personal data under ORS 646A.574 (1)(d)
+29 and the decision conflicts with a consumer’s voluntary participation in a bona fide reward, club card
+30 or loyalty program or a program that provides premium features or discounts in return for the
+31 consumer’s consent to the controller’s processing of the consumer’s personal data, the controller
+32 may either comply with the request to opt out or notify the consumer of the conflict and ask the
+33 consumer to affirm that the consumer intends to withdraw from the bona fide reward, club card or
+34 loyalty program or the program that provides premium features or discounts. If the consumer affirms
+35 that the consumer intends to withdraw, the controller shall comply with the request to opt out.
+36
+[6]

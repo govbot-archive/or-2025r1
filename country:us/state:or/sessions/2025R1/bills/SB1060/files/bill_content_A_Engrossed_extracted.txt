@@ -1,0 +1,162 @@
+Title: 
+Official Title: 
+Source: versions - A-Engrossed
+Media Type: application/pdf
+Visual Markup Detected: true -- this document likely contains redline (strikethrough/underline) formatting; plain text extraction may not faithfully represent what the bill changes. See the saved original file.
+
+================================================================================
+
+83rd OREGON LEGISLATIVE ASSEMBLY--2025 Regular Session
+A-Engrossed
+Senate Bill 1060
+Ordered by the Senate April 16
+Including Senate Amendments dated April 16
+Sponsored by Senator CAMPOS, Representative CHOTZEN; Senators JAMA, PATTERSON
+SUMMARY
+The following summary is not prepared by the sponsors of the measure and is not a part of the body thereof subject
+to consideration by the Legislative Assembly. It is an editor’s brief statement of the essential features of the
+measure. The statement includes a measure digest written in compliance with applicable readability standards.
+Digest: Makes a hospital make a public list of standard charges that lists the hospital’s regular
+rates or prices. (Flesch Readability Score: 61.6).
+Requires a hospital to establish, update and make public a list of standard charges that lists the
+regular rates or prices established by the hospital for items or services and shoppable services of-
+fered or provided by the hospital. Specifies the information that a list of standard charges must in-
+clude. [Requires a hospital to provide each newly created or updated list of standard charges to the
+Oregon Health Authority.]
+[Directs the authority to create an electronic form for submitting complaints to the authority. Di-
+rects the authority to require a hospital to take immediate or corrective action to remedy any
+violations.]
+[Provides for a private right of action if a hospital initiates or pursues a collection action for a
+debt owed on an item or service if the hospital is not in compliance.]
+[Provides for civil penalties.]
+1 A BILL FOR AN ACT
+2 Relating to standard charges established by a hospital.
+3 Be It Enacted by the People of the State of Oregon:
+4 SECTION 1. Definitions. As used in sections 1 to 4 of this 2025 Act:
+5 (1) “Chargemaster” means a list maintained by a hospital that contains all items and
+6 services for which the hospital has established a standard charge.
+7 (2) “Deidentified maximum negotiated charge” means the highest standard charge that
+8 a hospital has negotiated with all third-party payers for an item or service.
+9 (3) “Deidentified minimum negotiated charge” means the lowest standard charge that a
+10 hospital has negotiated with all third-party payers for an item or service.
+11 (4) “Discounted cash price” means a standard charge for an item or service that a hos-
+12 pital charges to an individual who pays out of pocket.
+13 (5) “Gross charge” means a standard charge for an item or service listed in a hospital’s
+14 chargemaster, absent any discounts.
+15 (6) “Item or service” means an item or service offered or provided by a hospital to a
+16 patient in connection with an inpatient admission or outpatient visit.
+17 (7) “Machine-readable file” means a digital representation of information in a file that
+18 can be easily imported or read into a computer system for further processing without any
+19 additional preparation.
+20 (8) “Payer-specific negotiated charge” means a standard charge that a hospital has ne-
+21 gotiated with a third-party payer for an item or service.
+22 (9) “Standard charge” means a regular rate or price established by a hospital for an item
+NOTE: Matter in boldfaced type in an amended section is new; matter [italic and bracketed] is existing law to be omitted.
+New sections are in boldfaced type.
+LC 4293
+
+A-Eng. SB 1060
+1 or service provided by the hospital to a specific group of patients.
+2 (10) “Third-party payer” means an entity that is, by statute, contract or agreement, le-
+3 gally responsible for payment of claim for an item or service.
+4 SECTION 2. List of standard charges required. A hospital licensed in this state shall es-
+5 tablish, update and make public a list of standard charges, as provided under sections 3 and
+6 4 of this 2025 Act.
+7 SECTION 3. List of standard charges; machine-readable file. (1)(a) A hospital licensed in
+8 this state shall establish, update and make public a machine-readable file that contains a list
+9 of all standard charges, expressed in dollar amounts, for items and services offered or pro-
+10 vided by the hospital.
+11 (b) If a hospital has a different set of standard charges for different locations operated
+12 by the hospital, the hospital shall make public a separate machine-readable file for each lo-
+13 cation that has a different set of standard charges.
+14 (c) A list of standard charges must identify and distinguish between charges for inpatient
+15 and outpatient services, as applicable.
+16 (2) A list of standard charges must include for each item and service the following in-
+17 formation:
+18 (a) A description of the item or service;
+19 (b) The gross charge;
+20 (c) The payer-specific negotiated charge for each third-party payer, type of payer and
+21 coverage plan;
+22 (d) The deidentified minimum negotiated charge;
+23 (e) The deidentified maximum negotiated charge;
+24 (f) The discounted cash price; and
+25 (g) All codes used by the hospital for purposes of accounting or billing for the item or
+26 service, including the current procedural terminology (CPT) code, healthcare common pro-
+27 cedure coding system (HCPCS) code, diagnosis related group (DRG) code, national drug code
+28 (NDC) or other common identifier.
+29 (3) A list of standard charges must contain the following general information:
+30 (a) The hospital’s name;
+31 (b) The hospital’s licensing number;
+32 (c) Names and addresses of the hospital’s facilities for which the list of standard charges
+33 applies; and
+34 (d) The date that the list of standard charges was made public or last updated.
+35 (4)(a) A hospital shall make public a list of standard charges by publishing the list of
+36 standard charges in a single digital file to the hospital’s website or, if the hospital does not
+37 have a website, on a website for the purpose of making public the list of standard charges.
+38 (b) The digital file must be in a machine-readable format and digitally searchable.
+39 (c) The digital file must be accessible:
+40 (A) Free of charge;
+41 (B) Without requiring a person to establish a user account or password;
+42 (C) Without requiring a person to submit personal identifying information; and
+43 (D) To automated searches and direct file downloads.
+44 SECTION 4. List of standard charges for shoppable services. (1) As used in this section:
+45 (a) “Ancillary service” means an item or service that a hospital customarily provides as
+[2]
+
+A-Eng. SB 1060
+1 part of or in conjunction with a shoppable service.
+2 (b) “Shoppable service” means a service offered by a hospital that a person can schedule
+3 in advance. A service may be an aggregation of items and services that are offered by a
+4 hospital as a single service.
+5 (2) A hospital licensed in this state shall establish, update and make public a list of
+6 standard charges for shoppable services offered by the hospital as required under this sec-
+7 tion.
+8 (3) A list of standard charges for shoppable services must include at least 300 shoppable
+9 services out of the shoppable services offered by the hospital. In choosing the shoppable
+10 services to place on the list of standard charges, a hospital shall consider the frequency at
+11 which the hospital provides a shoppable service. If a hospital does not offer 300 shoppable
+12 services, the list of standard charges for shoppable services must include all shoppable ser-
+13 vices offered by the hospital.
+14 (4) A list of standard charges for shoppable services must include any shoppable service
+15 offered by the hospital that is specified by the Centers for Medicare and Medicaid Services
+16 pursuant to section 2718 of the federal Public Health Service Act, 42 U.S.C. 300gg-18. A
+17 shoppable service described under this subsection that is on a list of standard charges shall
+18 count towards the number of shoppable services required to be listed under subsection (3)
+19 of this section.
+20 (5) A list of standard charges for shoppable services offered by a hospital must include
+21 for each shoppable service, and associated ancillary services as applicable, the following in-
+22 formation:
+23 (a) A plainly worded description of the shoppable service;
+24 (b) If applicable, information that a shoppable service described under subsection (4) of
+25 this section is not offered by the hospital;
+26 (c) The names and addresses of the hospital’s facilities where the shoppable service is
+27 provided;
+28 (d) The payer-specific negotiated charge for each third-party payer, type of payer and
+29 coverage plan;
+30 (e) The discounted cash price or gross charge if a hospital does not offer a discounted
+31 cash price;
+32 (f) The deidentified minimum negotiated charge;
+33 (g) The deidentified maximum negotiated charge;
+34 (h) Whether the standard charges for the shoppable service apply to an inpatient or
+35 outpatient setting; and
+36 (i) All codes used by the hospital for purposes of accounting or billing for the item or
+37 service, including the current procedural terminology (CPT) code, healthcare common pro-
+38 cedure coding system (HCPCS) code, diagnosis related group (DRG) code, national drug code
+39 (NDC) or other common identifier.
+40 (6) A hospital shall make public a list of standard charges for shoppable services by
+41 publishing the list of standard charges to the hospital’s website or, if the hospital does not
+42 have a website, on a website for the purpose of making public the list of shoppable services.
+43 The list of standard charges must be:
+44 (a) Accessible:
+45 (A) Free of charge;
+[3]
+
+A-Eng. SB 1060
+1 (B) Without requiring a person to establish a user account or password; and
+2 (C) Without requiring a person to submit personal identifying information; and
+3 (b) Searchable by service description, billing code and payer.
+4 SECTION 5. Captions. The section captions used in this 2025 Act are provided only for
+5 the convenience of the reader and do not become part of the statutory law of this state or
+6 express any legislative intent in the enactment of this 2025 Act.
+7
+[4]
